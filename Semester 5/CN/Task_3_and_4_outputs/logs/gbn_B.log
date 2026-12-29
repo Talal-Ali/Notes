@@ -1,0 +1,1653 @@
+[    0.00 ms] START      GBN packets=200 N=4 k=3 loss=0.1 corrupt=0.0 delay=0.0 timeout=30.0
+[    0.00 ms] SEND       DATA seq=0 (pkt 0)  window: base=0 nextseqnum=0
+[    0.00 ms] SEND       DATA seq=1 (pkt 1)  window: base=0 nextseqnum=1
+[    0.00 ms] SEND       DATA seq=2 (pkt 2)  window: base=0 nextseqnum=2
+[    0.00 ms] SEND       DATA seq=3 (pkt 3)  window: base=0 nextseqnum=3
+[    0.00 ms] LOSS       DATA seq=3 (pkt 3)
+[   10.00 ms] RECV       DATA seq=0 (expected seq=0)
+[   10.00 ms] DELIVER    pkt-0
+[   10.00 ms] ACK SEND   ACK 0 (cumulative)
+[   10.00 ms] RECV       DATA seq=1 (expected seq=1)
+[   10.00 ms] DELIVER    pkt-1
+[   10.00 ms] ACK SEND   ACK 1 (cumulative)
+[   10.00 ms] RECV       DATA seq=2 (expected seq=2)
+[   10.00 ms] DELIVER    pkt-2
+[   10.00 ms] ACK SEND   ACK 2 (cumulative)
+[   20.00 ms] ACK RECV   ACK 0
+[   20.00 ms] WINDOW     cumulative ACK up to pkt 0, base=1
+[   20.00 ms] SEND       DATA seq=4 (pkt 4)  window: base=1 nextseqnum=4
+[   20.00 ms] LOSS       DATA seq=4 (pkt 4)
+[   20.00 ms] ACK RECV   ACK 1
+[   20.00 ms] WINDOW     cumulative ACK up to pkt 1, base=2
+[   20.00 ms] SEND       DATA seq=5 (pkt 5)  window: base=2 nextseqnum=5
+[   20.00 ms] ACK RECV   ACK 2
+[   20.00 ms] WINDOW     cumulative ACK up to pkt 2, base=3
+[   20.00 ms] SEND       DATA seq=6 (pkt 6)  window: base=3 nextseqnum=6
+[   30.00 ms] RECV       DATA seq=5 (expected seq=3)
+[   30.00 ms] DISCARD    out-of-order seq=5
+[   30.00 ms] ACK SEND   ACK 2 (last in-order)
+[   30.00 ms] LOSS       ACK 2
+[   30.00 ms] RECV       DATA seq=6 (expected seq=3)
+[   30.00 ms] DISCARD    out-of-order seq=6
+[   30.00 ms] ACK SEND   ACK 2 (last in-order)
+[   30.00 ms] LOSS       ACK 2
+[   50.00 ms] TIMEOUT    resending all outstanding pkts 3..6
+[   50.00 ms] RETRANSMIT DATA seq=3 (pkt 3)  window: base=3 nextseqnum=7
+[   50.00 ms] RETRANSMIT DATA seq=4 (pkt 4)  window: base=3 nextseqnum=7
+[   50.00 ms] RETRANSMIT DATA seq=5 (pkt 5)  window: base=3 nextseqnum=7
+[   50.00 ms] RETRANSMIT DATA seq=6 (pkt 6)  window: base=3 nextseqnum=7
+[   60.00 ms] RECV       DATA seq=3 (expected seq=3)
+[   60.00 ms] DELIVER    pkt-3
+[   60.00 ms] ACK SEND   ACK 3 (cumulative)
+[   60.00 ms] RECV       DATA seq=4 (expected seq=4)
+[   60.00 ms] DELIVER    pkt-4
+[   60.00 ms] ACK SEND   ACK 4 (cumulative)
+[   60.00 ms] RECV       DATA seq=5 (expected seq=5)
+[   60.00 ms] DELIVER    pkt-5
+[   60.00 ms] ACK SEND   ACK 5 (cumulative)
+[   60.00 ms] RECV       DATA seq=6 (expected seq=6)
+[   60.00 ms] DELIVER    pkt-6
+[   60.00 ms] ACK SEND   ACK 6 (cumulative)
+[   70.00 ms] ACK RECV   ACK 3
+[   70.00 ms] WINDOW     cumulative ACK up to pkt 3, base=4
+[   70.00 ms] SEND       DATA seq=7 (pkt 7)  window: base=4 nextseqnum=7
+[   70.00 ms] ACK RECV   ACK 4
+[   70.00 ms] WINDOW     cumulative ACK up to pkt 4, base=5
+[   70.00 ms] SEND       DATA seq=0 (pkt 8)  window: base=5 nextseqnum=0
+[   70.00 ms] ACK RECV   ACK 5
+[   70.00 ms] WINDOW     cumulative ACK up to pkt 5, base=6
+[   70.00 ms] SEND       DATA seq=1 (pkt 9)  window: base=6 nextseqnum=1
+[   70.00 ms] ACK RECV   ACK 6
+[   70.00 ms] WINDOW     cumulative ACK up to pkt 6, base=7
+[   70.00 ms] SEND       DATA seq=2 (pkt 10)  window: base=7 nextseqnum=2
+[   80.00 ms] RECV       DATA seq=7 (expected seq=7)
+[   80.00 ms] DELIVER    pkt-7
+[   80.00 ms] ACK SEND   ACK 7 (cumulative)
+[   80.00 ms] RECV       DATA seq=0 (expected seq=0)
+[   80.00 ms] DELIVER    pkt-8
+[   80.00 ms] ACK SEND   ACK 0 (cumulative)
+[   80.00 ms] LOSS       ACK 0
+[   80.00 ms] RECV       DATA seq=1 (expected seq=1)
+[   80.00 ms] DELIVER    pkt-9
+[   80.00 ms] ACK SEND   ACK 1 (cumulative)
+[   80.00 ms] RECV       DATA seq=2 (expected seq=2)
+[   80.00 ms] DELIVER    pkt-10
+[   80.00 ms] ACK SEND   ACK 2 (cumulative)
+[   90.00 ms] ACK RECV   ACK 7
+[   90.00 ms] WINDOW     cumulative ACK up to pkt 7, base=0
+[   90.00 ms] SEND       DATA seq=3 (pkt 11)  window: base=0 nextseqnum=3
+[   90.00 ms] ACK RECV   ACK 1
+[   90.00 ms] WINDOW     cumulative ACK up to pkt 9, base=2
+[   90.00 ms] SEND       DATA seq=4 (pkt 12)  window: base=2 nextseqnum=4
+[   90.00 ms] SEND       DATA seq=5 (pkt 13)  window: base=2 nextseqnum=5
+[   90.00 ms] ACK RECV   ACK 2
+[   90.00 ms] WINDOW     cumulative ACK up to pkt 10, base=3
+[   90.00 ms] SEND       DATA seq=6 (pkt 14)  window: base=3 nextseqnum=6
+[  100.00 ms] RECV       DATA seq=3 (expected seq=3)
+[  100.00 ms] DELIVER    pkt-11
+[  100.00 ms] ACK SEND   ACK 3 (cumulative)
+[  100.00 ms] RECV       DATA seq=4 (expected seq=4)
+[  100.00 ms] DELIVER    pkt-12
+[  100.00 ms] ACK SEND   ACK 4 (cumulative)
+[  100.00 ms] LOSS       ACK 4
+[  100.00 ms] RECV       DATA seq=5 (expected seq=5)
+[  100.00 ms] DELIVER    pkt-13
+[  100.00 ms] ACK SEND   ACK 5 (cumulative)
+[  100.00 ms] RECV       DATA seq=6 (expected seq=6)
+[  100.00 ms] DELIVER    pkt-14
+[  100.00 ms] ACK SEND   ACK 6 (cumulative)
+[  110.00 ms] ACK RECV   ACK 3
+[  110.00 ms] WINDOW     cumulative ACK up to pkt 11, base=4
+[  110.00 ms] SEND       DATA seq=7 (pkt 15)  window: base=4 nextseqnum=7
+[  110.00 ms] ACK RECV   ACK 5
+[  110.00 ms] WINDOW     cumulative ACK up to pkt 13, base=6
+[  110.00 ms] SEND       DATA seq=0 (pkt 16)  window: base=6 nextseqnum=0
+[  110.00 ms] SEND       DATA seq=1 (pkt 17)  window: base=6 nextseqnum=1
+[  110.00 ms] ACK RECV   ACK 6
+[  110.00 ms] WINDOW     cumulative ACK up to pkt 14, base=7
+[  110.00 ms] SEND       DATA seq=2 (pkt 18)  window: base=7 nextseqnum=2
+[  120.00 ms] RECV       DATA seq=7 (expected seq=7)
+[  120.00 ms] DELIVER    pkt-15
+[  120.00 ms] ACK SEND   ACK 7 (cumulative)
+[  120.00 ms] RECV       DATA seq=0 (expected seq=0)
+[  120.00 ms] DELIVER    pkt-16
+[  120.00 ms] ACK SEND   ACK 0 (cumulative)
+[  120.00 ms] RECV       DATA seq=1 (expected seq=1)
+[  120.00 ms] DELIVER    pkt-17
+[  120.00 ms] ACK SEND   ACK 1 (cumulative)
+[  120.00 ms] RECV       DATA seq=2 (expected seq=2)
+[  120.00 ms] DELIVER    pkt-18
+[  120.00 ms] ACK SEND   ACK 2 (cumulative)
+[  130.00 ms] ACK RECV   ACK 7
+[  130.00 ms] WINDOW     cumulative ACK up to pkt 15, base=0
+[  130.00 ms] SEND       DATA seq=3 (pkt 19)  window: base=0 nextseqnum=3
+[  130.00 ms] ACK RECV   ACK 0
+[  130.00 ms] WINDOW     cumulative ACK up to pkt 16, base=1
+[  130.00 ms] SEND       DATA seq=4 (pkt 20)  window: base=1 nextseqnum=4
+[  130.00 ms] ACK RECV   ACK 1
+[  130.00 ms] WINDOW     cumulative ACK up to pkt 17, base=2
+[  130.00 ms] SEND       DATA seq=5 (pkt 21)  window: base=2 nextseqnum=5
+[  130.00 ms] LOSS       DATA seq=5 (pkt 21)
+[  130.00 ms] ACK RECV   ACK 2
+[  130.00 ms] WINDOW     cumulative ACK up to pkt 18, base=3
+[  130.00 ms] SEND       DATA seq=6 (pkt 22)  window: base=3 nextseqnum=6
+[  140.00 ms] RECV       DATA seq=3 (expected seq=3)
+[  140.00 ms] DELIVER    pkt-19
+[  140.00 ms] ACK SEND   ACK 3 (cumulative)
+[  140.00 ms] RECV       DATA seq=4 (expected seq=4)
+[  140.00 ms] DELIVER    pkt-20
+[  140.00 ms] ACK SEND   ACK 4 (cumulative)
+[  140.00 ms] RECV       DATA seq=6 (expected seq=5)
+[  140.00 ms] DISCARD    out-of-order seq=6
+[  140.00 ms] ACK SEND   ACK 4 (last in-order)
+[  140.00 ms] LOSS       ACK 4
+[  150.00 ms] ACK RECV   ACK 3
+[  150.00 ms] WINDOW     cumulative ACK up to pkt 19, base=4
+[  150.00 ms] SEND       DATA seq=7 (pkt 23)  window: base=4 nextseqnum=7
+[  150.00 ms] ACK RECV   ACK 4
+[  150.00 ms] WINDOW     cumulative ACK up to pkt 20, base=5
+[  150.00 ms] SEND       DATA seq=0 (pkt 24)  window: base=5 nextseqnum=0
+[  160.00 ms] RECV       DATA seq=7 (expected seq=5)
+[  160.00 ms] DISCARD    out-of-order seq=7
+[  160.00 ms] ACK SEND   ACK 4 (last in-order)
+[  160.00 ms] RECV       DATA seq=0 (expected seq=5)
+[  160.00 ms] DISCARD    out-of-order seq=0
+[  160.00 ms] ACK SEND   ACK 4 (last in-order)
+[  170.00 ms] ACK RECV   ACK 4
+[  170.00 ms] IGNORE     duplicate ACK 4
+[  170.00 ms] ACK RECV   ACK 4
+[  170.00 ms] IGNORE     duplicate ACK 4
+[  180.00 ms] TIMEOUT    resending all outstanding pkts 21..24
+[  180.00 ms] RETRANSMIT DATA seq=5 (pkt 21)  window: base=5 nextseqnum=1
+[  180.00 ms] RETRANSMIT DATA seq=6 (pkt 22)  window: base=5 nextseqnum=1
+[  180.00 ms] RETRANSMIT DATA seq=7 (pkt 23)  window: base=5 nextseqnum=1
+[  180.00 ms] RETRANSMIT DATA seq=0 (pkt 24)  window: base=5 nextseqnum=1
+[  190.00 ms] RECV       DATA seq=5 (expected seq=5)
+[  190.00 ms] DELIVER    pkt-21
+[  190.00 ms] ACK SEND   ACK 5 (cumulative)
+[  190.00 ms] RECV       DATA seq=6 (expected seq=6)
+[  190.00 ms] DELIVER    pkt-22
+[  190.00 ms] ACK SEND   ACK 6 (cumulative)
+[  190.00 ms] RECV       DATA seq=7 (expected seq=7)
+[  190.00 ms] DELIVER    pkt-23
+[  190.00 ms] ACK SEND   ACK 7 (cumulative)
+[  190.00 ms] RECV       DATA seq=0 (expected seq=0)
+[  190.00 ms] DELIVER    pkt-24
+[  190.00 ms] ACK SEND   ACK 0 (cumulative)
+[  200.00 ms] ACK RECV   ACK 5
+[  200.00 ms] WINDOW     cumulative ACK up to pkt 21, base=6
+[  200.00 ms] SEND       DATA seq=1 (pkt 25)  window: base=6 nextseqnum=1
+[  200.00 ms] ACK RECV   ACK 6
+[  200.00 ms] WINDOW     cumulative ACK up to pkt 22, base=7
+[  200.00 ms] SEND       DATA seq=2 (pkt 26)  window: base=7 nextseqnum=2
+[  200.00 ms] LOSS       DATA seq=2 (pkt 26)
+[  200.00 ms] ACK RECV   ACK 7
+[  200.00 ms] WINDOW     cumulative ACK up to pkt 23, base=0
+[  200.00 ms] SEND       DATA seq=3 (pkt 27)  window: base=0 nextseqnum=3
+[  200.00 ms] ACK RECV   ACK 0
+[  200.00 ms] WINDOW     cumulative ACK up to pkt 24, base=1
+[  200.00 ms] SEND       DATA seq=4 (pkt 28)  window: base=1 nextseqnum=4
+[  210.00 ms] RECV       DATA seq=1 (expected seq=1)
+[  210.00 ms] DELIVER    pkt-25
+[  210.00 ms] ACK SEND   ACK 1 (cumulative)
+[  210.00 ms] LOSS       ACK 1
+[  210.00 ms] RECV       DATA seq=3 (expected seq=2)
+[  210.00 ms] DISCARD    out-of-order seq=3
+[  210.00 ms] ACK SEND   ACK 1 (last in-order)
+[  210.00 ms] RECV       DATA seq=4 (expected seq=2)
+[  210.00 ms] DISCARD    out-of-order seq=4
+[  210.00 ms] ACK SEND   ACK 1 (last in-order)
+[  220.00 ms] ACK RECV   ACK 1
+[  220.00 ms] WINDOW     cumulative ACK up to pkt 25, base=2
+[  220.00 ms] SEND       DATA seq=5 (pkt 29)  window: base=2 nextseqnum=5
+[  220.00 ms] ACK RECV   ACK 1
+[  220.00 ms] IGNORE     duplicate ACK 1
+[  230.00 ms] RECV       DATA seq=5 (expected seq=2)
+[  230.00 ms] DISCARD    out-of-order seq=5
+[  230.00 ms] ACK SEND   ACK 1 (last in-order)
+[  240.00 ms] ACK RECV   ACK 1
+[  240.00 ms] IGNORE     duplicate ACK 1
+[  250.00 ms] TIMEOUT    resending all outstanding pkts 26..29
+[  250.00 ms] RETRANSMIT DATA seq=2 (pkt 26)  window: base=2 nextseqnum=6
+[  250.00 ms] RETRANSMIT DATA seq=3 (pkt 27)  window: base=2 nextseqnum=6
+[  250.00 ms] RETRANSMIT DATA seq=4 (pkt 28)  window: base=2 nextseqnum=6
+[  250.00 ms] RETRANSMIT DATA seq=5 (pkt 29)  window: base=2 nextseqnum=6
+[  260.00 ms] RECV       DATA seq=2 (expected seq=2)
+[  260.00 ms] DELIVER    pkt-26
+[  260.00 ms] ACK SEND   ACK 2 (cumulative)
+[  260.00 ms] RECV       DATA seq=3 (expected seq=3)
+[  260.00 ms] DELIVER    pkt-27
+[  260.00 ms] ACK SEND   ACK 3 (cumulative)
+[  260.00 ms] RECV       DATA seq=4 (expected seq=4)
+[  260.00 ms] DELIVER    pkt-28
+[  260.00 ms] ACK SEND   ACK 4 (cumulative)
+[  260.00 ms] RECV       DATA seq=5 (expected seq=5)
+[  260.00 ms] DELIVER    pkt-29
+[  260.00 ms] ACK SEND   ACK 5 (cumulative)
+[  270.00 ms] ACK RECV   ACK 2
+[  270.00 ms] WINDOW     cumulative ACK up to pkt 26, base=3
+[  270.00 ms] SEND       DATA seq=6 (pkt 30)  window: base=3 nextseqnum=6
+[  270.00 ms] ACK RECV   ACK 3
+[  270.00 ms] WINDOW     cumulative ACK up to pkt 27, base=4
+[  270.00 ms] SEND       DATA seq=7 (pkt 31)  window: base=4 nextseqnum=7
+[  270.00 ms] ACK RECV   ACK 4
+[  270.00 ms] WINDOW     cumulative ACK up to pkt 28, base=5
+[  270.00 ms] SEND       DATA seq=0 (pkt 32)  window: base=5 nextseqnum=0
+[  270.00 ms] ACK RECV   ACK 5
+[  270.00 ms] WINDOW     cumulative ACK up to pkt 29, base=6
+[  270.00 ms] SEND       DATA seq=1 (pkt 33)  window: base=6 nextseqnum=1
+[  280.00 ms] RECV       DATA seq=6 (expected seq=6)
+[  280.00 ms] DELIVER    pkt-30
+[  280.00 ms] ACK SEND   ACK 6 (cumulative)
+[  280.00 ms] RECV       DATA seq=7 (expected seq=7)
+[  280.00 ms] DELIVER    pkt-31
+[  280.00 ms] ACK SEND   ACK 7 (cumulative)
+[  280.00 ms] RECV       DATA seq=0 (expected seq=0)
+[  280.00 ms] DELIVER    pkt-32
+[  280.00 ms] ACK SEND   ACK 0 (cumulative)
+[  280.00 ms] RECV       DATA seq=1 (expected seq=1)
+[  280.00 ms] DELIVER    pkt-33
+[  280.00 ms] ACK SEND   ACK 1 (cumulative)
+[  290.00 ms] ACK RECV   ACK 6
+[  290.00 ms] WINDOW     cumulative ACK up to pkt 30, base=7
+[  290.00 ms] SEND       DATA seq=2 (pkt 34)  window: base=7 nextseqnum=2
+[  290.00 ms] ACK RECV   ACK 7
+[  290.00 ms] WINDOW     cumulative ACK up to pkt 31, base=0
+[  290.00 ms] SEND       DATA seq=3 (pkt 35)  window: base=0 nextseqnum=3
+[  290.00 ms] ACK RECV   ACK 0
+[  290.00 ms] WINDOW     cumulative ACK up to pkt 32, base=1
+[  290.00 ms] SEND       DATA seq=4 (pkt 36)  window: base=1 nextseqnum=4
+[  290.00 ms] ACK RECV   ACK 1
+[  290.00 ms] WINDOW     cumulative ACK up to pkt 33, base=2
+[  290.00 ms] SEND       DATA seq=5 (pkt 37)  window: base=2 nextseqnum=5
+[  300.00 ms] RECV       DATA seq=2 (expected seq=2)
+[  300.00 ms] DELIVER    pkt-34
+[  300.00 ms] ACK SEND   ACK 2 (cumulative)
+[  300.00 ms] LOSS       ACK 2
+[  300.00 ms] RECV       DATA seq=3 (expected seq=3)
+[  300.00 ms] DELIVER    pkt-35
+[  300.00 ms] ACK SEND   ACK 3 (cumulative)
+[  300.00 ms] RECV       DATA seq=4 (expected seq=4)
+[  300.00 ms] DELIVER    pkt-36
+[  300.00 ms] ACK SEND   ACK 4 (cumulative)
+[  300.00 ms] RECV       DATA seq=5 (expected seq=5)
+[  300.00 ms] DELIVER    pkt-37
+[  300.00 ms] ACK SEND   ACK 5 (cumulative)
+[  310.00 ms] ACK RECV   ACK 3
+[  310.00 ms] WINDOW     cumulative ACK up to pkt 35, base=4
+[  310.00 ms] SEND       DATA seq=6 (pkt 38)  window: base=4 nextseqnum=6
+[  310.00 ms] SEND       DATA seq=7 (pkt 39)  window: base=4 nextseqnum=7
+[  310.00 ms] LOSS       DATA seq=7 (pkt 39)
+[  310.00 ms] ACK RECV   ACK 4
+[  310.00 ms] WINDOW     cumulative ACK up to pkt 36, base=5
+[  310.00 ms] SEND       DATA seq=0 (pkt 40)  window: base=5 nextseqnum=0
+[  310.00 ms] ACK RECV   ACK 5
+[  310.00 ms] WINDOW     cumulative ACK up to pkt 37, base=6
+[  310.00 ms] SEND       DATA seq=1 (pkt 41)  window: base=6 nextseqnum=1
+[  320.00 ms] RECV       DATA seq=6 (expected seq=6)
+[  320.00 ms] DELIVER    pkt-38
+[  320.00 ms] ACK SEND   ACK 6 (cumulative)
+[  320.00 ms] RECV       DATA seq=0 (expected seq=7)
+[  320.00 ms] DISCARD    out-of-order seq=0
+[  320.00 ms] ACK SEND   ACK 6 (last in-order)
+[  320.00 ms] RECV       DATA seq=1 (expected seq=7)
+[  320.00 ms] DISCARD    out-of-order seq=1
+[  320.00 ms] ACK SEND   ACK 6 (last in-order)
+[  330.00 ms] ACK RECV   ACK 6
+[  330.00 ms] WINDOW     cumulative ACK up to pkt 38, base=7
+[  330.00 ms] SEND       DATA seq=2 (pkt 42)  window: base=7 nextseqnum=2
+[  330.00 ms] ACK RECV   ACK 6
+[  330.00 ms] IGNORE     duplicate ACK 6
+[  330.00 ms] ACK RECV   ACK 6
+[  330.00 ms] IGNORE     duplicate ACK 6
+[  340.00 ms] RECV       DATA seq=2 (expected seq=7)
+[  340.00 ms] DISCARD    out-of-order seq=2
+[  340.00 ms] ACK SEND   ACK 6 (last in-order)
+[  350.00 ms] ACK RECV   ACK 6
+[  350.00 ms] IGNORE     duplicate ACK 6
+[  360.00 ms] TIMEOUT    resending all outstanding pkts 39..42
+[  360.00 ms] RETRANSMIT DATA seq=7 (pkt 39)  window: base=7 nextseqnum=3
+[  360.00 ms] RETRANSMIT DATA seq=0 (pkt 40)  window: base=7 nextseqnum=3
+[  360.00 ms] RETRANSMIT DATA seq=1 (pkt 41)  window: base=7 nextseqnum=3
+[  360.00 ms] LOSS       DATA seq=1 (pkt 41)
+[  360.00 ms] RETRANSMIT DATA seq=2 (pkt 42)  window: base=7 nextseqnum=3
+[  360.00 ms] LOSS       DATA seq=2 (pkt 42)
+[  370.00 ms] RECV       DATA seq=7 (expected seq=7)
+[  370.00 ms] DELIVER    pkt-39
+[  370.00 ms] ACK SEND   ACK 7 (cumulative)
+[  370.00 ms] RECV       DATA seq=0 (expected seq=0)
+[  370.00 ms] DELIVER    pkt-40
+[  370.00 ms] ACK SEND   ACK 0 (cumulative)
+[  380.00 ms] ACK RECV   ACK 7
+[  380.00 ms] WINDOW     cumulative ACK up to pkt 39, base=0
+[  380.00 ms] SEND       DATA seq=3 (pkt 43)  window: base=0 nextseqnum=3
+[  380.00 ms] ACK RECV   ACK 0
+[  380.00 ms] WINDOW     cumulative ACK up to pkt 40, base=1
+[  380.00 ms] SEND       DATA seq=4 (pkt 44)  window: base=1 nextseqnum=4
+[  390.00 ms] RECV       DATA seq=3 (expected seq=1)
+[  390.00 ms] DISCARD    out-of-order seq=3
+[  390.00 ms] ACK SEND   ACK 0 (last in-order)
+[  390.00 ms] RECV       DATA seq=4 (expected seq=1)
+[  390.00 ms] DISCARD    out-of-order seq=4
+[  390.00 ms] ACK SEND   ACK 0 (last in-order)
+[  400.00 ms] ACK RECV   ACK 0
+[  400.00 ms] IGNORE     duplicate ACK 0
+[  400.00 ms] ACK RECV   ACK 0
+[  400.00 ms] IGNORE     duplicate ACK 0
+[  410.00 ms] TIMEOUT    resending all outstanding pkts 41..44
+[  410.00 ms] RETRANSMIT DATA seq=1 (pkt 41)  window: base=1 nextseqnum=5
+[  410.00 ms] RETRANSMIT DATA seq=2 (pkt 42)  window: base=1 nextseqnum=5
+[  410.00 ms] RETRANSMIT DATA seq=3 (pkt 43)  window: base=1 nextseqnum=5
+[  410.00 ms] RETRANSMIT DATA seq=4 (pkt 44)  window: base=1 nextseqnum=5
+[  420.00 ms] RECV       DATA seq=1 (expected seq=1)
+[  420.00 ms] DELIVER    pkt-41
+[  420.00 ms] ACK SEND   ACK 1 (cumulative)
+[  420.00 ms] RECV       DATA seq=2 (expected seq=2)
+[  420.00 ms] DELIVER    pkt-42
+[  420.00 ms] ACK SEND   ACK 2 (cumulative)
+[  420.00 ms] RECV       DATA seq=3 (expected seq=3)
+[  420.00 ms] DELIVER    pkt-43
+[  420.00 ms] ACK SEND   ACK 3 (cumulative)
+[  420.00 ms] RECV       DATA seq=4 (expected seq=4)
+[  420.00 ms] DELIVER    pkt-44
+[  420.00 ms] ACK SEND   ACK 4 (cumulative)
+[  430.00 ms] ACK RECV   ACK 1
+[  430.00 ms] WINDOW     cumulative ACK up to pkt 41, base=2
+[  430.00 ms] SEND       DATA seq=5 (pkt 45)  window: base=2 nextseqnum=5
+[  430.00 ms] ACK RECV   ACK 2
+[  430.00 ms] WINDOW     cumulative ACK up to pkt 42, base=3
+[  430.00 ms] SEND       DATA seq=6 (pkt 46)  window: base=3 nextseqnum=6
+[  430.00 ms] ACK RECV   ACK 3
+[  430.00 ms] WINDOW     cumulative ACK up to pkt 43, base=4
+[  430.00 ms] SEND       DATA seq=7 (pkt 47)  window: base=4 nextseqnum=7
+[  430.00 ms] ACK RECV   ACK 4
+[  430.00 ms] WINDOW     cumulative ACK up to pkt 44, base=5
+[  430.00 ms] SEND       DATA seq=0 (pkt 48)  window: base=5 nextseqnum=0
+[  440.00 ms] RECV       DATA seq=5 (expected seq=5)
+[  440.00 ms] DELIVER    pkt-45
+[  440.00 ms] ACK SEND   ACK 5 (cumulative)
+[  440.00 ms] RECV       DATA seq=6 (expected seq=6)
+[  440.00 ms] DELIVER    pkt-46
+[  440.00 ms] ACK SEND   ACK 6 (cumulative)
+[  440.00 ms] RECV       DATA seq=7 (expected seq=7)
+[  440.00 ms] DELIVER    pkt-47
+[  440.00 ms] ACK SEND   ACK 7 (cumulative)
+[  440.00 ms] RECV       DATA seq=0 (expected seq=0)
+[  440.00 ms] DELIVER    pkt-48
+[  440.00 ms] ACK SEND   ACK 0 (cumulative)
+[  450.00 ms] ACK RECV   ACK 5
+[  450.00 ms] WINDOW     cumulative ACK up to pkt 45, base=6
+[  450.00 ms] SEND       DATA seq=1 (pkt 49)  window: base=6 nextseqnum=1
+[  450.00 ms] ACK RECV   ACK 6
+[  450.00 ms] WINDOW     cumulative ACK up to pkt 46, base=7
+[  450.00 ms] SEND       DATA seq=2 (pkt 50)  window: base=7 nextseqnum=2
+[  450.00 ms] LOSS       DATA seq=2 (pkt 50)
+[  450.00 ms] ACK RECV   ACK 7
+[  450.00 ms] WINDOW     cumulative ACK up to pkt 47, base=0
+[  450.00 ms] SEND       DATA seq=3 (pkt 51)  window: base=0 nextseqnum=3
+[  450.00 ms] ACK RECV   ACK 0
+[  450.00 ms] WINDOW     cumulative ACK up to pkt 48, base=1
+[  450.00 ms] SEND       DATA seq=4 (pkt 52)  window: base=1 nextseqnum=4
+[  460.00 ms] RECV       DATA seq=1 (expected seq=1)
+[  460.00 ms] DELIVER    pkt-49
+[  460.00 ms] ACK SEND   ACK 1 (cumulative)
+[  460.00 ms] LOSS       ACK 1
+[  460.00 ms] RECV       DATA seq=3 (expected seq=2)
+[  460.00 ms] DISCARD    out-of-order seq=3
+[  460.00 ms] ACK SEND   ACK 1 (last in-order)
+[  460.00 ms] RECV       DATA seq=4 (expected seq=2)
+[  460.00 ms] DISCARD    out-of-order seq=4
+[  460.00 ms] ACK SEND   ACK 1 (last in-order)
+[  470.00 ms] ACK RECV   ACK 1
+[  470.00 ms] WINDOW     cumulative ACK up to pkt 49, base=2
+[  470.00 ms] SEND       DATA seq=5 (pkt 53)  window: base=2 nextseqnum=5
+[  470.00 ms] ACK RECV   ACK 1
+[  470.00 ms] IGNORE     duplicate ACK 1
+[  480.00 ms] RECV       DATA seq=5 (expected seq=2)
+[  480.00 ms] DISCARD    out-of-order seq=5
+[  480.00 ms] ACK SEND   ACK 1 (last in-order)
+[  490.00 ms] ACK RECV   ACK 1
+[  490.00 ms] IGNORE     duplicate ACK 1
+[  500.00 ms] TIMEOUT    resending all outstanding pkts 50..53
+[  500.00 ms] RETRANSMIT DATA seq=2 (pkt 50)  window: base=2 nextseqnum=6
+[  500.00 ms] RETRANSMIT DATA seq=3 (pkt 51)  window: base=2 nextseqnum=6
+[  500.00 ms] RETRANSMIT DATA seq=4 (pkt 52)  window: base=2 nextseqnum=6
+[  500.00 ms] LOSS       DATA seq=4 (pkt 52)
+[  500.00 ms] RETRANSMIT DATA seq=5 (pkt 53)  window: base=2 nextseqnum=6
+[  510.00 ms] RECV       DATA seq=2 (expected seq=2)
+[  510.00 ms] DELIVER    pkt-50
+[  510.00 ms] ACK SEND   ACK 2 (cumulative)
+[  510.00 ms] RECV       DATA seq=3 (expected seq=3)
+[  510.00 ms] DELIVER    pkt-51
+[  510.00 ms] ACK SEND   ACK 3 (cumulative)
+[  510.00 ms] RECV       DATA seq=5 (expected seq=4)
+[  510.00 ms] DISCARD    out-of-order seq=5
+[  510.00 ms] ACK SEND   ACK 3 (last in-order)
+[  520.00 ms] ACK RECV   ACK 2
+[  520.00 ms] WINDOW     cumulative ACK up to pkt 50, base=3
+[  520.00 ms] SEND       DATA seq=6 (pkt 54)  window: base=3 nextseqnum=6
+[  520.00 ms] ACK RECV   ACK 3
+[  520.00 ms] WINDOW     cumulative ACK up to pkt 51, base=4
+[  520.00 ms] SEND       DATA seq=7 (pkt 55)  window: base=4 nextseqnum=7
+[  520.00 ms] ACK RECV   ACK 3
+[  520.00 ms] IGNORE     duplicate ACK 3
+[  530.00 ms] RECV       DATA seq=6 (expected seq=4)
+[  530.00 ms] DISCARD    out-of-order seq=6
+[  530.00 ms] ACK SEND   ACK 3 (last in-order)
+[  530.00 ms] RECV       DATA seq=7 (expected seq=4)
+[  530.00 ms] DISCARD    out-of-order seq=7
+[  530.00 ms] ACK SEND   ACK 3 (last in-order)
+[  540.00 ms] ACK RECV   ACK 3
+[  540.00 ms] IGNORE     duplicate ACK 3
+[  540.00 ms] ACK RECV   ACK 3
+[  540.00 ms] IGNORE     duplicate ACK 3
+[  550.00 ms] TIMEOUT    resending all outstanding pkts 52..55
+[  550.00 ms] RETRANSMIT DATA seq=4 (pkt 52)  window: base=4 nextseqnum=0
+[  550.00 ms] LOSS       DATA seq=4 (pkt 52)
+[  550.00 ms] RETRANSMIT DATA seq=5 (pkt 53)  window: base=4 nextseqnum=0
+[  550.00 ms] RETRANSMIT DATA seq=6 (pkt 54)  window: base=4 nextseqnum=0
+[  550.00 ms] RETRANSMIT DATA seq=7 (pkt 55)  window: base=4 nextseqnum=0
+[  560.00 ms] RECV       DATA seq=5 (expected seq=4)
+[  560.00 ms] DISCARD    out-of-order seq=5
+[  560.00 ms] ACK SEND   ACK 3 (last in-order)
+[  560.00 ms] RECV       DATA seq=6 (expected seq=4)
+[  560.00 ms] DISCARD    out-of-order seq=6
+[  560.00 ms] ACK SEND   ACK 3 (last in-order)
+[  560.00 ms] RECV       DATA seq=7 (expected seq=4)
+[  560.00 ms] DISCARD    out-of-order seq=7
+[  560.00 ms] ACK SEND   ACK 3 (last in-order)
+[  560.00 ms] LOSS       ACK 3
+[  570.00 ms] ACK RECV   ACK 3
+[  570.00 ms] IGNORE     duplicate ACK 3
+[  570.00 ms] ACK RECV   ACK 3
+[  570.00 ms] IGNORE     duplicate ACK 3
+[  580.00 ms] TIMEOUT    resending all outstanding pkts 52..55
+[  580.00 ms] RETRANSMIT DATA seq=4 (pkt 52)  window: base=4 nextseqnum=0
+[  580.00 ms] RETRANSMIT DATA seq=5 (pkt 53)  window: base=4 nextseqnum=0
+[  580.00 ms] RETRANSMIT DATA seq=6 (pkt 54)  window: base=4 nextseqnum=0
+[  580.00 ms] RETRANSMIT DATA seq=7 (pkt 55)  window: base=4 nextseqnum=0
+[  590.00 ms] RECV       DATA seq=4 (expected seq=4)
+[  590.00 ms] DELIVER    pkt-52
+[  590.00 ms] ACK SEND   ACK 4 (cumulative)
+[  590.00 ms] RECV       DATA seq=5 (expected seq=5)
+[  590.00 ms] DELIVER    pkt-53
+[  590.00 ms] ACK SEND   ACK 5 (cumulative)
+[  590.00 ms] RECV       DATA seq=6 (expected seq=6)
+[  590.00 ms] DELIVER    pkt-54
+[  590.00 ms] ACK SEND   ACK 6 (cumulative)
+[  590.00 ms] RECV       DATA seq=7 (expected seq=7)
+[  590.00 ms] DELIVER    pkt-55
+[  590.00 ms] ACK SEND   ACK 7 (cumulative)
+[  600.00 ms] ACK RECV   ACK 4
+[  600.00 ms] WINDOW     cumulative ACK up to pkt 52, base=5
+[  600.00 ms] SEND       DATA seq=0 (pkt 56)  window: base=5 nextseqnum=0
+[  600.00 ms] LOSS       DATA seq=0 (pkt 56)
+[  600.00 ms] ACK RECV   ACK 5
+[  600.00 ms] WINDOW     cumulative ACK up to pkt 53, base=6
+[  600.00 ms] SEND       DATA seq=1 (pkt 57)  window: base=6 nextseqnum=1
+[  600.00 ms] ACK RECV   ACK 6
+[  600.00 ms] WINDOW     cumulative ACK up to pkt 54, base=7
+[  600.00 ms] SEND       DATA seq=2 (pkt 58)  window: base=7 nextseqnum=2
+[  600.00 ms] ACK RECV   ACK 7
+[  600.00 ms] WINDOW     cumulative ACK up to pkt 55, base=0
+[  600.00 ms] SEND       DATA seq=3 (pkt 59)  window: base=0 nextseqnum=3
+[  610.00 ms] RECV       DATA seq=1 (expected seq=0)
+[  610.00 ms] DISCARD    out-of-order seq=1
+[  610.00 ms] ACK SEND   ACK 7 (last in-order)
+[  610.00 ms] RECV       DATA seq=2 (expected seq=0)
+[  610.00 ms] DISCARD    out-of-order seq=2
+[  610.00 ms] ACK SEND   ACK 7 (last in-order)
+[  610.00 ms] RECV       DATA seq=3 (expected seq=0)
+[  610.00 ms] DISCARD    out-of-order seq=3
+[  610.00 ms] ACK SEND   ACK 7 (last in-order)
+[  620.00 ms] ACK RECV   ACK 7
+[  620.00 ms] IGNORE     duplicate ACK 7
+[  620.00 ms] ACK RECV   ACK 7
+[  620.00 ms] IGNORE     duplicate ACK 7
+[  620.00 ms] ACK RECV   ACK 7
+[  620.00 ms] IGNORE     duplicate ACK 7
+[  630.00 ms] TIMEOUT    resending all outstanding pkts 56..59
+[  630.00 ms] RETRANSMIT DATA seq=0 (pkt 56)  window: base=0 nextseqnum=4
+[  630.00 ms] RETRANSMIT DATA seq=1 (pkt 57)  window: base=0 nextseqnum=4
+[  630.00 ms] RETRANSMIT DATA seq=2 (pkt 58)  window: base=0 nextseqnum=4
+[  630.00 ms] RETRANSMIT DATA seq=3 (pkt 59)  window: base=0 nextseqnum=4
+[  640.00 ms] RECV       DATA seq=0 (expected seq=0)
+[  640.00 ms] DELIVER    pkt-56
+[  640.00 ms] ACK SEND   ACK 0 (cumulative)
+[  640.00 ms] RECV       DATA seq=1 (expected seq=1)
+[  640.00 ms] DELIVER    pkt-57
+[  640.00 ms] ACK SEND   ACK 1 (cumulative)
+[  640.00 ms] RECV       DATA seq=2 (expected seq=2)
+[  640.00 ms] DELIVER    pkt-58
+[  640.00 ms] ACK SEND   ACK 2 (cumulative)
+[  640.00 ms] RECV       DATA seq=3 (expected seq=3)
+[  640.00 ms] DELIVER    pkt-59
+[  640.00 ms] ACK SEND   ACK 3 (cumulative)
+[  650.00 ms] ACK RECV   ACK 0
+[  650.00 ms] WINDOW     cumulative ACK up to pkt 56, base=1
+[  650.00 ms] SEND       DATA seq=4 (pkt 60)  window: base=1 nextseqnum=4
+[  650.00 ms] ACK RECV   ACK 1
+[  650.00 ms] WINDOW     cumulative ACK up to pkt 57, base=2
+[  650.00 ms] SEND       DATA seq=5 (pkt 61)  window: base=2 nextseqnum=5
+[  650.00 ms] ACK RECV   ACK 2
+[  650.00 ms] WINDOW     cumulative ACK up to pkt 58, base=3
+[  650.00 ms] SEND       DATA seq=6 (pkt 62)  window: base=3 nextseqnum=6
+[  650.00 ms] ACK RECV   ACK 3
+[  650.00 ms] WINDOW     cumulative ACK up to pkt 59, base=4
+[  650.00 ms] SEND       DATA seq=7 (pkt 63)  window: base=4 nextseqnum=7
+[  660.00 ms] RECV       DATA seq=4 (expected seq=4)
+[  660.00 ms] DELIVER    pkt-60
+[  660.00 ms] ACK SEND   ACK 4 (cumulative)
+[  660.00 ms] RECV       DATA seq=5 (expected seq=5)
+[  660.00 ms] DELIVER    pkt-61
+[  660.00 ms] ACK SEND   ACK 5 (cumulative)
+[  660.00 ms] LOSS       ACK 5
+[  660.00 ms] RECV       DATA seq=6 (expected seq=6)
+[  660.00 ms] DELIVER    pkt-62
+[  660.00 ms] ACK SEND   ACK 6 (cumulative)
+[  660.00 ms] RECV       DATA seq=7 (expected seq=7)
+[  660.00 ms] DELIVER    pkt-63
+[  660.00 ms] ACK SEND   ACK 7 (cumulative)
+[  670.00 ms] ACK RECV   ACK 4
+[  670.00 ms] WINDOW     cumulative ACK up to pkt 60, base=5
+[  670.00 ms] SEND       DATA seq=0 (pkt 64)  window: base=5 nextseqnum=0
+[  670.00 ms] ACK RECV   ACK 6
+[  670.00 ms] WINDOW     cumulative ACK up to pkt 62, base=7
+[  670.00 ms] SEND       DATA seq=1 (pkt 65)  window: base=7 nextseqnum=1
+[  670.00 ms] LOSS       DATA seq=1 (pkt 65)
+[  670.00 ms] SEND       DATA seq=2 (pkt 66)  window: base=7 nextseqnum=2
+[  670.00 ms] ACK RECV   ACK 7
+[  670.00 ms] WINDOW     cumulative ACK up to pkt 63, base=0
+[  670.00 ms] SEND       DATA seq=3 (pkt 67)  window: base=0 nextseqnum=3
+[  680.00 ms] RECV       DATA seq=0 (expected seq=0)
+[  680.00 ms] DELIVER    pkt-64
+[  680.00 ms] ACK SEND   ACK 0 (cumulative)
+[  680.00 ms] RECV       DATA seq=2 (expected seq=1)
+[  680.00 ms] DISCARD    out-of-order seq=2
+[  680.00 ms] ACK SEND   ACK 0 (last in-order)
+[  680.00 ms] RECV       DATA seq=3 (expected seq=1)
+[  680.00 ms] DISCARD    out-of-order seq=3
+[  680.00 ms] ACK SEND   ACK 0 (last in-order)
+[  690.00 ms] ACK RECV   ACK 0
+[  690.00 ms] WINDOW     cumulative ACK up to pkt 64, base=1
+[  690.00 ms] SEND       DATA seq=4 (pkt 68)  window: base=1 nextseqnum=4
+[  690.00 ms] ACK RECV   ACK 0
+[  690.00 ms] IGNORE     duplicate ACK 0
+[  690.00 ms] ACK RECV   ACK 0
+[  690.00 ms] IGNORE     duplicate ACK 0
+[  700.00 ms] RECV       DATA seq=4 (expected seq=1)
+[  700.00 ms] DISCARD    out-of-order seq=4
+[  700.00 ms] ACK SEND   ACK 0 (last in-order)
+[  710.00 ms] ACK RECV   ACK 0
+[  710.00 ms] IGNORE     duplicate ACK 0
+[  720.00 ms] TIMEOUT    resending all outstanding pkts 65..68
+[  720.00 ms] RETRANSMIT DATA seq=1 (pkt 65)  window: base=1 nextseqnum=5
+[  720.00 ms] RETRANSMIT DATA seq=2 (pkt 66)  window: base=1 nextseqnum=5
+[  720.00 ms] RETRANSMIT DATA seq=3 (pkt 67)  window: base=1 nextseqnum=5
+[  720.00 ms] RETRANSMIT DATA seq=4 (pkt 68)  window: base=1 nextseqnum=5
+[  730.00 ms] RECV       DATA seq=1 (expected seq=1)
+[  730.00 ms] DELIVER    pkt-65
+[  730.00 ms] ACK SEND   ACK 1 (cumulative)
+[  730.00 ms] RECV       DATA seq=2 (expected seq=2)
+[  730.00 ms] DELIVER    pkt-66
+[  730.00 ms] ACK SEND   ACK 2 (cumulative)
+[  730.00 ms] RECV       DATA seq=3 (expected seq=3)
+[  730.00 ms] DELIVER    pkt-67
+[  730.00 ms] ACK SEND   ACK 3 (cumulative)
+[  730.00 ms] RECV       DATA seq=4 (expected seq=4)
+[  730.00 ms] DELIVER    pkt-68
+[  730.00 ms] ACK SEND   ACK 4 (cumulative)
+[  740.00 ms] ACK RECV   ACK 1
+[  740.00 ms] WINDOW     cumulative ACK up to pkt 65, base=2
+[  740.00 ms] SEND       DATA seq=5 (pkt 69)  window: base=2 nextseqnum=5
+[  740.00 ms] ACK RECV   ACK 2
+[  740.00 ms] WINDOW     cumulative ACK up to pkt 66, base=3
+[  740.00 ms] SEND       DATA seq=6 (pkt 70)  window: base=3 nextseqnum=6
+[  740.00 ms] ACK RECV   ACK 3
+[  740.00 ms] WINDOW     cumulative ACK up to pkt 67, base=4
+[  740.00 ms] SEND       DATA seq=7 (pkt 71)  window: base=4 nextseqnum=7
+[  740.00 ms] ACK RECV   ACK 4
+[  740.00 ms] WINDOW     cumulative ACK up to pkt 68, base=5
+[  740.00 ms] SEND       DATA seq=0 (pkt 72)  window: base=5 nextseqnum=0
+[  740.00 ms] LOSS       DATA seq=0 (pkt 72)
+[  750.00 ms] RECV       DATA seq=5 (expected seq=5)
+[  750.00 ms] DELIVER    pkt-69
+[  750.00 ms] ACK SEND   ACK 5 (cumulative)
+[  750.00 ms] RECV       DATA seq=6 (expected seq=6)
+[  750.00 ms] DELIVER    pkt-70
+[  750.00 ms] ACK SEND   ACK 6 (cumulative)
+[  750.00 ms] RECV       DATA seq=7 (expected seq=7)
+[  750.00 ms] DELIVER    pkt-71
+[  750.00 ms] ACK SEND   ACK 7 (cumulative)
+[  760.00 ms] ACK RECV   ACK 5
+[  760.00 ms] WINDOW     cumulative ACK up to pkt 69, base=6
+[  760.00 ms] SEND       DATA seq=1 (pkt 73)  window: base=6 nextseqnum=1
+[  760.00 ms] ACK RECV   ACK 6
+[  760.00 ms] WINDOW     cumulative ACK up to pkt 70, base=7
+[  760.00 ms] SEND       DATA seq=2 (pkt 74)  window: base=7 nextseqnum=2
+[  760.00 ms] ACK RECV   ACK 7
+[  760.00 ms] WINDOW     cumulative ACK up to pkt 71, base=0
+[  760.00 ms] SEND       DATA seq=3 (pkt 75)  window: base=0 nextseqnum=3
+[  770.00 ms] RECV       DATA seq=1 (expected seq=0)
+[  770.00 ms] DISCARD    out-of-order seq=1
+[  770.00 ms] ACK SEND   ACK 7 (last in-order)
+[  770.00 ms] RECV       DATA seq=2 (expected seq=0)
+[  770.00 ms] DISCARD    out-of-order seq=2
+[  770.00 ms] ACK SEND   ACK 7 (last in-order)
+[  770.00 ms] RECV       DATA seq=3 (expected seq=0)
+[  770.00 ms] DISCARD    out-of-order seq=3
+[  770.00 ms] ACK SEND   ACK 7 (last in-order)
+[  770.00 ms] LOSS       ACK 7
+[  780.00 ms] ACK RECV   ACK 7
+[  780.00 ms] IGNORE     duplicate ACK 7
+[  780.00 ms] ACK RECV   ACK 7
+[  780.00 ms] IGNORE     duplicate ACK 7
+[  790.00 ms] TIMEOUT    resending all outstanding pkts 72..75
+[  790.00 ms] RETRANSMIT DATA seq=0 (pkt 72)  window: base=0 nextseqnum=4
+[  790.00 ms] RETRANSMIT DATA seq=1 (pkt 73)  window: base=0 nextseqnum=4
+[  790.00 ms] RETRANSMIT DATA seq=2 (pkt 74)  window: base=0 nextseqnum=4
+[  790.00 ms] RETRANSMIT DATA seq=3 (pkt 75)  window: base=0 nextseqnum=4
+[  800.00 ms] RECV       DATA seq=0 (expected seq=0)
+[  800.00 ms] DELIVER    pkt-72
+[  800.00 ms] ACK SEND   ACK 0 (cumulative)
+[  800.00 ms] RECV       DATA seq=1 (expected seq=1)
+[  800.00 ms] DELIVER    pkt-73
+[  800.00 ms] ACK SEND   ACK 1 (cumulative)
+[  800.00 ms] RECV       DATA seq=2 (expected seq=2)
+[  800.00 ms] DELIVER    pkt-74
+[  800.00 ms] ACK SEND   ACK 2 (cumulative)
+[  800.00 ms] RECV       DATA seq=3 (expected seq=3)
+[  800.00 ms] DELIVER    pkt-75
+[  800.00 ms] ACK SEND   ACK 3 (cumulative)
+[  810.00 ms] ACK RECV   ACK 0
+[  810.00 ms] WINDOW     cumulative ACK up to pkt 72, base=1
+[  810.00 ms] SEND       DATA seq=4 (pkt 76)  window: base=1 nextseqnum=4
+[  810.00 ms] ACK RECV   ACK 1
+[  810.00 ms] WINDOW     cumulative ACK up to pkt 73, base=2
+[  810.00 ms] SEND       DATA seq=5 (pkt 77)  window: base=2 nextseqnum=5
+[  810.00 ms] ACK RECV   ACK 2
+[  810.00 ms] WINDOW     cumulative ACK up to pkt 74, base=3
+[  810.00 ms] SEND       DATA seq=6 (pkt 78)  window: base=3 nextseqnum=6
+[  810.00 ms] ACK RECV   ACK 3
+[  810.00 ms] WINDOW     cumulative ACK up to pkt 75, base=4
+[  810.00 ms] SEND       DATA seq=7 (pkt 79)  window: base=4 nextseqnum=7
+[  820.00 ms] RECV       DATA seq=4 (expected seq=4)
+[  820.00 ms] DELIVER    pkt-76
+[  820.00 ms] ACK SEND   ACK 4 (cumulative)
+[  820.00 ms] RECV       DATA seq=5 (expected seq=5)
+[  820.00 ms] DELIVER    pkt-77
+[  820.00 ms] ACK SEND   ACK 5 (cumulative)
+[  820.00 ms] RECV       DATA seq=6 (expected seq=6)
+[  820.00 ms] DELIVER    pkt-78
+[  820.00 ms] ACK SEND   ACK 6 (cumulative)
+[  820.00 ms] LOSS       ACK 6
+[  820.00 ms] RECV       DATA seq=7 (expected seq=7)
+[  820.00 ms] DELIVER    pkt-79
+[  820.00 ms] ACK SEND   ACK 7 (cumulative)
+[  830.00 ms] ACK RECV   ACK 4
+[  830.00 ms] WINDOW     cumulative ACK up to pkt 76, base=5
+[  830.00 ms] SEND       DATA seq=0 (pkt 80)  window: base=5 nextseqnum=0
+[  830.00 ms] ACK RECV   ACK 5
+[  830.00 ms] WINDOW     cumulative ACK up to pkt 77, base=6
+[  830.00 ms] SEND       DATA seq=1 (pkt 81)  window: base=6 nextseqnum=1
+[  830.00 ms] LOSS       DATA seq=1 (pkt 81)
+[  830.00 ms] ACK RECV   ACK 7
+[  830.00 ms] WINDOW     cumulative ACK up to pkt 79, base=0
+[  830.00 ms] SEND       DATA seq=2 (pkt 82)  window: base=0 nextseqnum=2
+[  830.00 ms] SEND       DATA seq=3 (pkt 83)  window: base=0 nextseqnum=3
+[  840.00 ms] RECV       DATA seq=0 (expected seq=0)
+[  840.00 ms] DELIVER    pkt-80
+[  840.00 ms] ACK SEND   ACK 0 (cumulative)
+[  840.00 ms] RECV       DATA seq=2 (expected seq=1)
+[  840.00 ms] DISCARD    out-of-order seq=2
+[  840.00 ms] ACK SEND   ACK 0 (last in-order)
+[  840.00 ms] RECV       DATA seq=3 (expected seq=1)
+[  840.00 ms] DISCARD    out-of-order seq=3
+[  840.00 ms] ACK SEND   ACK 0 (last in-order)
+[  850.00 ms] ACK RECV   ACK 0
+[  850.00 ms] WINDOW     cumulative ACK up to pkt 80, base=1
+[  850.00 ms] SEND       DATA seq=4 (pkt 84)  window: base=1 nextseqnum=4
+[  850.00 ms] ACK RECV   ACK 0
+[  850.00 ms] IGNORE     duplicate ACK 0
+[  850.00 ms] ACK RECV   ACK 0
+[  850.00 ms] IGNORE     duplicate ACK 0
+[  860.00 ms] RECV       DATA seq=4 (expected seq=1)
+[  860.00 ms] DISCARD    out-of-order seq=4
+[  860.00 ms] ACK SEND   ACK 0 (last in-order)
+[  870.00 ms] ACK RECV   ACK 0
+[  870.00 ms] IGNORE     duplicate ACK 0
+[  880.00 ms] TIMEOUT    resending all outstanding pkts 81..84
+[  880.00 ms] RETRANSMIT DATA seq=1 (pkt 81)  window: base=1 nextseqnum=5
+[  880.00 ms] RETRANSMIT DATA seq=2 (pkt 82)  window: base=1 nextseqnum=5
+[  880.00 ms] LOSS       DATA seq=2 (pkt 82)
+[  880.00 ms] RETRANSMIT DATA seq=3 (pkt 83)  window: base=1 nextseqnum=5
+[  880.00 ms] LOSS       DATA seq=3 (pkt 83)
+[  880.00 ms] RETRANSMIT DATA seq=4 (pkt 84)  window: base=1 nextseqnum=5
+[  890.00 ms] RECV       DATA seq=1 (expected seq=1)
+[  890.00 ms] DELIVER    pkt-81
+[  890.00 ms] ACK SEND   ACK 1 (cumulative)
+[  890.00 ms] RECV       DATA seq=4 (expected seq=2)
+[  890.00 ms] DISCARD    out-of-order seq=4
+[  890.00 ms] ACK SEND   ACK 1 (last in-order)
+[  900.00 ms] ACK RECV   ACK 1
+[  900.00 ms] WINDOW     cumulative ACK up to pkt 81, base=2
+[  900.00 ms] SEND       DATA seq=5 (pkt 85)  window: base=2 nextseqnum=5
+[  900.00 ms] ACK RECV   ACK 1
+[  900.00 ms] IGNORE     duplicate ACK 1
+[  910.00 ms] RECV       DATA seq=5 (expected seq=2)
+[  910.00 ms] DISCARD    out-of-order seq=5
+[  910.00 ms] ACK SEND   ACK 1 (last in-order)
+[  920.00 ms] ACK RECV   ACK 1
+[  920.00 ms] IGNORE     duplicate ACK 1
+[  930.00 ms] TIMEOUT    resending all outstanding pkts 82..85
+[  930.00 ms] RETRANSMIT DATA seq=2 (pkt 82)  window: base=2 nextseqnum=6
+[  930.00 ms] RETRANSMIT DATA seq=3 (pkt 83)  window: base=2 nextseqnum=6
+[  930.00 ms] LOSS       DATA seq=3 (pkt 83)
+[  930.00 ms] RETRANSMIT DATA seq=4 (pkt 84)  window: base=2 nextseqnum=6
+[  930.00 ms] RETRANSMIT DATA seq=5 (pkt 85)  window: base=2 nextseqnum=6
+[  940.00 ms] RECV       DATA seq=2 (expected seq=2)
+[  940.00 ms] DELIVER    pkt-82
+[  940.00 ms] ACK SEND   ACK 2 (cumulative)
+[  940.00 ms] RECV       DATA seq=4 (expected seq=3)
+[  940.00 ms] DISCARD    out-of-order seq=4
+[  940.00 ms] ACK SEND   ACK 2 (last in-order)
+[  940.00 ms] RECV       DATA seq=5 (expected seq=3)
+[  940.00 ms] DISCARD    out-of-order seq=5
+[  940.00 ms] ACK SEND   ACK 2 (last in-order)
+[  940.00 ms] LOSS       ACK 2
+[  950.00 ms] ACK RECV   ACK 2
+[  950.00 ms] WINDOW     cumulative ACK up to pkt 82, base=3
+[  950.00 ms] SEND       DATA seq=6 (pkt 86)  window: base=3 nextseqnum=6
+[  950.00 ms] ACK RECV   ACK 2
+[  950.00 ms] IGNORE     duplicate ACK 2
+[  960.00 ms] RECV       DATA seq=6 (expected seq=3)
+[  960.00 ms] DISCARD    out-of-order seq=6
+[  960.00 ms] ACK SEND   ACK 2 (last in-order)
+[  960.00 ms] LOSS       ACK 2
+[  980.00 ms] TIMEOUT    resending all outstanding pkts 83..86
+[  980.00 ms] RETRANSMIT DATA seq=3 (pkt 83)  window: base=3 nextseqnum=7
+[  980.00 ms] RETRANSMIT DATA seq=4 (pkt 84)  window: base=3 nextseqnum=7
+[  980.00 ms] RETRANSMIT DATA seq=5 (pkt 85)  window: base=3 nextseqnum=7
+[  980.00 ms] RETRANSMIT DATA seq=6 (pkt 86)  window: base=3 nextseqnum=7
+[  990.00 ms] RECV       DATA seq=3 (expected seq=3)
+[  990.00 ms] DELIVER    pkt-83
+[  990.00 ms] ACK SEND   ACK 3 (cumulative)
+[  990.00 ms] RECV       DATA seq=4 (expected seq=4)
+[  990.00 ms] DELIVER    pkt-84
+[  990.00 ms] ACK SEND   ACK 4 (cumulative)
+[  990.00 ms] RECV       DATA seq=5 (expected seq=5)
+[  990.00 ms] DELIVER    pkt-85
+[  990.00 ms] ACK SEND   ACK 5 (cumulative)
+[  990.00 ms] RECV       DATA seq=6 (expected seq=6)
+[  990.00 ms] DELIVER    pkt-86
+[  990.00 ms] ACK SEND   ACK 6 (cumulative)
+[ 1000.00 ms] ACK RECV   ACK 3
+[ 1000.00 ms] WINDOW     cumulative ACK up to pkt 83, base=4
+[ 1000.00 ms] SEND       DATA seq=7 (pkt 87)  window: base=4 nextseqnum=7
+[ 1000.00 ms] ACK RECV   ACK 4
+[ 1000.00 ms] WINDOW     cumulative ACK up to pkt 84, base=5
+[ 1000.00 ms] SEND       DATA seq=0 (pkt 88)  window: base=5 nextseqnum=0
+[ 1000.00 ms] ACK RECV   ACK 5
+[ 1000.00 ms] WINDOW     cumulative ACK up to pkt 85, base=6
+[ 1000.00 ms] SEND       DATA seq=1 (pkt 89)  window: base=6 nextseqnum=1
+[ 1000.00 ms] ACK RECV   ACK 6
+[ 1000.00 ms] WINDOW     cumulative ACK up to pkt 86, base=7
+[ 1000.00 ms] SEND       DATA seq=2 (pkt 90)  window: base=7 nextseqnum=2
+[ 1010.00 ms] RECV       DATA seq=7 (expected seq=7)
+[ 1010.00 ms] DELIVER    pkt-87
+[ 1010.00 ms] ACK SEND   ACK 7 (cumulative)
+[ 1010.00 ms] RECV       DATA seq=0 (expected seq=0)
+[ 1010.00 ms] DELIVER    pkt-88
+[ 1010.00 ms] ACK SEND   ACK 0 (cumulative)
+[ 1010.00 ms] RECV       DATA seq=1 (expected seq=1)
+[ 1010.00 ms] DELIVER    pkt-89
+[ 1010.00 ms] ACK SEND   ACK 1 (cumulative)
+[ 1010.00 ms] RECV       DATA seq=2 (expected seq=2)
+[ 1010.00 ms] DELIVER    pkt-90
+[ 1010.00 ms] ACK SEND   ACK 2 (cumulative)
+[ 1020.00 ms] ACK RECV   ACK 7
+[ 1020.00 ms] WINDOW     cumulative ACK up to pkt 87, base=0
+[ 1020.00 ms] SEND       DATA seq=3 (pkt 91)  window: base=0 nextseqnum=3
+[ 1020.00 ms] ACK RECV   ACK 0
+[ 1020.00 ms] WINDOW     cumulative ACK up to pkt 88, base=1
+[ 1020.00 ms] SEND       DATA seq=4 (pkt 92)  window: base=1 nextseqnum=4
+[ 1020.00 ms] ACK RECV   ACK 1
+[ 1020.00 ms] WINDOW     cumulative ACK up to pkt 89, base=2
+[ 1020.00 ms] SEND       DATA seq=5 (pkt 93)  window: base=2 nextseqnum=5
+[ 1020.00 ms] LOSS       DATA seq=5 (pkt 93)
+[ 1020.00 ms] ACK RECV   ACK 2
+[ 1020.00 ms] WINDOW     cumulative ACK up to pkt 90, base=3
+[ 1020.00 ms] SEND       DATA seq=6 (pkt 94)  window: base=3 nextseqnum=6
+[ 1030.00 ms] RECV       DATA seq=3 (expected seq=3)
+[ 1030.00 ms] DELIVER    pkt-91
+[ 1030.00 ms] ACK SEND   ACK 3 (cumulative)
+[ 1030.00 ms] RECV       DATA seq=4 (expected seq=4)
+[ 1030.00 ms] DELIVER    pkt-92
+[ 1030.00 ms] ACK SEND   ACK 4 (cumulative)
+[ 1030.00 ms] RECV       DATA seq=6 (expected seq=5)
+[ 1030.00 ms] DISCARD    out-of-order seq=6
+[ 1030.00 ms] ACK SEND   ACK 4 (last in-order)
+[ 1040.00 ms] ACK RECV   ACK 3
+[ 1040.00 ms] WINDOW     cumulative ACK up to pkt 91, base=4
+[ 1040.00 ms] SEND       DATA seq=7 (pkt 95)  window: base=4 nextseqnum=7
+[ 1040.00 ms] ACK RECV   ACK 4
+[ 1040.00 ms] WINDOW     cumulative ACK up to pkt 92, base=5
+[ 1040.00 ms] SEND       DATA seq=0 (pkt 96)  window: base=5 nextseqnum=0
+[ 1040.00 ms] ACK RECV   ACK 4
+[ 1040.00 ms] IGNORE     duplicate ACK 4
+[ 1050.00 ms] RECV       DATA seq=7 (expected seq=5)
+[ 1050.00 ms] DISCARD    out-of-order seq=7
+[ 1050.00 ms] ACK SEND   ACK 4 (last in-order)
+[ 1050.00 ms] RECV       DATA seq=0 (expected seq=5)
+[ 1050.00 ms] DISCARD    out-of-order seq=0
+[ 1050.00 ms] ACK SEND   ACK 4 (last in-order)
+[ 1060.00 ms] ACK RECV   ACK 4
+[ 1060.00 ms] IGNORE     duplicate ACK 4
+[ 1060.00 ms] ACK RECV   ACK 4
+[ 1060.00 ms] IGNORE     duplicate ACK 4
+[ 1070.00 ms] TIMEOUT    resending all outstanding pkts 93..96
+[ 1070.00 ms] RETRANSMIT DATA seq=5 (pkt 93)  window: base=5 nextseqnum=1
+[ 1070.00 ms] RETRANSMIT DATA seq=6 (pkt 94)  window: base=5 nextseqnum=1
+[ 1070.00 ms] RETRANSMIT DATA seq=7 (pkt 95)  window: base=5 nextseqnum=1
+[ 1070.00 ms] RETRANSMIT DATA seq=0 (pkt 96)  window: base=5 nextseqnum=1
+[ 1080.00 ms] RECV       DATA seq=5 (expected seq=5)
+[ 1080.00 ms] DELIVER    pkt-93
+[ 1080.00 ms] ACK SEND   ACK 5 (cumulative)
+[ 1080.00 ms] RECV       DATA seq=6 (expected seq=6)
+[ 1080.00 ms] DELIVER    pkt-94
+[ 1080.00 ms] ACK SEND   ACK 6 (cumulative)
+[ 1080.00 ms] RECV       DATA seq=7 (expected seq=7)
+[ 1080.00 ms] DELIVER    pkt-95
+[ 1080.00 ms] ACK SEND   ACK 7 (cumulative)
+[ 1080.00 ms] RECV       DATA seq=0 (expected seq=0)
+[ 1080.00 ms] DELIVER    pkt-96
+[ 1080.00 ms] ACK SEND   ACK 0 (cumulative)
+[ 1090.00 ms] ACK RECV   ACK 5
+[ 1090.00 ms] WINDOW     cumulative ACK up to pkt 93, base=6
+[ 1090.00 ms] SEND       DATA seq=1 (pkt 97)  window: base=6 nextseqnum=1
+[ 1090.00 ms] ACK RECV   ACK 6
+[ 1090.00 ms] WINDOW     cumulative ACK up to pkt 94, base=7
+[ 1090.00 ms] SEND       DATA seq=2 (pkt 98)  window: base=7 nextseqnum=2
+[ 1090.00 ms] ACK RECV   ACK 7
+[ 1090.00 ms] WINDOW     cumulative ACK up to pkt 95, base=0
+[ 1090.00 ms] SEND       DATA seq=3 (pkt 99)  window: base=0 nextseqnum=3
+[ 1090.00 ms] ACK RECV   ACK 0
+[ 1090.00 ms] WINDOW     cumulative ACK up to pkt 96, base=1
+[ 1090.00 ms] SEND       DATA seq=4 (pkt 100)  window: base=1 nextseqnum=4
+[ 1100.00 ms] RECV       DATA seq=1 (expected seq=1)
+[ 1100.00 ms] DELIVER    pkt-97
+[ 1100.00 ms] ACK SEND   ACK 1 (cumulative)
+[ 1100.00 ms] RECV       DATA seq=2 (expected seq=2)
+[ 1100.00 ms] DELIVER    pkt-98
+[ 1100.00 ms] ACK SEND   ACK 2 (cumulative)
+[ 1100.00 ms] RECV       DATA seq=3 (expected seq=3)
+[ 1100.00 ms] DELIVER    pkt-99
+[ 1100.00 ms] ACK SEND   ACK 3 (cumulative)
+[ 1100.00 ms] RECV       DATA seq=4 (expected seq=4)
+[ 1100.00 ms] DELIVER    pkt-100
+[ 1100.00 ms] ACK SEND   ACK 4 (cumulative)
+[ 1110.00 ms] ACK RECV   ACK 1
+[ 1110.00 ms] WINDOW     cumulative ACK up to pkt 97, base=2
+[ 1110.00 ms] SEND       DATA seq=5 (pkt 101)  window: base=2 nextseqnum=5
+[ 1110.00 ms] ACK RECV   ACK 2
+[ 1110.00 ms] WINDOW     cumulative ACK up to pkt 98, base=3
+[ 1110.00 ms] SEND       DATA seq=6 (pkt 102)  window: base=3 nextseqnum=6
+[ 1110.00 ms] LOSS       DATA seq=6 (pkt 102)
+[ 1110.00 ms] ACK RECV   ACK 3
+[ 1110.00 ms] WINDOW     cumulative ACK up to pkt 99, base=4
+[ 1110.00 ms] SEND       DATA seq=7 (pkt 103)  window: base=4 nextseqnum=7
+[ 1110.00 ms] LOSS       DATA seq=7 (pkt 103)
+[ 1110.00 ms] ACK RECV   ACK 4
+[ 1110.00 ms] WINDOW     cumulative ACK up to pkt 100, base=5
+[ 1110.00 ms] SEND       DATA seq=0 (pkt 104)  window: base=5 nextseqnum=0
+[ 1120.00 ms] RECV       DATA seq=5 (expected seq=5)
+[ 1120.00 ms] DELIVER    pkt-101
+[ 1120.00 ms] ACK SEND   ACK 5 (cumulative)
+[ 1120.00 ms] RECV       DATA seq=0 (expected seq=6)
+[ 1120.00 ms] DISCARD    out-of-order seq=0
+[ 1120.00 ms] ACK SEND   ACK 5 (last in-order)
+[ 1130.00 ms] ACK RECV   ACK 5
+[ 1130.00 ms] WINDOW     cumulative ACK up to pkt 101, base=6
+[ 1130.00 ms] SEND       DATA seq=1 (pkt 105)  window: base=6 nextseqnum=1
+[ 1130.00 ms] ACK RECV   ACK 5
+[ 1130.00 ms] IGNORE     duplicate ACK 5
+[ 1140.00 ms] RECV       DATA seq=1 (expected seq=6)
+[ 1140.00 ms] DISCARD    out-of-order seq=1
+[ 1140.00 ms] ACK SEND   ACK 5 (last in-order)
+[ 1150.00 ms] ACK RECV   ACK 5
+[ 1150.00 ms] IGNORE     duplicate ACK 5
+[ 1160.00 ms] TIMEOUT    resending all outstanding pkts 102..105
+[ 1160.00 ms] RETRANSMIT DATA seq=6 (pkt 102)  window: base=6 nextseqnum=2
+[ 1160.00 ms] RETRANSMIT DATA seq=7 (pkt 103)  window: base=6 nextseqnum=2
+[ 1160.00 ms] RETRANSMIT DATA seq=0 (pkt 104)  window: base=6 nextseqnum=2
+[ 1160.00 ms] RETRANSMIT DATA seq=1 (pkt 105)  window: base=6 nextseqnum=2
+[ 1170.00 ms] RECV       DATA seq=6 (expected seq=6)
+[ 1170.00 ms] DELIVER    pkt-102
+[ 1170.00 ms] ACK SEND   ACK 6 (cumulative)
+[ 1170.00 ms] RECV       DATA seq=7 (expected seq=7)
+[ 1170.00 ms] DELIVER    pkt-103
+[ 1170.00 ms] ACK SEND   ACK 7 (cumulative)
+[ 1170.00 ms] RECV       DATA seq=0 (expected seq=0)
+[ 1170.00 ms] DELIVER    pkt-104
+[ 1170.00 ms] ACK SEND   ACK 0 (cumulative)
+[ 1170.00 ms] RECV       DATA seq=1 (expected seq=1)
+[ 1170.00 ms] DELIVER    pkt-105
+[ 1170.00 ms] ACK SEND   ACK 1 (cumulative)
+[ 1180.00 ms] ACK RECV   ACK 6
+[ 1180.00 ms] WINDOW     cumulative ACK up to pkt 102, base=7
+[ 1180.00 ms] SEND       DATA seq=2 (pkt 106)  window: base=7 nextseqnum=2
+[ 1180.00 ms] ACK RECV   ACK 7
+[ 1180.00 ms] WINDOW     cumulative ACK up to pkt 103, base=0
+[ 1180.00 ms] SEND       DATA seq=3 (pkt 107)  window: base=0 nextseqnum=3
+[ 1180.00 ms] ACK RECV   ACK 0
+[ 1180.00 ms] WINDOW     cumulative ACK up to pkt 104, base=1
+[ 1180.00 ms] SEND       DATA seq=4 (pkt 108)  window: base=1 nextseqnum=4
+[ 1180.00 ms] ACK RECV   ACK 1
+[ 1180.00 ms] WINDOW     cumulative ACK up to pkt 105, base=2
+[ 1180.00 ms] SEND       DATA seq=5 (pkt 109)  window: base=2 nextseqnum=5
+[ 1190.00 ms] RECV       DATA seq=2 (expected seq=2)
+[ 1190.00 ms] DELIVER    pkt-106
+[ 1190.00 ms] ACK SEND   ACK 2 (cumulative)
+[ 1190.00 ms] RECV       DATA seq=3 (expected seq=3)
+[ 1190.00 ms] DELIVER    pkt-107
+[ 1190.00 ms] ACK SEND   ACK 3 (cumulative)
+[ 1190.00 ms] RECV       DATA seq=4 (expected seq=4)
+[ 1190.00 ms] DELIVER    pkt-108
+[ 1190.00 ms] ACK SEND   ACK 4 (cumulative)
+[ 1190.00 ms] RECV       DATA seq=5 (expected seq=5)
+[ 1190.00 ms] DELIVER    pkt-109
+[ 1190.00 ms] ACK SEND   ACK 5 (cumulative)
+[ 1200.00 ms] ACK RECV   ACK 2
+[ 1200.00 ms] WINDOW     cumulative ACK up to pkt 106, base=3
+[ 1200.00 ms] SEND       DATA seq=6 (pkt 110)  window: base=3 nextseqnum=6
+[ 1200.00 ms] ACK RECV   ACK 3
+[ 1200.00 ms] WINDOW     cumulative ACK up to pkt 107, base=4
+[ 1200.00 ms] SEND       DATA seq=7 (pkt 111)  window: base=4 nextseqnum=7
+[ 1200.00 ms] ACK RECV   ACK 4
+[ 1200.00 ms] WINDOW     cumulative ACK up to pkt 108, base=5
+[ 1200.00 ms] SEND       DATA seq=0 (pkt 112)  window: base=5 nextseqnum=0
+[ 1200.00 ms] ACK RECV   ACK 5
+[ 1200.00 ms] WINDOW     cumulative ACK up to pkt 109, base=6
+[ 1200.00 ms] SEND       DATA seq=1 (pkt 113)  window: base=6 nextseqnum=1
+[ 1210.00 ms] RECV       DATA seq=6 (expected seq=6)
+[ 1210.00 ms] DELIVER    pkt-110
+[ 1210.00 ms] ACK SEND   ACK 6 (cumulative)
+[ 1210.00 ms] RECV       DATA seq=7 (expected seq=7)
+[ 1210.00 ms] DELIVER    pkt-111
+[ 1210.00 ms] ACK SEND   ACK 7 (cumulative)
+[ 1210.00 ms] RECV       DATA seq=0 (expected seq=0)
+[ 1210.00 ms] DELIVER    pkt-112
+[ 1210.00 ms] ACK SEND   ACK 0 (cumulative)
+[ 1210.00 ms] RECV       DATA seq=1 (expected seq=1)
+[ 1210.00 ms] DELIVER    pkt-113
+[ 1210.00 ms] ACK SEND   ACK 1 (cumulative)
+[ 1220.00 ms] ACK RECV   ACK 6
+[ 1220.00 ms] WINDOW     cumulative ACK up to pkt 110, base=7
+[ 1220.00 ms] SEND       DATA seq=2 (pkt 114)  window: base=7 nextseqnum=2
+[ 1220.00 ms] ACK RECV   ACK 7
+[ 1220.00 ms] WINDOW     cumulative ACK up to pkt 111, base=0
+[ 1220.00 ms] SEND       DATA seq=3 (pkt 115)  window: base=0 nextseqnum=3
+[ 1220.00 ms] ACK RECV   ACK 0
+[ 1220.00 ms] WINDOW     cumulative ACK up to pkt 112, base=1
+[ 1220.00 ms] SEND       DATA seq=4 (pkt 116)  window: base=1 nextseqnum=4
+[ 1220.00 ms] ACK RECV   ACK 1
+[ 1220.00 ms] WINDOW     cumulative ACK up to pkt 113, base=2
+[ 1220.00 ms] SEND       DATA seq=5 (pkt 117)  window: base=2 nextseqnum=5
+[ 1230.00 ms] RECV       DATA seq=2 (expected seq=2)
+[ 1230.00 ms] DELIVER    pkt-114
+[ 1230.00 ms] ACK SEND   ACK 2 (cumulative)
+[ 1230.00 ms] RECV       DATA seq=3 (expected seq=3)
+[ 1230.00 ms] DELIVER    pkt-115
+[ 1230.00 ms] ACK SEND   ACK 3 (cumulative)
+[ 1230.00 ms] RECV       DATA seq=4 (expected seq=4)
+[ 1230.00 ms] DELIVER    pkt-116
+[ 1230.00 ms] ACK SEND   ACK 4 (cumulative)
+[ 1230.00 ms] RECV       DATA seq=5 (expected seq=5)
+[ 1230.00 ms] DELIVER    pkt-117
+[ 1230.00 ms] ACK SEND   ACK 5 (cumulative)
+[ 1240.00 ms] ACK RECV   ACK 2
+[ 1240.00 ms] WINDOW     cumulative ACK up to pkt 114, base=3
+[ 1240.00 ms] SEND       DATA seq=6 (pkt 118)  window: base=3 nextseqnum=6
+[ 1240.00 ms] ACK RECV   ACK 3
+[ 1240.00 ms] WINDOW     cumulative ACK up to pkt 115, base=4
+[ 1240.00 ms] SEND       DATA seq=7 (pkt 119)  window: base=4 nextseqnum=7
+[ 1240.00 ms] ACK RECV   ACK 4
+[ 1240.00 ms] WINDOW     cumulative ACK up to pkt 116, base=5
+[ 1240.00 ms] SEND       DATA seq=0 (pkt 120)  window: base=5 nextseqnum=0
+[ 1240.00 ms] ACK RECV   ACK 5
+[ 1240.00 ms] WINDOW     cumulative ACK up to pkt 117, base=6
+[ 1240.00 ms] SEND       DATA seq=1 (pkt 121)  window: base=6 nextseqnum=1
+[ 1250.00 ms] RECV       DATA seq=6 (expected seq=6)
+[ 1250.00 ms] DELIVER    pkt-118
+[ 1250.00 ms] ACK SEND   ACK 6 (cumulative)
+[ 1250.00 ms] RECV       DATA seq=7 (expected seq=7)
+[ 1250.00 ms] DELIVER    pkt-119
+[ 1250.00 ms] ACK SEND   ACK 7 (cumulative)
+[ 1250.00 ms] RECV       DATA seq=0 (expected seq=0)
+[ 1250.00 ms] DELIVER    pkt-120
+[ 1250.00 ms] ACK SEND   ACK 0 (cumulative)
+[ 1250.00 ms] RECV       DATA seq=1 (expected seq=1)
+[ 1250.00 ms] DELIVER    pkt-121
+[ 1250.00 ms] ACK SEND   ACK 1 (cumulative)
+[ 1260.00 ms] ACK RECV   ACK 6
+[ 1260.00 ms] WINDOW     cumulative ACK up to pkt 118, base=7
+[ 1260.00 ms] SEND       DATA seq=2 (pkt 122)  window: base=7 nextseqnum=2
+[ 1260.00 ms] ACK RECV   ACK 7
+[ 1260.00 ms] WINDOW     cumulative ACK up to pkt 119, base=0
+[ 1260.00 ms] SEND       DATA seq=3 (pkt 123)  window: base=0 nextseqnum=3
+[ 1260.00 ms] LOSS       DATA seq=3 (pkt 123)
+[ 1260.00 ms] ACK RECV   ACK 0
+[ 1260.00 ms] WINDOW     cumulative ACK up to pkt 120, base=1
+[ 1260.00 ms] SEND       DATA seq=4 (pkt 124)  window: base=1 nextseqnum=4
+[ 1260.00 ms] ACK RECV   ACK 1
+[ 1260.00 ms] WINDOW     cumulative ACK up to pkt 121, base=2
+[ 1260.00 ms] SEND       DATA seq=5 (pkt 125)  window: base=2 nextseqnum=5
+[ 1260.00 ms] LOSS       DATA seq=5 (pkt 125)
+[ 1270.00 ms] RECV       DATA seq=2 (expected seq=2)
+[ 1270.00 ms] DELIVER    pkt-122
+[ 1270.00 ms] ACK SEND   ACK 2 (cumulative)
+[ 1270.00 ms] RECV       DATA seq=4 (expected seq=3)
+[ 1270.00 ms] DISCARD    out-of-order seq=4
+[ 1270.00 ms] ACK SEND   ACK 2 (last in-order)
+[ 1280.00 ms] ACK RECV   ACK 2
+[ 1280.00 ms] WINDOW     cumulative ACK up to pkt 122, base=3
+[ 1280.00 ms] SEND       DATA seq=6 (pkt 126)  window: base=3 nextseqnum=6
+[ 1280.00 ms] ACK RECV   ACK 2
+[ 1280.00 ms] IGNORE     duplicate ACK 2
+[ 1290.00 ms] RECV       DATA seq=6 (expected seq=3)
+[ 1290.00 ms] DISCARD    out-of-order seq=6
+[ 1290.00 ms] ACK SEND   ACK 2 (last in-order)
+[ 1300.00 ms] ACK RECV   ACK 2
+[ 1300.00 ms] IGNORE     duplicate ACK 2
+[ 1310.00 ms] TIMEOUT    resending all outstanding pkts 123..126
+[ 1310.00 ms] RETRANSMIT DATA seq=3 (pkt 123)  window: base=3 nextseqnum=7
+[ 1310.00 ms] RETRANSMIT DATA seq=4 (pkt 124)  window: base=3 nextseqnum=7
+[ 1310.00 ms] RETRANSMIT DATA seq=5 (pkt 125)  window: base=3 nextseqnum=7
+[ 1310.00 ms] RETRANSMIT DATA seq=6 (pkt 126)  window: base=3 nextseqnum=7
+[ 1320.00 ms] RECV       DATA seq=3 (expected seq=3)
+[ 1320.00 ms] DELIVER    pkt-123
+[ 1320.00 ms] ACK SEND   ACK 3 (cumulative)
+[ 1320.00 ms] RECV       DATA seq=4 (expected seq=4)
+[ 1320.00 ms] DELIVER    pkt-124
+[ 1320.00 ms] ACK SEND   ACK 4 (cumulative)
+[ 1320.00 ms] RECV       DATA seq=5 (expected seq=5)
+[ 1320.00 ms] DELIVER    pkt-125
+[ 1320.00 ms] ACK SEND   ACK 5 (cumulative)
+[ 1320.00 ms] LOSS       ACK 5
+[ 1320.00 ms] RECV       DATA seq=6 (expected seq=6)
+[ 1320.00 ms] DELIVER    pkt-126
+[ 1320.00 ms] ACK SEND   ACK 6 (cumulative)
+[ 1330.00 ms] ACK RECV   ACK 3
+[ 1330.00 ms] WINDOW     cumulative ACK up to pkt 123, base=4
+[ 1330.00 ms] SEND       DATA seq=7 (pkt 127)  window: base=4 nextseqnum=7
+[ 1330.00 ms] ACK RECV   ACK 4
+[ 1330.00 ms] WINDOW     cumulative ACK up to pkt 124, base=5
+[ 1330.00 ms] SEND       DATA seq=0 (pkt 128)  window: base=5 nextseqnum=0
+[ 1330.00 ms] LOSS       DATA seq=0 (pkt 128)
+[ 1330.00 ms] ACK RECV   ACK 6
+[ 1330.00 ms] WINDOW     cumulative ACK up to pkt 126, base=7
+[ 1330.00 ms] SEND       DATA seq=1 (pkt 129)  window: base=7 nextseqnum=1
+[ 1330.00 ms] LOSS       DATA seq=1 (pkt 129)
+[ 1330.00 ms] SEND       DATA seq=2 (pkt 130)  window: base=7 nextseqnum=2
+[ 1340.00 ms] RECV       DATA seq=7 (expected seq=7)
+[ 1340.00 ms] DELIVER    pkt-127
+[ 1340.00 ms] ACK SEND   ACK 7 (cumulative)
+[ 1340.00 ms] RECV       DATA seq=2 (expected seq=0)
+[ 1340.00 ms] DISCARD    out-of-order seq=2
+[ 1340.00 ms] ACK SEND   ACK 7 (last in-order)
+[ 1350.00 ms] ACK RECV   ACK 7
+[ 1350.00 ms] WINDOW     cumulative ACK up to pkt 127, base=0
+[ 1350.00 ms] SEND       DATA seq=3 (pkt 131)  window: base=0 nextseqnum=3
+[ 1350.00 ms] ACK RECV   ACK 7
+[ 1350.00 ms] IGNORE     duplicate ACK 7
+[ 1360.00 ms] RECV       DATA seq=3 (expected seq=0)
+[ 1360.00 ms] DISCARD    out-of-order seq=3
+[ 1360.00 ms] ACK SEND   ACK 7 (last in-order)
+[ 1370.00 ms] ACK RECV   ACK 7
+[ 1370.00 ms] IGNORE     duplicate ACK 7
+[ 1380.00 ms] TIMEOUT    resending all outstanding pkts 128..131
+[ 1380.00 ms] RETRANSMIT DATA seq=0 (pkt 128)  window: base=0 nextseqnum=4
+[ 1380.00 ms] RETRANSMIT DATA seq=1 (pkt 129)  window: base=0 nextseqnum=4
+[ 1380.00 ms] RETRANSMIT DATA seq=2 (pkt 130)  window: base=0 nextseqnum=4
+[ 1380.00 ms] RETRANSMIT DATA seq=3 (pkt 131)  window: base=0 nextseqnum=4
+[ 1390.00 ms] RECV       DATA seq=0 (expected seq=0)
+[ 1390.00 ms] DELIVER    pkt-128
+[ 1390.00 ms] ACK SEND   ACK 0 (cumulative)
+[ 1390.00 ms] LOSS       ACK 0
+[ 1390.00 ms] RECV       DATA seq=1 (expected seq=1)
+[ 1390.00 ms] DELIVER    pkt-129
+[ 1390.00 ms] ACK SEND   ACK 1 (cumulative)
+[ 1390.00 ms] RECV       DATA seq=2 (expected seq=2)
+[ 1390.00 ms] DELIVER    pkt-130
+[ 1390.00 ms] ACK SEND   ACK 2 (cumulative)
+[ 1390.00 ms] RECV       DATA seq=3 (expected seq=3)
+[ 1390.00 ms] DELIVER    pkt-131
+[ 1390.00 ms] ACK SEND   ACK 3 (cumulative)
+[ 1400.00 ms] ACK RECV   ACK 1
+[ 1400.00 ms] WINDOW     cumulative ACK up to pkt 129, base=2
+[ 1400.00 ms] SEND       DATA seq=4 (pkt 132)  window: base=2 nextseqnum=4
+[ 1400.00 ms] SEND       DATA seq=5 (pkt 133)  window: base=2 nextseqnum=5
+[ 1400.00 ms] ACK RECV   ACK 2
+[ 1400.00 ms] WINDOW     cumulative ACK up to pkt 130, base=3
+[ 1400.00 ms] SEND       DATA seq=6 (pkt 134)  window: base=3 nextseqnum=6
+[ 1400.00 ms] ACK RECV   ACK 3
+[ 1400.00 ms] WINDOW     cumulative ACK up to pkt 131, base=4
+[ 1400.00 ms] SEND       DATA seq=7 (pkt 135)  window: base=4 nextseqnum=7
+[ 1410.00 ms] RECV       DATA seq=4 (expected seq=4)
+[ 1410.00 ms] DELIVER    pkt-132
+[ 1410.00 ms] ACK SEND   ACK 4 (cumulative)
+[ 1410.00 ms] RECV       DATA seq=5 (expected seq=5)
+[ 1410.00 ms] DELIVER    pkt-133
+[ 1410.00 ms] ACK SEND   ACK 5 (cumulative)
+[ 1410.00 ms] RECV       DATA seq=6 (expected seq=6)
+[ 1410.00 ms] DELIVER    pkt-134
+[ 1410.00 ms] ACK SEND   ACK 6 (cumulative)
+[ 1410.00 ms] RECV       DATA seq=7 (expected seq=7)
+[ 1410.00 ms] DELIVER    pkt-135
+[ 1410.00 ms] ACK SEND   ACK 7 (cumulative)
+[ 1410.00 ms] LOSS       ACK 7
+[ 1420.00 ms] ACK RECV   ACK 4
+[ 1420.00 ms] WINDOW     cumulative ACK up to pkt 132, base=5
+[ 1420.00 ms] SEND       DATA seq=0 (pkt 136)  window: base=5 nextseqnum=0
+[ 1420.00 ms] LOSS       DATA seq=0 (pkt 136)
+[ 1420.00 ms] ACK RECV   ACK 5
+[ 1420.00 ms] WINDOW     cumulative ACK up to pkt 133, base=6
+[ 1420.00 ms] SEND       DATA seq=1 (pkt 137)  window: base=6 nextseqnum=1
+[ 1420.00 ms] ACK RECV   ACK 6
+[ 1420.00 ms] WINDOW     cumulative ACK up to pkt 134, base=7
+[ 1420.00 ms] SEND       DATA seq=2 (pkt 138)  window: base=7 nextseqnum=2
+[ 1430.00 ms] RECV       DATA seq=1 (expected seq=0)
+[ 1430.00 ms] DISCARD    out-of-order seq=1
+[ 1430.00 ms] ACK SEND   ACK 7 (last in-order)
+[ 1430.00 ms] RECV       DATA seq=2 (expected seq=0)
+[ 1430.00 ms] DISCARD    out-of-order seq=2
+[ 1430.00 ms] ACK SEND   ACK 7 (last in-order)
+[ 1440.00 ms] ACK RECV   ACK 7
+[ 1440.00 ms] WINDOW     cumulative ACK up to pkt 135, base=0
+[ 1440.00 ms] SEND       DATA seq=3 (pkt 139)  window: base=0 nextseqnum=3
+[ 1440.00 ms] ACK RECV   ACK 7
+[ 1440.00 ms] IGNORE     duplicate ACK 7
+[ 1450.00 ms] RECV       DATA seq=3 (expected seq=0)
+[ 1450.00 ms] DISCARD    out-of-order seq=3
+[ 1450.00 ms] ACK SEND   ACK 7 (last in-order)
+[ 1460.00 ms] ACK RECV   ACK 7
+[ 1460.00 ms] IGNORE     duplicate ACK 7
+[ 1470.00 ms] TIMEOUT    resending all outstanding pkts 136..139
+[ 1470.00 ms] RETRANSMIT DATA seq=0 (pkt 136)  window: base=0 nextseqnum=4
+[ 1470.00 ms] RETRANSMIT DATA seq=1 (pkt 137)  window: base=0 nextseqnum=4
+[ 1470.00 ms] RETRANSMIT DATA seq=2 (pkt 138)  window: base=0 nextseqnum=4
+[ 1470.00 ms] RETRANSMIT DATA seq=3 (pkt 139)  window: base=0 nextseqnum=4
+[ 1480.00 ms] RECV       DATA seq=0 (expected seq=0)
+[ 1480.00 ms] DELIVER    pkt-136
+[ 1480.00 ms] ACK SEND   ACK 0 (cumulative)
+[ 1480.00 ms] LOSS       ACK 0
+[ 1480.00 ms] RECV       DATA seq=1 (expected seq=1)
+[ 1480.00 ms] DELIVER    pkt-137
+[ 1480.00 ms] ACK SEND   ACK 1 (cumulative)
+[ 1480.00 ms] RECV       DATA seq=2 (expected seq=2)
+[ 1480.00 ms] DELIVER    pkt-138
+[ 1480.00 ms] ACK SEND   ACK 2 (cumulative)
+[ 1480.00 ms] RECV       DATA seq=3 (expected seq=3)
+[ 1480.00 ms] DELIVER    pkt-139
+[ 1480.00 ms] ACK SEND   ACK 3 (cumulative)
+[ 1490.00 ms] ACK RECV   ACK 1
+[ 1490.00 ms] WINDOW     cumulative ACK up to pkt 137, base=2
+[ 1490.00 ms] SEND       DATA seq=4 (pkt 140)  window: base=2 nextseqnum=4
+[ 1490.00 ms] SEND       DATA seq=5 (pkt 141)  window: base=2 nextseqnum=5
+[ 1490.00 ms] ACK RECV   ACK 2
+[ 1490.00 ms] WINDOW     cumulative ACK up to pkt 138, base=3
+[ 1490.00 ms] SEND       DATA seq=6 (pkt 142)  window: base=3 nextseqnum=6
+[ 1490.00 ms] ACK RECV   ACK 3
+[ 1490.00 ms] WINDOW     cumulative ACK up to pkt 139, base=4
+[ 1490.00 ms] SEND       DATA seq=7 (pkt 143)  window: base=4 nextseqnum=7
+[ 1500.00 ms] RECV       DATA seq=4 (expected seq=4)
+[ 1500.00 ms] DELIVER    pkt-140
+[ 1500.00 ms] ACK SEND   ACK 4 (cumulative)
+[ 1500.00 ms] RECV       DATA seq=5 (expected seq=5)
+[ 1500.00 ms] DELIVER    pkt-141
+[ 1500.00 ms] ACK SEND   ACK 5 (cumulative)
+[ 1500.00 ms] RECV       DATA seq=6 (expected seq=6)
+[ 1500.00 ms] DELIVER    pkt-142
+[ 1500.00 ms] ACK SEND   ACK 6 (cumulative)
+[ 1500.00 ms] RECV       DATA seq=7 (expected seq=7)
+[ 1500.00 ms] DELIVER    pkt-143
+[ 1500.00 ms] ACK SEND   ACK 7 (cumulative)
+[ 1510.00 ms] ACK RECV   ACK 4
+[ 1510.00 ms] WINDOW     cumulative ACK up to pkt 140, base=5
+[ 1510.00 ms] SEND       DATA seq=0 (pkt 144)  window: base=5 nextseqnum=0
+[ 1510.00 ms] ACK RECV   ACK 5
+[ 1510.00 ms] WINDOW     cumulative ACK up to pkt 141, base=6
+[ 1510.00 ms] SEND       DATA seq=1 (pkt 145)  window: base=6 nextseqnum=1
+[ 1510.00 ms] ACK RECV   ACK 6
+[ 1510.00 ms] WINDOW     cumulative ACK up to pkt 142, base=7
+[ 1510.00 ms] SEND       DATA seq=2 (pkt 146)  window: base=7 nextseqnum=2
+[ 1510.00 ms] LOSS       DATA seq=2 (pkt 146)
+[ 1510.00 ms] ACK RECV   ACK 7
+[ 1510.00 ms] WINDOW     cumulative ACK up to pkt 143, base=0
+[ 1510.00 ms] SEND       DATA seq=3 (pkt 147)  window: base=0 nextseqnum=3
+[ 1520.00 ms] RECV       DATA seq=0 (expected seq=0)
+[ 1520.00 ms] DELIVER    pkt-144
+[ 1520.00 ms] ACK SEND   ACK 0 (cumulative)
+[ 1520.00 ms] RECV       DATA seq=1 (expected seq=1)
+[ 1520.00 ms] DELIVER    pkt-145
+[ 1520.00 ms] ACK SEND   ACK 1 (cumulative)
+[ 1520.00 ms] RECV       DATA seq=3 (expected seq=2)
+[ 1520.00 ms] DISCARD    out-of-order seq=3
+[ 1520.00 ms] ACK SEND   ACK 1 (last in-order)
+[ 1530.00 ms] ACK RECV   ACK 0
+[ 1530.00 ms] WINDOW     cumulative ACK up to pkt 144, base=1
+[ 1530.00 ms] SEND       DATA seq=4 (pkt 148)  window: base=1 nextseqnum=4
+[ 1530.00 ms] ACK RECV   ACK 1
+[ 1530.00 ms] WINDOW     cumulative ACK up to pkt 145, base=2
+[ 1530.00 ms] SEND       DATA seq=5 (pkt 149)  window: base=2 nextseqnum=5
+[ 1530.00 ms] ACK RECV   ACK 1
+[ 1530.00 ms] IGNORE     duplicate ACK 1
+[ 1540.00 ms] RECV       DATA seq=4 (expected seq=2)
+[ 1540.00 ms] DISCARD    out-of-order seq=4
+[ 1540.00 ms] ACK SEND   ACK 1 (last in-order)
+[ 1540.00 ms] LOSS       ACK 1
+[ 1540.00 ms] RECV       DATA seq=5 (expected seq=2)
+[ 1540.00 ms] DISCARD    out-of-order seq=5
+[ 1540.00 ms] ACK SEND   ACK 1 (last in-order)
+[ 1540.00 ms] LOSS       ACK 1
+[ 1560.00 ms] TIMEOUT    resending all outstanding pkts 146..149
+[ 1560.00 ms] RETRANSMIT DATA seq=2 (pkt 146)  window: base=2 nextseqnum=6
+[ 1560.00 ms] RETRANSMIT DATA seq=3 (pkt 147)  window: base=2 nextseqnum=6
+[ 1560.00 ms] RETRANSMIT DATA seq=4 (pkt 148)  window: base=2 nextseqnum=6
+[ 1560.00 ms] RETRANSMIT DATA seq=5 (pkt 149)  window: base=2 nextseqnum=6
+[ 1570.00 ms] RECV       DATA seq=2 (expected seq=2)
+[ 1570.00 ms] DELIVER    pkt-146
+[ 1570.00 ms] ACK SEND   ACK 2 (cumulative)
+[ 1570.00 ms] RECV       DATA seq=3 (expected seq=3)
+[ 1570.00 ms] DELIVER    pkt-147
+[ 1570.00 ms] ACK SEND   ACK 3 (cumulative)
+[ 1570.00 ms] RECV       DATA seq=4 (expected seq=4)
+[ 1570.00 ms] DELIVER    pkt-148
+[ 1570.00 ms] ACK SEND   ACK 4 (cumulative)
+[ 1570.00 ms] RECV       DATA seq=5 (expected seq=5)
+[ 1570.00 ms] DELIVER    pkt-149
+[ 1570.00 ms] ACK SEND   ACK 5 (cumulative)
+[ 1580.00 ms] ACK RECV   ACK 2
+[ 1580.00 ms] WINDOW     cumulative ACK up to pkt 146, base=3
+[ 1580.00 ms] SEND       DATA seq=6 (pkt 150)  window: base=3 nextseqnum=6
+[ 1580.00 ms] ACK RECV   ACK 3
+[ 1580.00 ms] WINDOW     cumulative ACK up to pkt 147, base=4
+[ 1580.00 ms] SEND       DATA seq=7 (pkt 151)  window: base=4 nextseqnum=7
+[ 1580.00 ms] ACK RECV   ACK 4
+[ 1580.00 ms] WINDOW     cumulative ACK up to pkt 148, base=5
+[ 1580.00 ms] SEND       DATA seq=0 (pkt 152)  window: base=5 nextseqnum=0
+[ 1580.00 ms] ACK RECV   ACK 5
+[ 1580.00 ms] WINDOW     cumulative ACK up to pkt 149, base=6
+[ 1580.00 ms] SEND       DATA seq=1 (pkt 153)  window: base=6 nextseqnum=1
+[ 1590.00 ms] RECV       DATA seq=6 (expected seq=6)
+[ 1590.00 ms] DELIVER    pkt-150
+[ 1590.00 ms] ACK SEND   ACK 6 (cumulative)
+[ 1590.00 ms] RECV       DATA seq=7 (expected seq=7)
+[ 1590.00 ms] DELIVER    pkt-151
+[ 1590.00 ms] ACK SEND   ACK 7 (cumulative)
+[ 1590.00 ms] RECV       DATA seq=0 (expected seq=0)
+[ 1590.00 ms] DELIVER    pkt-152
+[ 1590.00 ms] ACK SEND   ACK 0 (cumulative)
+[ 1590.00 ms] RECV       DATA seq=1 (expected seq=1)
+[ 1590.00 ms] DELIVER    pkt-153
+[ 1590.00 ms] ACK SEND   ACK 1 (cumulative)
+[ 1600.00 ms] ACK RECV   ACK 6
+[ 1600.00 ms] WINDOW     cumulative ACK up to pkt 150, base=7
+[ 1600.00 ms] SEND       DATA seq=2 (pkt 154)  window: base=7 nextseqnum=2
+[ 1600.00 ms] ACK RECV   ACK 7
+[ 1600.00 ms] WINDOW     cumulative ACK up to pkt 151, base=0
+[ 1600.00 ms] SEND       DATA seq=3 (pkt 155)  window: base=0 nextseqnum=3
+[ 1600.00 ms] ACK RECV   ACK 0
+[ 1600.00 ms] WINDOW     cumulative ACK up to pkt 152, base=1
+[ 1600.00 ms] SEND       DATA seq=4 (pkt 156)  window: base=1 nextseqnum=4
+[ 1600.00 ms] LOSS       DATA seq=4 (pkt 156)
+[ 1600.00 ms] ACK RECV   ACK 1
+[ 1600.00 ms] WINDOW     cumulative ACK up to pkt 153, base=2
+[ 1600.00 ms] SEND       DATA seq=5 (pkt 157)  window: base=2 nextseqnum=5
+[ 1610.00 ms] RECV       DATA seq=2 (expected seq=2)
+[ 1610.00 ms] DELIVER    pkt-154
+[ 1610.00 ms] ACK SEND   ACK 2 (cumulative)
+[ 1610.00 ms] LOSS       ACK 2
+[ 1610.00 ms] RECV       DATA seq=3 (expected seq=3)
+[ 1610.00 ms] DELIVER    pkt-155
+[ 1610.00 ms] ACK SEND   ACK 3 (cumulative)
+[ 1610.00 ms] RECV       DATA seq=5 (expected seq=4)
+[ 1610.00 ms] DISCARD    out-of-order seq=5
+[ 1610.00 ms] ACK SEND   ACK 3 (last in-order)
+[ 1620.00 ms] ACK RECV   ACK 3
+[ 1620.00 ms] WINDOW     cumulative ACK up to pkt 155, base=4
+[ 1620.00 ms] SEND       DATA seq=6 (pkt 158)  window: base=4 nextseqnum=6
+[ 1620.00 ms] SEND       DATA seq=7 (pkt 159)  window: base=4 nextseqnum=7
+[ 1620.00 ms] ACK RECV   ACK 3
+[ 1620.00 ms] IGNORE     duplicate ACK 3
+[ 1630.00 ms] RECV       DATA seq=6 (expected seq=4)
+[ 1630.00 ms] DISCARD    out-of-order seq=6
+[ 1630.00 ms] ACK SEND   ACK 3 (last in-order)
+[ 1630.00 ms] RECV       DATA seq=7 (expected seq=4)
+[ 1630.00 ms] DISCARD    out-of-order seq=7
+[ 1630.00 ms] ACK SEND   ACK 3 (last in-order)
+[ 1640.00 ms] ACK RECV   ACK 3
+[ 1640.00 ms] IGNORE     duplicate ACK 3
+[ 1640.00 ms] ACK RECV   ACK 3
+[ 1640.00 ms] IGNORE     duplicate ACK 3
+[ 1650.00 ms] TIMEOUT    resending all outstanding pkts 156..159
+[ 1650.00 ms] RETRANSMIT DATA seq=4 (pkt 156)  window: base=4 nextseqnum=0
+[ 1650.00 ms] RETRANSMIT DATA seq=5 (pkt 157)  window: base=4 nextseqnum=0
+[ 1650.00 ms] RETRANSMIT DATA seq=6 (pkt 158)  window: base=4 nextseqnum=0
+[ 1650.00 ms] RETRANSMIT DATA seq=7 (pkt 159)  window: base=4 nextseqnum=0
+[ 1660.00 ms] RECV       DATA seq=4 (expected seq=4)
+[ 1660.00 ms] DELIVER    pkt-156
+[ 1660.00 ms] ACK SEND   ACK 4 (cumulative)
+[ 1660.00 ms] RECV       DATA seq=5 (expected seq=5)
+[ 1660.00 ms] DELIVER    pkt-157
+[ 1660.00 ms] ACK SEND   ACK 5 (cumulative)
+[ 1660.00 ms] RECV       DATA seq=6 (expected seq=6)
+[ 1660.00 ms] DELIVER    pkt-158
+[ 1660.00 ms] ACK SEND   ACK 6 (cumulative)
+[ 1660.00 ms] LOSS       ACK 6
+[ 1660.00 ms] RECV       DATA seq=7 (expected seq=7)
+[ 1660.00 ms] DELIVER    pkt-159
+[ 1660.00 ms] ACK SEND   ACK 7 (cumulative)
+[ 1670.00 ms] ACK RECV   ACK 4
+[ 1670.00 ms] WINDOW     cumulative ACK up to pkt 156, base=5
+[ 1670.00 ms] SEND       DATA seq=0 (pkt 160)  window: base=5 nextseqnum=0
+[ 1670.00 ms] ACK RECV   ACK 5
+[ 1670.00 ms] WINDOW     cumulative ACK up to pkt 157, base=6
+[ 1670.00 ms] SEND       DATA seq=1 (pkt 161)  window: base=6 nextseqnum=1
+[ 1670.00 ms] ACK RECV   ACK 7
+[ 1670.00 ms] WINDOW     cumulative ACK up to pkt 159, base=0
+[ 1670.00 ms] SEND       DATA seq=2 (pkt 162)  window: base=0 nextseqnum=2
+[ 1670.00 ms] SEND       DATA seq=3 (pkt 163)  window: base=0 nextseqnum=3
+[ 1680.00 ms] RECV       DATA seq=0 (expected seq=0)
+[ 1680.00 ms] DELIVER    pkt-160
+[ 1680.00 ms] ACK SEND   ACK 0 (cumulative)
+[ 1680.00 ms] RECV       DATA seq=1 (expected seq=1)
+[ 1680.00 ms] DELIVER    pkt-161
+[ 1680.00 ms] ACK SEND   ACK 1 (cumulative)
+[ 1680.00 ms] RECV       DATA seq=2 (expected seq=2)
+[ 1680.00 ms] DELIVER    pkt-162
+[ 1680.00 ms] ACK SEND   ACK 2 (cumulative)
+[ 1680.00 ms] RECV       DATA seq=3 (expected seq=3)
+[ 1680.00 ms] DELIVER    pkt-163
+[ 1680.00 ms] ACK SEND   ACK 3 (cumulative)
+[ 1690.00 ms] ACK RECV   ACK 0
+[ 1690.00 ms] WINDOW     cumulative ACK up to pkt 160, base=1
+[ 1690.00 ms] SEND       DATA seq=4 (pkt 164)  window: base=1 nextseqnum=4
+[ 1690.00 ms] ACK RECV   ACK 1
+[ 1690.00 ms] WINDOW     cumulative ACK up to pkt 161, base=2
+[ 1690.00 ms] SEND       DATA seq=5 (pkt 165)  window: base=2 nextseqnum=5
+[ 1690.00 ms] ACK RECV   ACK 2
+[ 1690.00 ms] WINDOW     cumulative ACK up to pkt 162, base=3
+[ 1690.00 ms] SEND       DATA seq=6 (pkt 166)  window: base=3 nextseqnum=6
+[ 1690.00 ms] ACK RECV   ACK 3
+[ 1690.00 ms] WINDOW     cumulative ACK up to pkt 163, base=4
+[ 1690.00 ms] SEND       DATA seq=7 (pkt 167)  window: base=4 nextseqnum=7
+[ 1700.00 ms] RECV       DATA seq=4 (expected seq=4)
+[ 1700.00 ms] DELIVER    pkt-164
+[ 1700.00 ms] ACK SEND   ACK 4 (cumulative)
+[ 1700.00 ms] RECV       DATA seq=5 (expected seq=5)
+[ 1700.00 ms] DELIVER    pkt-165
+[ 1700.00 ms] ACK SEND   ACK 5 (cumulative)
+[ 1700.00 ms] RECV       DATA seq=6 (expected seq=6)
+[ 1700.00 ms] DELIVER    pkt-166
+[ 1700.00 ms] ACK SEND   ACK 6 (cumulative)
+[ 1700.00 ms] RECV       DATA seq=7 (expected seq=7)
+[ 1700.00 ms] DELIVER    pkt-167
+[ 1700.00 ms] ACK SEND   ACK 7 (cumulative)
+[ 1710.00 ms] ACK RECV   ACK 4
+[ 1710.00 ms] WINDOW     cumulative ACK up to pkt 164, base=5
+[ 1710.00 ms] SEND       DATA seq=0 (pkt 168)  window: base=5 nextseqnum=0
+[ 1710.00 ms] ACK RECV   ACK 5
+[ 1710.00 ms] WINDOW     cumulative ACK up to pkt 165, base=6
+[ 1710.00 ms] SEND       DATA seq=1 (pkt 169)  window: base=6 nextseqnum=1
+[ 1710.00 ms] ACK RECV   ACK 6
+[ 1710.00 ms] WINDOW     cumulative ACK up to pkt 166, base=7
+[ 1710.00 ms] SEND       DATA seq=2 (pkt 170)  window: base=7 nextseqnum=2
+[ 1710.00 ms] ACK RECV   ACK 7
+[ 1710.00 ms] WINDOW     cumulative ACK up to pkt 167, base=0
+[ 1710.00 ms] SEND       DATA seq=3 (pkt 171)  window: base=0 nextseqnum=3
+[ 1720.00 ms] RECV       DATA seq=0 (expected seq=0)
+[ 1720.00 ms] DELIVER    pkt-168
+[ 1720.00 ms] ACK SEND   ACK 0 (cumulative)
+[ 1720.00 ms] RECV       DATA seq=1 (expected seq=1)
+[ 1720.00 ms] DELIVER    pkt-169
+[ 1720.00 ms] ACK SEND   ACK 1 (cumulative)
+[ 1720.00 ms] RECV       DATA seq=2 (expected seq=2)
+[ 1720.00 ms] DELIVER    pkt-170
+[ 1720.00 ms] ACK SEND   ACK 2 (cumulative)
+[ 1720.00 ms] RECV       DATA seq=3 (expected seq=3)
+[ 1720.00 ms] DELIVER    pkt-171
+[ 1720.00 ms] ACK SEND   ACK 3 (cumulative)
+[ 1730.00 ms] ACK RECV   ACK 0
+[ 1730.00 ms] WINDOW     cumulative ACK up to pkt 168, base=1
+[ 1730.00 ms] SEND       DATA seq=4 (pkt 172)  window: base=1 nextseqnum=4
+[ 1730.00 ms] ACK RECV   ACK 1
+[ 1730.00 ms] WINDOW     cumulative ACK up to pkt 169, base=2
+[ 1730.00 ms] SEND       DATA seq=5 (pkt 173)  window: base=2 nextseqnum=5
+[ 1730.00 ms] ACK RECV   ACK 2
+[ 1730.00 ms] WINDOW     cumulative ACK up to pkt 170, base=3
+[ 1730.00 ms] SEND       DATA seq=6 (pkt 174)  window: base=3 nextseqnum=6
+[ 1730.00 ms] ACK RECV   ACK 3
+[ 1730.00 ms] WINDOW     cumulative ACK up to pkt 171, base=4
+[ 1730.00 ms] SEND       DATA seq=7 (pkt 175)  window: base=4 nextseqnum=7
+[ 1740.00 ms] RECV       DATA seq=4 (expected seq=4)
+[ 1740.00 ms] DELIVER    pkt-172
+[ 1740.00 ms] ACK SEND   ACK 4 (cumulative)
+[ 1740.00 ms] RECV       DATA seq=5 (expected seq=5)
+[ 1740.00 ms] DELIVER    pkt-173
+[ 1740.00 ms] ACK SEND   ACK 5 (cumulative)
+[ 1740.00 ms] RECV       DATA seq=6 (expected seq=6)
+[ 1740.00 ms] DELIVER    pkt-174
+[ 1740.00 ms] ACK SEND   ACK 6 (cumulative)
+[ 1740.00 ms] RECV       DATA seq=7 (expected seq=7)
+[ 1740.00 ms] DELIVER    pkt-175
+[ 1740.00 ms] ACK SEND   ACK 7 (cumulative)
+[ 1750.00 ms] ACK RECV   ACK 4
+[ 1750.00 ms] WINDOW     cumulative ACK up to pkt 172, base=5
+[ 1750.00 ms] SEND       DATA seq=0 (pkt 176)  window: base=5 nextseqnum=0
+[ 1750.00 ms] ACK RECV   ACK 5
+[ 1750.00 ms] WINDOW     cumulative ACK up to pkt 173, base=6
+[ 1750.00 ms] SEND       DATA seq=1 (pkt 177)  window: base=6 nextseqnum=1
+[ 1750.00 ms] ACK RECV   ACK 6
+[ 1750.00 ms] WINDOW     cumulative ACK up to pkt 174, base=7
+[ 1750.00 ms] SEND       DATA seq=2 (pkt 178)  window: base=7 nextseqnum=2
+[ 1750.00 ms] ACK RECV   ACK 7
+[ 1750.00 ms] WINDOW     cumulative ACK up to pkt 175, base=0
+[ 1750.00 ms] SEND       DATA seq=3 (pkt 179)  window: base=0 nextseqnum=3
+[ 1760.00 ms] RECV       DATA seq=0 (expected seq=0)
+[ 1760.00 ms] DELIVER    pkt-176
+[ 1760.00 ms] ACK SEND   ACK 0 (cumulative)
+[ 1760.00 ms] RECV       DATA seq=1 (expected seq=1)
+[ 1760.00 ms] DELIVER    pkt-177
+[ 1760.00 ms] ACK SEND   ACK 1 (cumulative)
+[ 1760.00 ms] RECV       DATA seq=2 (expected seq=2)
+[ 1760.00 ms] DELIVER    pkt-178
+[ 1760.00 ms] ACK SEND   ACK 2 (cumulative)
+[ 1760.00 ms] RECV       DATA seq=3 (expected seq=3)
+[ 1760.00 ms] DELIVER    pkt-179
+[ 1760.00 ms] ACK SEND   ACK 3 (cumulative)
+[ 1770.00 ms] ACK RECV   ACK 0
+[ 1770.00 ms] WINDOW     cumulative ACK up to pkt 176, base=1
+[ 1770.00 ms] SEND       DATA seq=4 (pkt 180)  window: base=1 nextseqnum=4
+[ 1770.00 ms] ACK RECV   ACK 1
+[ 1770.00 ms] WINDOW     cumulative ACK up to pkt 177, base=2
+[ 1770.00 ms] SEND       DATA seq=5 (pkt 181)  window: base=2 nextseqnum=5
+[ 1770.00 ms] LOSS       DATA seq=5 (pkt 181)
+[ 1770.00 ms] ACK RECV   ACK 2
+[ 1770.00 ms] WINDOW     cumulative ACK up to pkt 178, base=3
+[ 1770.00 ms] SEND       DATA seq=6 (pkt 182)  window: base=3 nextseqnum=6
+[ 1770.00 ms] ACK RECV   ACK 3
+[ 1770.00 ms] WINDOW     cumulative ACK up to pkt 179, base=4
+[ 1770.00 ms] SEND       DATA seq=7 (pkt 183)  window: base=4 nextseqnum=7
+[ 1780.00 ms] RECV       DATA seq=4 (expected seq=4)
+[ 1780.00 ms] DELIVER    pkt-180
+[ 1780.00 ms] ACK SEND   ACK 4 (cumulative)
+[ 1780.00 ms] RECV       DATA seq=6 (expected seq=5)
+[ 1780.00 ms] DISCARD    out-of-order seq=6
+[ 1780.00 ms] ACK SEND   ACK 4 (last in-order)
+[ 1780.00 ms] RECV       DATA seq=7 (expected seq=5)
+[ 1780.00 ms] DISCARD    out-of-order seq=7
+[ 1780.00 ms] ACK SEND   ACK 4 (last in-order)
+[ 1790.00 ms] ACK RECV   ACK 4
+[ 1790.00 ms] WINDOW     cumulative ACK up to pkt 180, base=5
+[ 1790.00 ms] SEND       DATA seq=0 (pkt 184)  window: base=5 nextseqnum=0
+[ 1790.00 ms] ACK RECV   ACK 4
+[ 1790.00 ms] IGNORE     duplicate ACK 4
+[ 1790.00 ms] ACK RECV   ACK 4
+[ 1790.00 ms] IGNORE     duplicate ACK 4
+[ 1800.00 ms] RECV       DATA seq=0 (expected seq=5)
+[ 1800.00 ms] DISCARD    out-of-order seq=0
+[ 1800.00 ms] ACK SEND   ACK 4 (last in-order)
+[ 1810.00 ms] ACK RECV   ACK 4
+[ 1810.00 ms] IGNORE     duplicate ACK 4
+[ 1820.00 ms] TIMEOUT    resending all outstanding pkts 181..184
+[ 1820.00 ms] RETRANSMIT DATA seq=5 (pkt 181)  window: base=5 nextseqnum=1
+[ 1820.00 ms] RETRANSMIT DATA seq=6 (pkt 182)  window: base=5 nextseqnum=1
+[ 1820.00 ms] RETRANSMIT DATA seq=7 (pkt 183)  window: base=5 nextseqnum=1
+[ 1820.00 ms] RETRANSMIT DATA seq=0 (pkt 184)  window: base=5 nextseqnum=1
+[ 1830.00 ms] RECV       DATA seq=5 (expected seq=5)
+[ 1830.00 ms] DELIVER    pkt-181
+[ 1830.00 ms] ACK SEND   ACK 5 (cumulative)
+[ 1830.00 ms] RECV       DATA seq=6 (expected seq=6)
+[ 1830.00 ms] DELIVER    pkt-182
+[ 1830.00 ms] ACK SEND   ACK 6 (cumulative)
+[ 1830.00 ms] RECV       DATA seq=7 (expected seq=7)
+[ 1830.00 ms] DELIVER    pkt-183
+[ 1830.00 ms] ACK SEND   ACK 7 (cumulative)
+[ 1830.00 ms] RECV       DATA seq=0 (expected seq=0)
+[ 1830.00 ms] DELIVER    pkt-184
+[ 1830.00 ms] ACK SEND   ACK 0 (cumulative)
+[ 1840.00 ms] ACK RECV   ACK 5
+[ 1840.00 ms] WINDOW     cumulative ACK up to pkt 181, base=6
+[ 1840.00 ms] SEND       DATA seq=1 (pkt 185)  window: base=6 nextseqnum=1
+[ 1840.00 ms] ACK RECV   ACK 6
+[ 1840.00 ms] WINDOW     cumulative ACK up to pkt 182, base=7
+[ 1840.00 ms] SEND       DATA seq=2 (pkt 186)  window: base=7 nextseqnum=2
+[ 1840.00 ms] ACK RECV   ACK 7
+[ 1840.00 ms] WINDOW     cumulative ACK up to pkt 183, base=0
+[ 1840.00 ms] SEND       DATA seq=3 (pkt 187)  window: base=0 nextseqnum=3
+[ 1840.00 ms] ACK RECV   ACK 0
+[ 1840.00 ms] WINDOW     cumulative ACK up to pkt 184, base=1
+[ 1840.00 ms] SEND       DATA seq=4 (pkt 188)  window: base=1 nextseqnum=4
+[ 1850.00 ms] RECV       DATA seq=1 (expected seq=1)
+[ 1850.00 ms] DELIVER    pkt-185
+[ 1850.00 ms] ACK SEND   ACK 1 (cumulative)
+[ 1850.00 ms] RECV       DATA seq=2 (expected seq=2)
+[ 1850.00 ms] DELIVER    pkt-186
+[ 1850.00 ms] ACK SEND   ACK 2 (cumulative)
+[ 1850.00 ms] RECV       DATA seq=3 (expected seq=3)
+[ 1850.00 ms] DELIVER    pkt-187
+[ 1850.00 ms] ACK SEND   ACK 3 (cumulative)
+[ 1850.00 ms] RECV       DATA seq=4 (expected seq=4)
+[ 1850.00 ms] DELIVER    pkt-188
+[ 1850.00 ms] ACK SEND   ACK 4 (cumulative)
+[ 1860.00 ms] ACK RECV   ACK 1
+[ 1860.00 ms] WINDOW     cumulative ACK up to pkt 185, base=2
+[ 1860.00 ms] SEND       DATA seq=5 (pkt 189)  window: base=2 nextseqnum=5
+[ 1860.00 ms] ACK RECV   ACK 2
+[ 1860.00 ms] WINDOW     cumulative ACK up to pkt 186, base=3
+[ 1860.00 ms] SEND       DATA seq=6 (pkt 190)  window: base=3 nextseqnum=6
+[ 1860.00 ms] ACK RECV   ACK 3
+[ 1860.00 ms] WINDOW     cumulative ACK up to pkt 187, base=4
+[ 1860.00 ms] SEND       DATA seq=7 (pkt 191)  window: base=4 nextseqnum=7
+[ 1860.00 ms] ACK RECV   ACK 4
+[ 1860.00 ms] WINDOW     cumulative ACK up to pkt 188, base=5
+[ 1860.00 ms] SEND       DATA seq=0 (pkt 192)  window: base=5 nextseqnum=0
+[ 1870.00 ms] RECV       DATA seq=5 (expected seq=5)
+[ 1870.00 ms] DELIVER    pkt-189
+[ 1870.00 ms] ACK SEND   ACK 5 (cumulative)
+[ 1870.00 ms] RECV       DATA seq=6 (expected seq=6)
+[ 1870.00 ms] DELIVER    pkt-190
+[ 1870.00 ms] ACK SEND   ACK 6 (cumulative)
+[ 1870.00 ms] RECV       DATA seq=7 (expected seq=7)
+[ 1870.00 ms] DELIVER    pkt-191
+[ 1870.00 ms] ACK SEND   ACK 7 (cumulative)
+[ 1870.00 ms] LOSS       ACK 7
+[ 1870.00 ms] RECV       DATA seq=0 (expected seq=0)
+[ 1870.00 ms] DELIVER    pkt-192
+[ 1870.00 ms] ACK SEND   ACK 0 (cumulative)
+[ 1880.00 ms] ACK RECV   ACK 5
+[ 1880.00 ms] WINDOW     cumulative ACK up to pkt 189, base=6
+[ 1880.00 ms] SEND       DATA seq=1 (pkt 193)  window: base=6 nextseqnum=1
+[ 1880.00 ms] ACK RECV   ACK 6
+[ 1880.00 ms] WINDOW     cumulative ACK up to pkt 190, base=7
+[ 1880.00 ms] SEND       DATA seq=2 (pkt 194)  window: base=7 nextseqnum=2
+[ 1880.00 ms] ACK RECV   ACK 0
+[ 1880.00 ms] WINDOW     cumulative ACK up to pkt 192, base=1
+[ 1880.00 ms] SEND       DATA seq=3 (pkt 195)  window: base=1 nextseqnum=3
+[ 1880.00 ms] LOSS       DATA seq=3 (pkt 195)
+[ 1880.00 ms] SEND       DATA seq=4 (pkt 196)  window: base=1 nextseqnum=4
+[ 1890.00 ms] RECV       DATA seq=1 (expected seq=1)
+[ 1890.00 ms] DELIVER    pkt-193
+[ 1890.00 ms] ACK SEND   ACK 1 (cumulative)
+[ 1890.00 ms] RECV       DATA seq=2 (expected seq=2)
+[ 1890.00 ms] DELIVER    pkt-194
+[ 1890.00 ms] ACK SEND   ACK 2 (cumulative)
+[ 1890.00 ms] RECV       DATA seq=4 (expected seq=3)
+[ 1890.00 ms] DISCARD    out-of-order seq=4
+[ 1890.00 ms] ACK SEND   ACK 2 (last in-order)
+[ 1900.00 ms] ACK RECV   ACK 1
+[ 1900.00 ms] WINDOW     cumulative ACK up to pkt 193, base=2
+[ 1900.00 ms] SEND       DATA seq=5 (pkt 197)  window: base=2 nextseqnum=5
+[ 1900.00 ms] ACK RECV   ACK 2
+[ 1900.00 ms] WINDOW     cumulative ACK up to pkt 194, base=3
+[ 1900.00 ms] SEND       DATA seq=6 (pkt 198)  window: base=3 nextseqnum=6
+[ 1900.00 ms] ACK RECV   ACK 2
+[ 1900.00 ms] IGNORE     duplicate ACK 2
+[ 1910.00 ms] RECV       DATA seq=5 (expected seq=3)
+[ 1910.00 ms] DISCARD    out-of-order seq=5
+[ 1910.00 ms] ACK SEND   ACK 2 (last in-order)
+[ 1910.00 ms] RECV       DATA seq=6 (expected seq=3)
+[ 1910.00 ms] DISCARD    out-of-order seq=6
+[ 1910.00 ms] ACK SEND   ACK 2 (last in-order)
+[ 1920.00 ms] ACK RECV   ACK 2
+[ 1920.00 ms] IGNORE     duplicate ACK 2
+[ 1920.00 ms] ACK RECV   ACK 2
+[ 1920.00 ms] IGNORE     duplicate ACK 2
+[ 1930.00 ms] TIMEOUT    resending all outstanding pkts 195..198
+[ 1930.00 ms] RETRANSMIT DATA seq=3 (pkt 195)  window: base=3 nextseqnum=7
+[ 1930.00 ms] RETRANSMIT DATA seq=4 (pkt 196)  window: base=3 nextseqnum=7
+[ 1930.00 ms] RETRANSMIT DATA seq=5 (pkt 197)  window: base=3 nextseqnum=7
+[ 1930.00 ms] RETRANSMIT DATA seq=6 (pkt 198)  window: base=3 nextseqnum=7
+[ 1940.00 ms] RECV       DATA seq=3 (expected seq=3)
+[ 1940.00 ms] DELIVER    pkt-195
+[ 1940.00 ms] ACK SEND   ACK 3 (cumulative)
+[ 1940.00 ms] LOSS       ACK 3
+[ 1940.00 ms] RECV       DATA seq=4 (expected seq=4)
+[ 1940.00 ms] DELIVER    pkt-196
+[ 1940.00 ms] ACK SEND   ACK 4 (cumulative)
+[ 1940.00 ms] RECV       DATA seq=5 (expected seq=5)
+[ 1940.00 ms] DELIVER    pkt-197
+[ 1940.00 ms] ACK SEND   ACK 5 (cumulative)
+[ 1940.00 ms] RECV       DATA seq=6 (expected seq=6)
+[ 1940.00 ms] DELIVER    pkt-198
+[ 1940.00 ms] ACK SEND   ACK 6 (cumulative)
+[ 1950.00 ms] ACK RECV   ACK 4
+[ 1950.00 ms] WINDOW     cumulative ACK up to pkt 196, base=5
+[ 1950.00 ms] SEND       DATA seq=7 (pkt 199)  window: base=5 nextseqnum=7
+[ 1950.00 ms] ACK RECV   ACK 5
+[ 1950.00 ms] WINDOW     cumulative ACK up to pkt 197, base=6
+[ 1950.00 ms] ACK RECV   ACK 6
+[ 1950.00 ms] WINDOW     cumulative ACK up to pkt 198, base=7
+[ 1960.00 ms] RECV       DATA seq=7 (expected seq=7)
+[ 1960.00 ms] DELIVER    pkt-199
+[ 1960.00 ms] ACK SEND   ACK 7 (cumulative)
+[ 1960.00 ms] LOSS       ACK 7
+[ 1980.00 ms] TIMEOUT    resending all outstanding pkts 199..199
+[ 1980.00 ms] RETRANSMIT DATA seq=7 (pkt 199)  window: base=7 nextseqnum=0
+[ 1990.00 ms] RECV       DATA seq=7 (expected seq=0)
+[ 1990.00 ms] DISCARD    out-of-order seq=7
+[ 1990.00 ms] ACK SEND   ACK 7 (last in-order)
+[ 2000.00 ms] ACK RECV   ACK 7
+[ 2000.00 ms] WINDOW     cumulative ACK up to pkt 199, base=0
+[ 2000.00 ms] DONE       all 200 packets ACKed
+
+--- GBN summary ---
+packets transmitted : 293
+retransmissions     : 93
+timeouts            : 24
+delivered           : 200/200 (order errors: 0)
+ACKs sent           : 264
+lost/corrupt/delayed: 54/0/0
+execution time      : 2000.0 ms (simulated)
+throughput          : 100.0 packets/s

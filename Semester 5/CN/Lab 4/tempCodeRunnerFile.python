@@ -1,0 +1,51 @@
+import time
+import threading
+import socket
+import string
+
+HOST = 'localhost'
+PORT = 99
+
+def handle_req(data):
+    parts = data.split(',')
+    commands = parts[0].upper()
+    if commands == "TEST":
+        print("Answering request: Hello World")
+    return "Request Done"
+def build_request(data):
+    msg = input("Enter your command (write 'Quit' to quit)")
+    if msg == "Quit":
+        return None
+    return msg
+def handle_client(conn, addr):
+    data = conn.recv(1024).decode
+    while True:
+        if not data:
+            break
+        reply = handle_req(data)
+        conn.send(reply.encode())
+    conn.close()
+def server():
+    s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+    s.bind((HOST, PORT))
+    s.listen(5)
+    while True:
+        conn, addr = s.accept()
+        threading.Thread(target=handle_client, args=(conn, addr), daemon=True).start()
+def client():
+    c = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    c.connect()
+    while True:
+        req = build_request()
+        if req is None:
+            break
+        if req is "":
+            continue
+        c.send(req.encode())
+    c.close()
+
+if __name__ == "main":
+    threading.Thread(target=server, daemon=True).start()
+    time.sleep(1)
+    client()

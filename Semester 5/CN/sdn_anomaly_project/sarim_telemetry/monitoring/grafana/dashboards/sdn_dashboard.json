@@ -1,0 +1,604 @@
+{
+  "uid": "sdn-telemetry",
+  "title": "SDN Telemetry and Anomaly Detection",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "1s",
+  "time": {
+    "from": "now-15m",
+    "to": "now"
+  },
+  "timepicker": {
+    "refresh_intervals": [
+      "1s",
+      "2s",
+      "5s",
+      "10s"
+    ]
+  },
+  "tags": [
+    "sdn",
+    "openflow"
+  ],
+  "panels": [
+    {
+      "id": 1,
+      "type": "stat",
+      "title": "Polling interval",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "sdn-prometheus"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 6,
+        "h": 4
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sdn_poll_interval_seconds",
+          "legendFormat": "interval"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "s"
+        },
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 2,
+      "type": "stat",
+      "title": "Active mitigations",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "sdn-prometheus"
+      },
+      "gridPos": {
+        "x": 6,
+        "y": 0,
+        "w": 6,
+        "h": 4
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sum(sdn_mitigations_active)",
+          "legendFormat": "active"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        },
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 3,
+      "type": "stat",
+      "title": "Alerts (total)",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "sdn-prometheus"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 0,
+        "w": 6,
+        "h": 4
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sum(sdn_alerts_total)",
+          "legendFormat": "alerts"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        },
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 4,
+      "type": "stat",
+      "title": "Controller CPU",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "sdn-prometheus"
+      },
+      "gridPos": {
+        "x": 18,
+        "y": 0,
+        "w": 6,
+        "h": 4
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sdn_controller_cpu_percent",
+          "legendFormat": "cpu"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent"
+        },
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 5,
+      "type": "timeseries",
+      "title": "Host ingress packets/s (flow counters)",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "sdn-prometheus"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 4,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sdn_ingress_pps",
+          "legendFormat": "s{{dpid}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "pps"
+        },
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 6,
+      "type": "timeseries",
+      "title": "Host ingress bits/s (flow counters)",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "sdn-prometheus"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 4,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sdn_ingress_bps",
+          "legendFormat": "s{{dpid}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "bps"
+        },
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 7,
+      "type": "timeseries",
+      "title": "Port RX packets/s",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "sdn-prometheus"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 12,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sdn_port_rx_pps",
+          "legendFormat": "s{{dpid}} p{{port}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "pps"
+        },
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 8,
+      "type": "timeseries",
+      "title": "Port TX bits/s",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "sdn-prometheus"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 12,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sdn_port_tx_bps",
+          "legendFormat": "s{{dpid}} p{{port}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "bps"
+        },
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 9,
+      "type": "timeseries",
+      "title": "Flow activity",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "sdn-prometheus"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 20,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sdn_flow_entries",
+          "legendFormat": "entries s{{dpid}}"
+        },
+        {
+          "refId": "B",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sdn_new_flows_per_sec",
+          "legendFormat": "new/s s{{dpid}}"
+        },
+        {
+          "refId": "C",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "rate(sdn_packet_in_total[10s])",
+          "legendFormat": "packet-in/s s{{dpid}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        },
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 10,
+      "type": "timeseries",
+      "title": "Detector features",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "sdn-prometheus"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 20,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sdn_detector_value",
+          "legendFormat": "{{metric}} s{{dpid}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        },
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 11,
+      "type": "timeseries",
+      "title": "Detector z-scores",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "sdn-prometheus"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 28,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sdn_detector_zscore",
+          "legendFormat": "{{metric}} s{{dpid}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        },
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 12,
+      "type": "timeseries",
+      "title": "Alerts and anomaly flag",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "sdn-prometheus"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 28,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sum by (kind) (increase(sdn_alerts_total[1m]))",
+          "legendFormat": "alerts/min {{kind}}"
+        },
+        {
+          "refId": "B",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sdn_detector_anomalous",
+          "legendFormat": "anomalous s{{dpid}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        },
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 13,
+      "type": "timeseries",
+      "title": "Response status",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "sdn-prometheus"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 36,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sdn_mitigations_active",
+          "legendFormat": "active rules s{{dpid}}"
+        },
+        {
+          "refId": "B",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sdn_mitigated_pps",
+          "legendFormat": "mitigated pps s{{dpid}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        },
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 14,
+      "type": "timeseries",
+      "title": "OpenFlow statistics overhead",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "sdn-prometheus"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 36,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sdn_openflow_stats_messages_per_sec",
+          "legendFormat": "stats msgs/s"
+        },
+        {
+          "refId": "B",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sum by (direction) (rate(sdn_openflow_stats_messages_total[10s]))",
+          "legendFormat": "{{direction}}/s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        },
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 15,
+      "type": "timeseries",
+      "title": "Controller CPU %",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "sdn-prometheus"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 44,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sdn_controller_cpu_percent",
+          "legendFormat": "cpu"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent"
+        },
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 16,
+      "type": "timeseries",
+      "title": "Flow stats RTT",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "sdn-prometheus"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 44,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "sdn-prometheus"
+          },
+          "expr": "sdn_stats_rtt_seconds",
+          "legendFormat": "s{{dpid}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "s"
+        },
+        "overrides": []
+      },
+      "options": {}
+    }
+  ],
+  "templating": {
+    "list": []
+  },
+  "annotations": {
+    "list": []
+  }
+}

@@ -1,0 +1,1612 @@
+[    0.00 ms] START      SR packets=200 N=4 k=3 loss=0.0 corrupt=0.0 delay=0.0 timeout=30.0
+[    0.00 ms] SEND       DATA seq=0 (pkt 0)  window: base=0 nextseqnum=0
+[    0.00 ms] SEND       DATA seq=1 (pkt 1)  window: base=0 nextseqnum=1
+[    0.00 ms] SEND       DATA seq=2 (pkt 2)  window: base=0 nextseqnum=2
+[    0.00 ms] SEND       DATA seq=3 (pkt 3)  window: base=0 nextseqnum=3
+[   10.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[   10.00 ms] ACK SEND   ACK 0 (individual)
+[   10.00 ms] DELIVER    pkt-0
+[   10.00 ms] WINDOW     receiver rcv_base=1
+[   10.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[   10.00 ms] ACK SEND   ACK 1 (individual)
+[   10.00 ms] DELIVER    pkt-1
+[   10.00 ms] WINDOW     receiver rcv_base=2
+[   10.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[   10.00 ms] ACK SEND   ACK 2 (individual)
+[   10.00 ms] DELIVER    pkt-2
+[   10.00 ms] WINDOW     receiver rcv_base=3
+[   10.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[   10.00 ms] ACK SEND   ACK 3 (individual)
+[   10.00 ms] DELIVER    pkt-3
+[   10.00 ms] WINDOW     receiver rcv_base=4
+[   20.00 ms] ACK RECV   ACK 0
+[   20.00 ms] MARK       pkt 0 ACKed, its timer stopped
+[   20.00 ms] WINDOW     sender base=1 (pkt 1)
+[   20.00 ms] SEND       DATA seq=4 (pkt 4)  window: base=1 nextseqnum=4
+[   20.00 ms] ACK RECV   ACK 1
+[   20.00 ms] MARK       pkt 1 ACKed, its timer stopped
+[   20.00 ms] WINDOW     sender base=2 (pkt 2)
+[   20.00 ms] SEND       DATA seq=5 (pkt 5)  window: base=2 nextseqnum=5
+[   20.00 ms] ACK RECV   ACK 2
+[   20.00 ms] MARK       pkt 2 ACKed, its timer stopped
+[   20.00 ms] WINDOW     sender base=3 (pkt 3)
+[   20.00 ms] SEND       DATA seq=6 (pkt 6)  window: base=3 nextseqnum=6
+[   20.00 ms] ACK RECV   ACK 3
+[   20.00 ms] MARK       pkt 3 ACKed, its timer stopped
+[   20.00 ms] WINDOW     sender base=4 (pkt 4)
+[   20.00 ms] SEND       DATA seq=7 (pkt 7)  window: base=4 nextseqnum=7
+[   30.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[   30.00 ms] ACK SEND   ACK 4 (individual)
+[   30.00 ms] DELIVER    pkt-4
+[   30.00 ms] WINDOW     receiver rcv_base=5
+[   30.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[   30.00 ms] ACK SEND   ACK 5 (individual)
+[   30.00 ms] DELIVER    pkt-5
+[   30.00 ms] WINDOW     receiver rcv_base=6
+[   30.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[   30.00 ms] ACK SEND   ACK 6 (individual)
+[   30.00 ms] DELIVER    pkt-6
+[   30.00 ms] WINDOW     receiver rcv_base=7
+[   30.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[   30.00 ms] ACK SEND   ACK 7 (individual)
+[   30.00 ms] DELIVER    pkt-7
+[   30.00 ms] WINDOW     receiver rcv_base=0
+[   40.00 ms] ACK RECV   ACK 4
+[   40.00 ms] MARK       pkt 4 ACKed, its timer stopped
+[   40.00 ms] WINDOW     sender base=5 (pkt 5)
+[   40.00 ms] SEND       DATA seq=0 (pkt 8)  window: base=5 nextseqnum=0
+[   40.00 ms] ACK RECV   ACK 5
+[   40.00 ms] MARK       pkt 5 ACKed, its timer stopped
+[   40.00 ms] WINDOW     sender base=6 (pkt 6)
+[   40.00 ms] SEND       DATA seq=1 (pkt 9)  window: base=6 nextseqnum=1
+[   40.00 ms] ACK RECV   ACK 6
+[   40.00 ms] MARK       pkt 6 ACKed, its timer stopped
+[   40.00 ms] WINDOW     sender base=7 (pkt 7)
+[   40.00 ms] SEND       DATA seq=2 (pkt 10)  window: base=7 nextseqnum=2
+[   40.00 ms] ACK RECV   ACK 7
+[   40.00 ms] MARK       pkt 7 ACKed, its timer stopped
+[   40.00 ms] WINDOW     sender base=0 (pkt 8)
+[   40.00 ms] SEND       DATA seq=3 (pkt 11)  window: base=0 nextseqnum=3
+[   50.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[   50.00 ms] ACK SEND   ACK 0 (individual)
+[   50.00 ms] DELIVER    pkt-8
+[   50.00 ms] WINDOW     receiver rcv_base=1
+[   50.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[   50.00 ms] ACK SEND   ACK 1 (individual)
+[   50.00 ms] DELIVER    pkt-9
+[   50.00 ms] WINDOW     receiver rcv_base=2
+[   50.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[   50.00 ms] ACK SEND   ACK 2 (individual)
+[   50.00 ms] DELIVER    pkt-10
+[   50.00 ms] WINDOW     receiver rcv_base=3
+[   50.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[   50.00 ms] ACK SEND   ACK 3 (individual)
+[   50.00 ms] DELIVER    pkt-11
+[   50.00 ms] WINDOW     receiver rcv_base=4
+[   60.00 ms] ACK RECV   ACK 0
+[   60.00 ms] MARK       pkt 8 ACKed, its timer stopped
+[   60.00 ms] WINDOW     sender base=1 (pkt 9)
+[   60.00 ms] SEND       DATA seq=4 (pkt 12)  window: base=1 nextseqnum=4
+[   60.00 ms] ACK RECV   ACK 1
+[   60.00 ms] MARK       pkt 9 ACKed, its timer stopped
+[   60.00 ms] WINDOW     sender base=2 (pkt 10)
+[   60.00 ms] SEND       DATA seq=5 (pkt 13)  window: base=2 nextseqnum=5
+[   60.00 ms] ACK RECV   ACK 2
+[   60.00 ms] MARK       pkt 10 ACKed, its timer stopped
+[   60.00 ms] WINDOW     sender base=3 (pkt 11)
+[   60.00 ms] SEND       DATA seq=6 (pkt 14)  window: base=3 nextseqnum=6
+[   60.00 ms] ACK RECV   ACK 3
+[   60.00 ms] MARK       pkt 11 ACKed, its timer stopped
+[   60.00 ms] WINDOW     sender base=4 (pkt 12)
+[   60.00 ms] SEND       DATA seq=7 (pkt 15)  window: base=4 nextseqnum=7
+[   70.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[   70.00 ms] ACK SEND   ACK 4 (individual)
+[   70.00 ms] DELIVER    pkt-12
+[   70.00 ms] WINDOW     receiver rcv_base=5
+[   70.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[   70.00 ms] ACK SEND   ACK 5 (individual)
+[   70.00 ms] DELIVER    pkt-13
+[   70.00 ms] WINDOW     receiver rcv_base=6
+[   70.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[   70.00 ms] ACK SEND   ACK 6 (individual)
+[   70.00 ms] DELIVER    pkt-14
+[   70.00 ms] WINDOW     receiver rcv_base=7
+[   70.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[   70.00 ms] ACK SEND   ACK 7 (individual)
+[   70.00 ms] DELIVER    pkt-15
+[   70.00 ms] WINDOW     receiver rcv_base=0
+[   80.00 ms] ACK RECV   ACK 4
+[   80.00 ms] MARK       pkt 12 ACKed, its timer stopped
+[   80.00 ms] WINDOW     sender base=5 (pkt 13)
+[   80.00 ms] SEND       DATA seq=0 (pkt 16)  window: base=5 nextseqnum=0
+[   80.00 ms] ACK RECV   ACK 5
+[   80.00 ms] MARK       pkt 13 ACKed, its timer stopped
+[   80.00 ms] WINDOW     sender base=6 (pkt 14)
+[   80.00 ms] SEND       DATA seq=1 (pkt 17)  window: base=6 nextseqnum=1
+[   80.00 ms] ACK RECV   ACK 6
+[   80.00 ms] MARK       pkt 14 ACKed, its timer stopped
+[   80.00 ms] WINDOW     sender base=7 (pkt 15)
+[   80.00 ms] SEND       DATA seq=2 (pkt 18)  window: base=7 nextseqnum=2
+[   80.00 ms] ACK RECV   ACK 7
+[   80.00 ms] MARK       pkt 15 ACKed, its timer stopped
+[   80.00 ms] WINDOW     sender base=0 (pkt 16)
+[   80.00 ms] SEND       DATA seq=3 (pkt 19)  window: base=0 nextseqnum=3
+[   90.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[   90.00 ms] ACK SEND   ACK 0 (individual)
+[   90.00 ms] DELIVER    pkt-16
+[   90.00 ms] WINDOW     receiver rcv_base=1
+[   90.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[   90.00 ms] ACK SEND   ACK 1 (individual)
+[   90.00 ms] DELIVER    pkt-17
+[   90.00 ms] WINDOW     receiver rcv_base=2
+[   90.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[   90.00 ms] ACK SEND   ACK 2 (individual)
+[   90.00 ms] DELIVER    pkt-18
+[   90.00 ms] WINDOW     receiver rcv_base=3
+[   90.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[   90.00 ms] ACK SEND   ACK 3 (individual)
+[   90.00 ms] DELIVER    pkt-19
+[   90.00 ms] WINDOW     receiver rcv_base=4
+[  100.00 ms] ACK RECV   ACK 0
+[  100.00 ms] MARK       pkt 16 ACKed, its timer stopped
+[  100.00 ms] WINDOW     sender base=1 (pkt 17)
+[  100.00 ms] SEND       DATA seq=4 (pkt 20)  window: base=1 nextseqnum=4
+[  100.00 ms] ACK RECV   ACK 1
+[  100.00 ms] MARK       pkt 17 ACKed, its timer stopped
+[  100.00 ms] WINDOW     sender base=2 (pkt 18)
+[  100.00 ms] SEND       DATA seq=5 (pkt 21)  window: base=2 nextseqnum=5
+[  100.00 ms] ACK RECV   ACK 2
+[  100.00 ms] MARK       pkt 18 ACKed, its timer stopped
+[  100.00 ms] WINDOW     sender base=3 (pkt 19)
+[  100.00 ms] SEND       DATA seq=6 (pkt 22)  window: base=3 nextseqnum=6
+[  100.00 ms] ACK RECV   ACK 3
+[  100.00 ms] MARK       pkt 19 ACKed, its timer stopped
+[  100.00 ms] WINDOW     sender base=4 (pkt 20)
+[  100.00 ms] SEND       DATA seq=7 (pkt 23)  window: base=4 nextseqnum=7
+[  110.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  110.00 ms] ACK SEND   ACK 4 (individual)
+[  110.00 ms] DELIVER    pkt-20
+[  110.00 ms] WINDOW     receiver rcv_base=5
+[  110.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  110.00 ms] ACK SEND   ACK 5 (individual)
+[  110.00 ms] DELIVER    pkt-21
+[  110.00 ms] WINDOW     receiver rcv_base=6
+[  110.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  110.00 ms] ACK SEND   ACK 6 (individual)
+[  110.00 ms] DELIVER    pkt-22
+[  110.00 ms] WINDOW     receiver rcv_base=7
+[  110.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  110.00 ms] ACK SEND   ACK 7 (individual)
+[  110.00 ms] DELIVER    pkt-23
+[  110.00 ms] WINDOW     receiver rcv_base=0
+[  120.00 ms] ACK RECV   ACK 4
+[  120.00 ms] MARK       pkt 20 ACKed, its timer stopped
+[  120.00 ms] WINDOW     sender base=5 (pkt 21)
+[  120.00 ms] SEND       DATA seq=0 (pkt 24)  window: base=5 nextseqnum=0
+[  120.00 ms] ACK RECV   ACK 5
+[  120.00 ms] MARK       pkt 21 ACKed, its timer stopped
+[  120.00 ms] WINDOW     sender base=6 (pkt 22)
+[  120.00 ms] SEND       DATA seq=1 (pkt 25)  window: base=6 nextseqnum=1
+[  120.00 ms] ACK RECV   ACK 6
+[  120.00 ms] MARK       pkt 22 ACKed, its timer stopped
+[  120.00 ms] WINDOW     sender base=7 (pkt 23)
+[  120.00 ms] SEND       DATA seq=2 (pkt 26)  window: base=7 nextseqnum=2
+[  120.00 ms] ACK RECV   ACK 7
+[  120.00 ms] MARK       pkt 23 ACKed, its timer stopped
+[  120.00 ms] WINDOW     sender base=0 (pkt 24)
+[  120.00 ms] SEND       DATA seq=3 (pkt 27)  window: base=0 nextseqnum=3
+[  130.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  130.00 ms] ACK SEND   ACK 0 (individual)
+[  130.00 ms] DELIVER    pkt-24
+[  130.00 ms] WINDOW     receiver rcv_base=1
+[  130.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  130.00 ms] ACK SEND   ACK 1 (individual)
+[  130.00 ms] DELIVER    pkt-25
+[  130.00 ms] WINDOW     receiver rcv_base=2
+[  130.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  130.00 ms] ACK SEND   ACK 2 (individual)
+[  130.00 ms] DELIVER    pkt-26
+[  130.00 ms] WINDOW     receiver rcv_base=3
+[  130.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  130.00 ms] ACK SEND   ACK 3 (individual)
+[  130.00 ms] DELIVER    pkt-27
+[  130.00 ms] WINDOW     receiver rcv_base=4
+[  140.00 ms] ACK RECV   ACK 0
+[  140.00 ms] MARK       pkt 24 ACKed, its timer stopped
+[  140.00 ms] WINDOW     sender base=1 (pkt 25)
+[  140.00 ms] SEND       DATA seq=4 (pkt 28)  window: base=1 nextseqnum=4
+[  140.00 ms] ACK RECV   ACK 1
+[  140.00 ms] MARK       pkt 25 ACKed, its timer stopped
+[  140.00 ms] WINDOW     sender base=2 (pkt 26)
+[  140.00 ms] SEND       DATA seq=5 (pkt 29)  window: base=2 nextseqnum=5
+[  140.00 ms] ACK RECV   ACK 2
+[  140.00 ms] MARK       pkt 26 ACKed, its timer stopped
+[  140.00 ms] WINDOW     sender base=3 (pkt 27)
+[  140.00 ms] SEND       DATA seq=6 (pkt 30)  window: base=3 nextseqnum=6
+[  140.00 ms] ACK RECV   ACK 3
+[  140.00 ms] MARK       pkt 27 ACKed, its timer stopped
+[  140.00 ms] WINDOW     sender base=4 (pkt 28)
+[  140.00 ms] SEND       DATA seq=7 (pkt 31)  window: base=4 nextseqnum=7
+[  150.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  150.00 ms] ACK SEND   ACK 4 (individual)
+[  150.00 ms] DELIVER    pkt-28
+[  150.00 ms] WINDOW     receiver rcv_base=5
+[  150.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  150.00 ms] ACK SEND   ACK 5 (individual)
+[  150.00 ms] DELIVER    pkt-29
+[  150.00 ms] WINDOW     receiver rcv_base=6
+[  150.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  150.00 ms] ACK SEND   ACK 6 (individual)
+[  150.00 ms] DELIVER    pkt-30
+[  150.00 ms] WINDOW     receiver rcv_base=7
+[  150.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  150.00 ms] ACK SEND   ACK 7 (individual)
+[  150.00 ms] DELIVER    pkt-31
+[  150.00 ms] WINDOW     receiver rcv_base=0
+[  160.00 ms] ACK RECV   ACK 4
+[  160.00 ms] MARK       pkt 28 ACKed, its timer stopped
+[  160.00 ms] WINDOW     sender base=5 (pkt 29)
+[  160.00 ms] SEND       DATA seq=0 (pkt 32)  window: base=5 nextseqnum=0
+[  160.00 ms] ACK RECV   ACK 5
+[  160.00 ms] MARK       pkt 29 ACKed, its timer stopped
+[  160.00 ms] WINDOW     sender base=6 (pkt 30)
+[  160.00 ms] SEND       DATA seq=1 (pkt 33)  window: base=6 nextseqnum=1
+[  160.00 ms] ACK RECV   ACK 6
+[  160.00 ms] MARK       pkt 30 ACKed, its timer stopped
+[  160.00 ms] WINDOW     sender base=7 (pkt 31)
+[  160.00 ms] SEND       DATA seq=2 (pkt 34)  window: base=7 nextseqnum=2
+[  160.00 ms] ACK RECV   ACK 7
+[  160.00 ms] MARK       pkt 31 ACKed, its timer stopped
+[  160.00 ms] WINDOW     sender base=0 (pkt 32)
+[  160.00 ms] SEND       DATA seq=3 (pkt 35)  window: base=0 nextseqnum=3
+[  170.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  170.00 ms] ACK SEND   ACK 0 (individual)
+[  170.00 ms] DELIVER    pkt-32
+[  170.00 ms] WINDOW     receiver rcv_base=1
+[  170.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  170.00 ms] ACK SEND   ACK 1 (individual)
+[  170.00 ms] DELIVER    pkt-33
+[  170.00 ms] WINDOW     receiver rcv_base=2
+[  170.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  170.00 ms] ACK SEND   ACK 2 (individual)
+[  170.00 ms] DELIVER    pkt-34
+[  170.00 ms] WINDOW     receiver rcv_base=3
+[  170.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  170.00 ms] ACK SEND   ACK 3 (individual)
+[  170.00 ms] DELIVER    pkt-35
+[  170.00 ms] WINDOW     receiver rcv_base=4
+[  180.00 ms] ACK RECV   ACK 0
+[  180.00 ms] MARK       pkt 32 ACKed, its timer stopped
+[  180.00 ms] WINDOW     sender base=1 (pkt 33)
+[  180.00 ms] SEND       DATA seq=4 (pkt 36)  window: base=1 nextseqnum=4
+[  180.00 ms] ACK RECV   ACK 1
+[  180.00 ms] MARK       pkt 33 ACKed, its timer stopped
+[  180.00 ms] WINDOW     sender base=2 (pkt 34)
+[  180.00 ms] SEND       DATA seq=5 (pkt 37)  window: base=2 nextseqnum=5
+[  180.00 ms] ACK RECV   ACK 2
+[  180.00 ms] MARK       pkt 34 ACKed, its timer stopped
+[  180.00 ms] WINDOW     sender base=3 (pkt 35)
+[  180.00 ms] SEND       DATA seq=6 (pkt 38)  window: base=3 nextseqnum=6
+[  180.00 ms] ACK RECV   ACK 3
+[  180.00 ms] MARK       pkt 35 ACKed, its timer stopped
+[  180.00 ms] WINDOW     sender base=4 (pkt 36)
+[  180.00 ms] SEND       DATA seq=7 (pkt 39)  window: base=4 nextseqnum=7
+[  190.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  190.00 ms] ACK SEND   ACK 4 (individual)
+[  190.00 ms] DELIVER    pkt-36
+[  190.00 ms] WINDOW     receiver rcv_base=5
+[  190.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  190.00 ms] ACK SEND   ACK 5 (individual)
+[  190.00 ms] DELIVER    pkt-37
+[  190.00 ms] WINDOW     receiver rcv_base=6
+[  190.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  190.00 ms] ACK SEND   ACK 6 (individual)
+[  190.00 ms] DELIVER    pkt-38
+[  190.00 ms] WINDOW     receiver rcv_base=7
+[  190.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  190.00 ms] ACK SEND   ACK 7 (individual)
+[  190.00 ms] DELIVER    pkt-39
+[  190.00 ms] WINDOW     receiver rcv_base=0
+[  200.00 ms] ACK RECV   ACK 4
+[  200.00 ms] MARK       pkt 36 ACKed, its timer stopped
+[  200.00 ms] WINDOW     sender base=5 (pkt 37)
+[  200.00 ms] SEND       DATA seq=0 (pkt 40)  window: base=5 nextseqnum=0
+[  200.00 ms] ACK RECV   ACK 5
+[  200.00 ms] MARK       pkt 37 ACKed, its timer stopped
+[  200.00 ms] WINDOW     sender base=6 (pkt 38)
+[  200.00 ms] SEND       DATA seq=1 (pkt 41)  window: base=6 nextseqnum=1
+[  200.00 ms] ACK RECV   ACK 6
+[  200.00 ms] MARK       pkt 38 ACKed, its timer stopped
+[  200.00 ms] WINDOW     sender base=7 (pkt 39)
+[  200.00 ms] SEND       DATA seq=2 (pkt 42)  window: base=7 nextseqnum=2
+[  200.00 ms] ACK RECV   ACK 7
+[  200.00 ms] MARK       pkt 39 ACKed, its timer stopped
+[  200.00 ms] WINDOW     sender base=0 (pkt 40)
+[  200.00 ms] SEND       DATA seq=3 (pkt 43)  window: base=0 nextseqnum=3
+[  210.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  210.00 ms] ACK SEND   ACK 0 (individual)
+[  210.00 ms] DELIVER    pkt-40
+[  210.00 ms] WINDOW     receiver rcv_base=1
+[  210.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  210.00 ms] ACK SEND   ACK 1 (individual)
+[  210.00 ms] DELIVER    pkt-41
+[  210.00 ms] WINDOW     receiver rcv_base=2
+[  210.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  210.00 ms] ACK SEND   ACK 2 (individual)
+[  210.00 ms] DELIVER    pkt-42
+[  210.00 ms] WINDOW     receiver rcv_base=3
+[  210.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  210.00 ms] ACK SEND   ACK 3 (individual)
+[  210.00 ms] DELIVER    pkt-43
+[  210.00 ms] WINDOW     receiver rcv_base=4
+[  220.00 ms] ACK RECV   ACK 0
+[  220.00 ms] MARK       pkt 40 ACKed, its timer stopped
+[  220.00 ms] WINDOW     sender base=1 (pkt 41)
+[  220.00 ms] SEND       DATA seq=4 (pkt 44)  window: base=1 nextseqnum=4
+[  220.00 ms] ACK RECV   ACK 1
+[  220.00 ms] MARK       pkt 41 ACKed, its timer stopped
+[  220.00 ms] WINDOW     sender base=2 (pkt 42)
+[  220.00 ms] SEND       DATA seq=5 (pkt 45)  window: base=2 nextseqnum=5
+[  220.00 ms] ACK RECV   ACK 2
+[  220.00 ms] MARK       pkt 42 ACKed, its timer stopped
+[  220.00 ms] WINDOW     sender base=3 (pkt 43)
+[  220.00 ms] SEND       DATA seq=6 (pkt 46)  window: base=3 nextseqnum=6
+[  220.00 ms] ACK RECV   ACK 3
+[  220.00 ms] MARK       pkt 43 ACKed, its timer stopped
+[  220.00 ms] WINDOW     sender base=4 (pkt 44)
+[  220.00 ms] SEND       DATA seq=7 (pkt 47)  window: base=4 nextseqnum=7
+[  230.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  230.00 ms] ACK SEND   ACK 4 (individual)
+[  230.00 ms] DELIVER    pkt-44
+[  230.00 ms] WINDOW     receiver rcv_base=5
+[  230.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  230.00 ms] ACK SEND   ACK 5 (individual)
+[  230.00 ms] DELIVER    pkt-45
+[  230.00 ms] WINDOW     receiver rcv_base=6
+[  230.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  230.00 ms] ACK SEND   ACK 6 (individual)
+[  230.00 ms] DELIVER    pkt-46
+[  230.00 ms] WINDOW     receiver rcv_base=7
+[  230.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  230.00 ms] ACK SEND   ACK 7 (individual)
+[  230.00 ms] DELIVER    pkt-47
+[  230.00 ms] WINDOW     receiver rcv_base=0
+[  240.00 ms] ACK RECV   ACK 4
+[  240.00 ms] MARK       pkt 44 ACKed, its timer stopped
+[  240.00 ms] WINDOW     sender base=5 (pkt 45)
+[  240.00 ms] SEND       DATA seq=0 (pkt 48)  window: base=5 nextseqnum=0
+[  240.00 ms] ACK RECV   ACK 5
+[  240.00 ms] MARK       pkt 45 ACKed, its timer stopped
+[  240.00 ms] WINDOW     sender base=6 (pkt 46)
+[  240.00 ms] SEND       DATA seq=1 (pkt 49)  window: base=6 nextseqnum=1
+[  240.00 ms] ACK RECV   ACK 6
+[  240.00 ms] MARK       pkt 46 ACKed, its timer stopped
+[  240.00 ms] WINDOW     sender base=7 (pkt 47)
+[  240.00 ms] SEND       DATA seq=2 (pkt 50)  window: base=7 nextseqnum=2
+[  240.00 ms] ACK RECV   ACK 7
+[  240.00 ms] MARK       pkt 47 ACKed, its timer stopped
+[  240.00 ms] WINDOW     sender base=0 (pkt 48)
+[  240.00 ms] SEND       DATA seq=3 (pkt 51)  window: base=0 nextseqnum=3
+[  250.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  250.00 ms] ACK SEND   ACK 0 (individual)
+[  250.00 ms] DELIVER    pkt-48
+[  250.00 ms] WINDOW     receiver rcv_base=1
+[  250.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  250.00 ms] ACK SEND   ACK 1 (individual)
+[  250.00 ms] DELIVER    pkt-49
+[  250.00 ms] WINDOW     receiver rcv_base=2
+[  250.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  250.00 ms] ACK SEND   ACK 2 (individual)
+[  250.00 ms] DELIVER    pkt-50
+[  250.00 ms] WINDOW     receiver rcv_base=3
+[  250.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  250.00 ms] ACK SEND   ACK 3 (individual)
+[  250.00 ms] DELIVER    pkt-51
+[  250.00 ms] WINDOW     receiver rcv_base=4
+[  260.00 ms] ACK RECV   ACK 0
+[  260.00 ms] MARK       pkt 48 ACKed, its timer stopped
+[  260.00 ms] WINDOW     sender base=1 (pkt 49)
+[  260.00 ms] SEND       DATA seq=4 (pkt 52)  window: base=1 nextseqnum=4
+[  260.00 ms] ACK RECV   ACK 1
+[  260.00 ms] MARK       pkt 49 ACKed, its timer stopped
+[  260.00 ms] WINDOW     sender base=2 (pkt 50)
+[  260.00 ms] SEND       DATA seq=5 (pkt 53)  window: base=2 nextseqnum=5
+[  260.00 ms] ACK RECV   ACK 2
+[  260.00 ms] MARK       pkt 50 ACKed, its timer stopped
+[  260.00 ms] WINDOW     sender base=3 (pkt 51)
+[  260.00 ms] SEND       DATA seq=6 (pkt 54)  window: base=3 nextseqnum=6
+[  260.00 ms] ACK RECV   ACK 3
+[  260.00 ms] MARK       pkt 51 ACKed, its timer stopped
+[  260.00 ms] WINDOW     sender base=4 (pkt 52)
+[  260.00 ms] SEND       DATA seq=7 (pkt 55)  window: base=4 nextseqnum=7
+[  270.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  270.00 ms] ACK SEND   ACK 4 (individual)
+[  270.00 ms] DELIVER    pkt-52
+[  270.00 ms] WINDOW     receiver rcv_base=5
+[  270.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  270.00 ms] ACK SEND   ACK 5 (individual)
+[  270.00 ms] DELIVER    pkt-53
+[  270.00 ms] WINDOW     receiver rcv_base=6
+[  270.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  270.00 ms] ACK SEND   ACK 6 (individual)
+[  270.00 ms] DELIVER    pkt-54
+[  270.00 ms] WINDOW     receiver rcv_base=7
+[  270.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  270.00 ms] ACK SEND   ACK 7 (individual)
+[  270.00 ms] DELIVER    pkt-55
+[  270.00 ms] WINDOW     receiver rcv_base=0
+[  280.00 ms] ACK RECV   ACK 4
+[  280.00 ms] MARK       pkt 52 ACKed, its timer stopped
+[  280.00 ms] WINDOW     sender base=5 (pkt 53)
+[  280.00 ms] SEND       DATA seq=0 (pkt 56)  window: base=5 nextseqnum=0
+[  280.00 ms] ACK RECV   ACK 5
+[  280.00 ms] MARK       pkt 53 ACKed, its timer stopped
+[  280.00 ms] WINDOW     sender base=6 (pkt 54)
+[  280.00 ms] SEND       DATA seq=1 (pkt 57)  window: base=6 nextseqnum=1
+[  280.00 ms] ACK RECV   ACK 6
+[  280.00 ms] MARK       pkt 54 ACKed, its timer stopped
+[  280.00 ms] WINDOW     sender base=7 (pkt 55)
+[  280.00 ms] SEND       DATA seq=2 (pkt 58)  window: base=7 nextseqnum=2
+[  280.00 ms] ACK RECV   ACK 7
+[  280.00 ms] MARK       pkt 55 ACKed, its timer stopped
+[  280.00 ms] WINDOW     sender base=0 (pkt 56)
+[  280.00 ms] SEND       DATA seq=3 (pkt 59)  window: base=0 nextseqnum=3
+[  290.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  290.00 ms] ACK SEND   ACK 0 (individual)
+[  290.00 ms] DELIVER    pkt-56
+[  290.00 ms] WINDOW     receiver rcv_base=1
+[  290.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  290.00 ms] ACK SEND   ACK 1 (individual)
+[  290.00 ms] DELIVER    pkt-57
+[  290.00 ms] WINDOW     receiver rcv_base=2
+[  290.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  290.00 ms] ACK SEND   ACK 2 (individual)
+[  290.00 ms] DELIVER    pkt-58
+[  290.00 ms] WINDOW     receiver rcv_base=3
+[  290.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  290.00 ms] ACK SEND   ACK 3 (individual)
+[  290.00 ms] DELIVER    pkt-59
+[  290.00 ms] WINDOW     receiver rcv_base=4
+[  300.00 ms] ACK RECV   ACK 0
+[  300.00 ms] MARK       pkt 56 ACKed, its timer stopped
+[  300.00 ms] WINDOW     sender base=1 (pkt 57)
+[  300.00 ms] SEND       DATA seq=4 (pkt 60)  window: base=1 nextseqnum=4
+[  300.00 ms] ACK RECV   ACK 1
+[  300.00 ms] MARK       pkt 57 ACKed, its timer stopped
+[  300.00 ms] WINDOW     sender base=2 (pkt 58)
+[  300.00 ms] SEND       DATA seq=5 (pkt 61)  window: base=2 nextseqnum=5
+[  300.00 ms] ACK RECV   ACK 2
+[  300.00 ms] MARK       pkt 58 ACKed, its timer stopped
+[  300.00 ms] WINDOW     sender base=3 (pkt 59)
+[  300.00 ms] SEND       DATA seq=6 (pkt 62)  window: base=3 nextseqnum=6
+[  300.00 ms] ACK RECV   ACK 3
+[  300.00 ms] MARK       pkt 59 ACKed, its timer stopped
+[  300.00 ms] WINDOW     sender base=4 (pkt 60)
+[  300.00 ms] SEND       DATA seq=7 (pkt 63)  window: base=4 nextseqnum=7
+[  310.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  310.00 ms] ACK SEND   ACK 4 (individual)
+[  310.00 ms] DELIVER    pkt-60
+[  310.00 ms] WINDOW     receiver rcv_base=5
+[  310.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  310.00 ms] ACK SEND   ACK 5 (individual)
+[  310.00 ms] DELIVER    pkt-61
+[  310.00 ms] WINDOW     receiver rcv_base=6
+[  310.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  310.00 ms] ACK SEND   ACK 6 (individual)
+[  310.00 ms] DELIVER    pkt-62
+[  310.00 ms] WINDOW     receiver rcv_base=7
+[  310.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  310.00 ms] ACK SEND   ACK 7 (individual)
+[  310.00 ms] DELIVER    pkt-63
+[  310.00 ms] WINDOW     receiver rcv_base=0
+[  320.00 ms] ACK RECV   ACK 4
+[  320.00 ms] MARK       pkt 60 ACKed, its timer stopped
+[  320.00 ms] WINDOW     sender base=5 (pkt 61)
+[  320.00 ms] SEND       DATA seq=0 (pkt 64)  window: base=5 nextseqnum=0
+[  320.00 ms] ACK RECV   ACK 5
+[  320.00 ms] MARK       pkt 61 ACKed, its timer stopped
+[  320.00 ms] WINDOW     sender base=6 (pkt 62)
+[  320.00 ms] SEND       DATA seq=1 (pkt 65)  window: base=6 nextseqnum=1
+[  320.00 ms] ACK RECV   ACK 6
+[  320.00 ms] MARK       pkt 62 ACKed, its timer stopped
+[  320.00 ms] WINDOW     sender base=7 (pkt 63)
+[  320.00 ms] SEND       DATA seq=2 (pkt 66)  window: base=7 nextseqnum=2
+[  320.00 ms] ACK RECV   ACK 7
+[  320.00 ms] MARK       pkt 63 ACKed, its timer stopped
+[  320.00 ms] WINDOW     sender base=0 (pkt 64)
+[  320.00 ms] SEND       DATA seq=3 (pkt 67)  window: base=0 nextseqnum=3
+[  330.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  330.00 ms] ACK SEND   ACK 0 (individual)
+[  330.00 ms] DELIVER    pkt-64
+[  330.00 ms] WINDOW     receiver rcv_base=1
+[  330.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  330.00 ms] ACK SEND   ACK 1 (individual)
+[  330.00 ms] DELIVER    pkt-65
+[  330.00 ms] WINDOW     receiver rcv_base=2
+[  330.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  330.00 ms] ACK SEND   ACK 2 (individual)
+[  330.00 ms] DELIVER    pkt-66
+[  330.00 ms] WINDOW     receiver rcv_base=3
+[  330.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  330.00 ms] ACK SEND   ACK 3 (individual)
+[  330.00 ms] DELIVER    pkt-67
+[  330.00 ms] WINDOW     receiver rcv_base=4
+[  340.00 ms] ACK RECV   ACK 0
+[  340.00 ms] MARK       pkt 64 ACKed, its timer stopped
+[  340.00 ms] WINDOW     sender base=1 (pkt 65)
+[  340.00 ms] SEND       DATA seq=4 (pkt 68)  window: base=1 nextseqnum=4
+[  340.00 ms] ACK RECV   ACK 1
+[  340.00 ms] MARK       pkt 65 ACKed, its timer stopped
+[  340.00 ms] WINDOW     sender base=2 (pkt 66)
+[  340.00 ms] SEND       DATA seq=5 (pkt 69)  window: base=2 nextseqnum=5
+[  340.00 ms] ACK RECV   ACK 2
+[  340.00 ms] MARK       pkt 66 ACKed, its timer stopped
+[  340.00 ms] WINDOW     sender base=3 (pkt 67)
+[  340.00 ms] SEND       DATA seq=6 (pkt 70)  window: base=3 nextseqnum=6
+[  340.00 ms] ACK RECV   ACK 3
+[  340.00 ms] MARK       pkt 67 ACKed, its timer stopped
+[  340.00 ms] WINDOW     sender base=4 (pkt 68)
+[  340.00 ms] SEND       DATA seq=7 (pkt 71)  window: base=4 nextseqnum=7
+[  350.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  350.00 ms] ACK SEND   ACK 4 (individual)
+[  350.00 ms] DELIVER    pkt-68
+[  350.00 ms] WINDOW     receiver rcv_base=5
+[  350.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  350.00 ms] ACK SEND   ACK 5 (individual)
+[  350.00 ms] DELIVER    pkt-69
+[  350.00 ms] WINDOW     receiver rcv_base=6
+[  350.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  350.00 ms] ACK SEND   ACK 6 (individual)
+[  350.00 ms] DELIVER    pkt-70
+[  350.00 ms] WINDOW     receiver rcv_base=7
+[  350.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  350.00 ms] ACK SEND   ACK 7 (individual)
+[  350.00 ms] DELIVER    pkt-71
+[  350.00 ms] WINDOW     receiver rcv_base=0
+[  360.00 ms] ACK RECV   ACK 4
+[  360.00 ms] MARK       pkt 68 ACKed, its timer stopped
+[  360.00 ms] WINDOW     sender base=5 (pkt 69)
+[  360.00 ms] SEND       DATA seq=0 (pkt 72)  window: base=5 nextseqnum=0
+[  360.00 ms] ACK RECV   ACK 5
+[  360.00 ms] MARK       pkt 69 ACKed, its timer stopped
+[  360.00 ms] WINDOW     sender base=6 (pkt 70)
+[  360.00 ms] SEND       DATA seq=1 (pkt 73)  window: base=6 nextseqnum=1
+[  360.00 ms] ACK RECV   ACK 6
+[  360.00 ms] MARK       pkt 70 ACKed, its timer stopped
+[  360.00 ms] WINDOW     sender base=7 (pkt 71)
+[  360.00 ms] SEND       DATA seq=2 (pkt 74)  window: base=7 nextseqnum=2
+[  360.00 ms] ACK RECV   ACK 7
+[  360.00 ms] MARK       pkt 71 ACKed, its timer stopped
+[  360.00 ms] WINDOW     sender base=0 (pkt 72)
+[  360.00 ms] SEND       DATA seq=3 (pkt 75)  window: base=0 nextseqnum=3
+[  370.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  370.00 ms] ACK SEND   ACK 0 (individual)
+[  370.00 ms] DELIVER    pkt-72
+[  370.00 ms] WINDOW     receiver rcv_base=1
+[  370.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  370.00 ms] ACK SEND   ACK 1 (individual)
+[  370.00 ms] DELIVER    pkt-73
+[  370.00 ms] WINDOW     receiver rcv_base=2
+[  370.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  370.00 ms] ACK SEND   ACK 2 (individual)
+[  370.00 ms] DELIVER    pkt-74
+[  370.00 ms] WINDOW     receiver rcv_base=3
+[  370.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  370.00 ms] ACK SEND   ACK 3 (individual)
+[  370.00 ms] DELIVER    pkt-75
+[  370.00 ms] WINDOW     receiver rcv_base=4
+[  380.00 ms] ACK RECV   ACK 0
+[  380.00 ms] MARK       pkt 72 ACKed, its timer stopped
+[  380.00 ms] WINDOW     sender base=1 (pkt 73)
+[  380.00 ms] SEND       DATA seq=4 (pkt 76)  window: base=1 nextseqnum=4
+[  380.00 ms] ACK RECV   ACK 1
+[  380.00 ms] MARK       pkt 73 ACKed, its timer stopped
+[  380.00 ms] WINDOW     sender base=2 (pkt 74)
+[  380.00 ms] SEND       DATA seq=5 (pkt 77)  window: base=2 nextseqnum=5
+[  380.00 ms] ACK RECV   ACK 2
+[  380.00 ms] MARK       pkt 74 ACKed, its timer stopped
+[  380.00 ms] WINDOW     sender base=3 (pkt 75)
+[  380.00 ms] SEND       DATA seq=6 (pkt 78)  window: base=3 nextseqnum=6
+[  380.00 ms] ACK RECV   ACK 3
+[  380.00 ms] MARK       pkt 75 ACKed, its timer stopped
+[  380.00 ms] WINDOW     sender base=4 (pkt 76)
+[  380.00 ms] SEND       DATA seq=7 (pkt 79)  window: base=4 nextseqnum=7
+[  390.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  390.00 ms] ACK SEND   ACK 4 (individual)
+[  390.00 ms] DELIVER    pkt-76
+[  390.00 ms] WINDOW     receiver rcv_base=5
+[  390.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  390.00 ms] ACK SEND   ACK 5 (individual)
+[  390.00 ms] DELIVER    pkt-77
+[  390.00 ms] WINDOW     receiver rcv_base=6
+[  390.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  390.00 ms] ACK SEND   ACK 6 (individual)
+[  390.00 ms] DELIVER    pkt-78
+[  390.00 ms] WINDOW     receiver rcv_base=7
+[  390.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  390.00 ms] ACK SEND   ACK 7 (individual)
+[  390.00 ms] DELIVER    pkt-79
+[  390.00 ms] WINDOW     receiver rcv_base=0
+[  400.00 ms] ACK RECV   ACK 4
+[  400.00 ms] MARK       pkt 76 ACKed, its timer stopped
+[  400.00 ms] WINDOW     sender base=5 (pkt 77)
+[  400.00 ms] SEND       DATA seq=0 (pkt 80)  window: base=5 nextseqnum=0
+[  400.00 ms] ACK RECV   ACK 5
+[  400.00 ms] MARK       pkt 77 ACKed, its timer stopped
+[  400.00 ms] WINDOW     sender base=6 (pkt 78)
+[  400.00 ms] SEND       DATA seq=1 (pkt 81)  window: base=6 nextseqnum=1
+[  400.00 ms] ACK RECV   ACK 6
+[  400.00 ms] MARK       pkt 78 ACKed, its timer stopped
+[  400.00 ms] WINDOW     sender base=7 (pkt 79)
+[  400.00 ms] SEND       DATA seq=2 (pkt 82)  window: base=7 nextseqnum=2
+[  400.00 ms] ACK RECV   ACK 7
+[  400.00 ms] MARK       pkt 79 ACKed, its timer stopped
+[  400.00 ms] WINDOW     sender base=0 (pkt 80)
+[  400.00 ms] SEND       DATA seq=3 (pkt 83)  window: base=0 nextseqnum=3
+[  410.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  410.00 ms] ACK SEND   ACK 0 (individual)
+[  410.00 ms] DELIVER    pkt-80
+[  410.00 ms] WINDOW     receiver rcv_base=1
+[  410.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  410.00 ms] ACK SEND   ACK 1 (individual)
+[  410.00 ms] DELIVER    pkt-81
+[  410.00 ms] WINDOW     receiver rcv_base=2
+[  410.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  410.00 ms] ACK SEND   ACK 2 (individual)
+[  410.00 ms] DELIVER    pkt-82
+[  410.00 ms] WINDOW     receiver rcv_base=3
+[  410.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  410.00 ms] ACK SEND   ACK 3 (individual)
+[  410.00 ms] DELIVER    pkt-83
+[  410.00 ms] WINDOW     receiver rcv_base=4
+[  420.00 ms] ACK RECV   ACK 0
+[  420.00 ms] MARK       pkt 80 ACKed, its timer stopped
+[  420.00 ms] WINDOW     sender base=1 (pkt 81)
+[  420.00 ms] SEND       DATA seq=4 (pkt 84)  window: base=1 nextseqnum=4
+[  420.00 ms] ACK RECV   ACK 1
+[  420.00 ms] MARK       pkt 81 ACKed, its timer stopped
+[  420.00 ms] WINDOW     sender base=2 (pkt 82)
+[  420.00 ms] SEND       DATA seq=5 (pkt 85)  window: base=2 nextseqnum=5
+[  420.00 ms] ACK RECV   ACK 2
+[  420.00 ms] MARK       pkt 82 ACKed, its timer stopped
+[  420.00 ms] WINDOW     sender base=3 (pkt 83)
+[  420.00 ms] SEND       DATA seq=6 (pkt 86)  window: base=3 nextseqnum=6
+[  420.00 ms] ACK RECV   ACK 3
+[  420.00 ms] MARK       pkt 83 ACKed, its timer stopped
+[  420.00 ms] WINDOW     sender base=4 (pkt 84)
+[  420.00 ms] SEND       DATA seq=7 (pkt 87)  window: base=4 nextseqnum=7
+[  430.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  430.00 ms] ACK SEND   ACK 4 (individual)
+[  430.00 ms] DELIVER    pkt-84
+[  430.00 ms] WINDOW     receiver rcv_base=5
+[  430.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  430.00 ms] ACK SEND   ACK 5 (individual)
+[  430.00 ms] DELIVER    pkt-85
+[  430.00 ms] WINDOW     receiver rcv_base=6
+[  430.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  430.00 ms] ACK SEND   ACK 6 (individual)
+[  430.00 ms] DELIVER    pkt-86
+[  430.00 ms] WINDOW     receiver rcv_base=7
+[  430.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  430.00 ms] ACK SEND   ACK 7 (individual)
+[  430.00 ms] DELIVER    pkt-87
+[  430.00 ms] WINDOW     receiver rcv_base=0
+[  440.00 ms] ACK RECV   ACK 4
+[  440.00 ms] MARK       pkt 84 ACKed, its timer stopped
+[  440.00 ms] WINDOW     sender base=5 (pkt 85)
+[  440.00 ms] SEND       DATA seq=0 (pkt 88)  window: base=5 nextseqnum=0
+[  440.00 ms] ACK RECV   ACK 5
+[  440.00 ms] MARK       pkt 85 ACKed, its timer stopped
+[  440.00 ms] WINDOW     sender base=6 (pkt 86)
+[  440.00 ms] SEND       DATA seq=1 (pkt 89)  window: base=6 nextseqnum=1
+[  440.00 ms] ACK RECV   ACK 6
+[  440.00 ms] MARK       pkt 86 ACKed, its timer stopped
+[  440.00 ms] WINDOW     sender base=7 (pkt 87)
+[  440.00 ms] SEND       DATA seq=2 (pkt 90)  window: base=7 nextseqnum=2
+[  440.00 ms] ACK RECV   ACK 7
+[  440.00 ms] MARK       pkt 87 ACKed, its timer stopped
+[  440.00 ms] WINDOW     sender base=0 (pkt 88)
+[  440.00 ms] SEND       DATA seq=3 (pkt 91)  window: base=0 nextseqnum=3
+[  450.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  450.00 ms] ACK SEND   ACK 0 (individual)
+[  450.00 ms] DELIVER    pkt-88
+[  450.00 ms] WINDOW     receiver rcv_base=1
+[  450.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  450.00 ms] ACK SEND   ACK 1 (individual)
+[  450.00 ms] DELIVER    pkt-89
+[  450.00 ms] WINDOW     receiver rcv_base=2
+[  450.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  450.00 ms] ACK SEND   ACK 2 (individual)
+[  450.00 ms] DELIVER    pkt-90
+[  450.00 ms] WINDOW     receiver rcv_base=3
+[  450.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  450.00 ms] ACK SEND   ACK 3 (individual)
+[  450.00 ms] DELIVER    pkt-91
+[  450.00 ms] WINDOW     receiver rcv_base=4
+[  460.00 ms] ACK RECV   ACK 0
+[  460.00 ms] MARK       pkt 88 ACKed, its timer stopped
+[  460.00 ms] WINDOW     sender base=1 (pkt 89)
+[  460.00 ms] SEND       DATA seq=4 (pkt 92)  window: base=1 nextseqnum=4
+[  460.00 ms] ACK RECV   ACK 1
+[  460.00 ms] MARK       pkt 89 ACKed, its timer stopped
+[  460.00 ms] WINDOW     sender base=2 (pkt 90)
+[  460.00 ms] SEND       DATA seq=5 (pkt 93)  window: base=2 nextseqnum=5
+[  460.00 ms] ACK RECV   ACK 2
+[  460.00 ms] MARK       pkt 90 ACKed, its timer stopped
+[  460.00 ms] WINDOW     sender base=3 (pkt 91)
+[  460.00 ms] SEND       DATA seq=6 (pkt 94)  window: base=3 nextseqnum=6
+[  460.00 ms] ACK RECV   ACK 3
+[  460.00 ms] MARK       pkt 91 ACKed, its timer stopped
+[  460.00 ms] WINDOW     sender base=4 (pkt 92)
+[  460.00 ms] SEND       DATA seq=7 (pkt 95)  window: base=4 nextseqnum=7
+[  470.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  470.00 ms] ACK SEND   ACK 4 (individual)
+[  470.00 ms] DELIVER    pkt-92
+[  470.00 ms] WINDOW     receiver rcv_base=5
+[  470.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  470.00 ms] ACK SEND   ACK 5 (individual)
+[  470.00 ms] DELIVER    pkt-93
+[  470.00 ms] WINDOW     receiver rcv_base=6
+[  470.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  470.00 ms] ACK SEND   ACK 6 (individual)
+[  470.00 ms] DELIVER    pkt-94
+[  470.00 ms] WINDOW     receiver rcv_base=7
+[  470.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  470.00 ms] ACK SEND   ACK 7 (individual)
+[  470.00 ms] DELIVER    pkt-95
+[  470.00 ms] WINDOW     receiver rcv_base=0
+[  480.00 ms] ACK RECV   ACK 4
+[  480.00 ms] MARK       pkt 92 ACKed, its timer stopped
+[  480.00 ms] WINDOW     sender base=5 (pkt 93)
+[  480.00 ms] SEND       DATA seq=0 (pkt 96)  window: base=5 nextseqnum=0
+[  480.00 ms] ACK RECV   ACK 5
+[  480.00 ms] MARK       pkt 93 ACKed, its timer stopped
+[  480.00 ms] WINDOW     sender base=6 (pkt 94)
+[  480.00 ms] SEND       DATA seq=1 (pkt 97)  window: base=6 nextseqnum=1
+[  480.00 ms] ACK RECV   ACK 6
+[  480.00 ms] MARK       pkt 94 ACKed, its timer stopped
+[  480.00 ms] WINDOW     sender base=7 (pkt 95)
+[  480.00 ms] SEND       DATA seq=2 (pkt 98)  window: base=7 nextseqnum=2
+[  480.00 ms] ACK RECV   ACK 7
+[  480.00 ms] MARK       pkt 95 ACKed, its timer stopped
+[  480.00 ms] WINDOW     sender base=0 (pkt 96)
+[  480.00 ms] SEND       DATA seq=3 (pkt 99)  window: base=0 nextseqnum=3
+[  490.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  490.00 ms] ACK SEND   ACK 0 (individual)
+[  490.00 ms] DELIVER    pkt-96
+[  490.00 ms] WINDOW     receiver rcv_base=1
+[  490.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  490.00 ms] ACK SEND   ACK 1 (individual)
+[  490.00 ms] DELIVER    pkt-97
+[  490.00 ms] WINDOW     receiver rcv_base=2
+[  490.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  490.00 ms] ACK SEND   ACK 2 (individual)
+[  490.00 ms] DELIVER    pkt-98
+[  490.00 ms] WINDOW     receiver rcv_base=3
+[  490.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  490.00 ms] ACK SEND   ACK 3 (individual)
+[  490.00 ms] DELIVER    pkt-99
+[  490.00 ms] WINDOW     receiver rcv_base=4
+[  500.00 ms] ACK RECV   ACK 0
+[  500.00 ms] MARK       pkt 96 ACKed, its timer stopped
+[  500.00 ms] WINDOW     sender base=1 (pkt 97)
+[  500.00 ms] SEND       DATA seq=4 (pkt 100)  window: base=1 nextseqnum=4
+[  500.00 ms] ACK RECV   ACK 1
+[  500.00 ms] MARK       pkt 97 ACKed, its timer stopped
+[  500.00 ms] WINDOW     sender base=2 (pkt 98)
+[  500.00 ms] SEND       DATA seq=5 (pkt 101)  window: base=2 nextseqnum=5
+[  500.00 ms] ACK RECV   ACK 2
+[  500.00 ms] MARK       pkt 98 ACKed, its timer stopped
+[  500.00 ms] WINDOW     sender base=3 (pkt 99)
+[  500.00 ms] SEND       DATA seq=6 (pkt 102)  window: base=3 nextseqnum=6
+[  500.00 ms] ACK RECV   ACK 3
+[  500.00 ms] MARK       pkt 99 ACKed, its timer stopped
+[  500.00 ms] WINDOW     sender base=4 (pkt 100)
+[  500.00 ms] SEND       DATA seq=7 (pkt 103)  window: base=4 nextseqnum=7
+[  510.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  510.00 ms] ACK SEND   ACK 4 (individual)
+[  510.00 ms] DELIVER    pkt-100
+[  510.00 ms] WINDOW     receiver rcv_base=5
+[  510.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  510.00 ms] ACK SEND   ACK 5 (individual)
+[  510.00 ms] DELIVER    pkt-101
+[  510.00 ms] WINDOW     receiver rcv_base=6
+[  510.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  510.00 ms] ACK SEND   ACK 6 (individual)
+[  510.00 ms] DELIVER    pkt-102
+[  510.00 ms] WINDOW     receiver rcv_base=7
+[  510.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  510.00 ms] ACK SEND   ACK 7 (individual)
+[  510.00 ms] DELIVER    pkt-103
+[  510.00 ms] WINDOW     receiver rcv_base=0
+[  520.00 ms] ACK RECV   ACK 4
+[  520.00 ms] MARK       pkt 100 ACKed, its timer stopped
+[  520.00 ms] WINDOW     sender base=5 (pkt 101)
+[  520.00 ms] SEND       DATA seq=0 (pkt 104)  window: base=5 nextseqnum=0
+[  520.00 ms] ACK RECV   ACK 5
+[  520.00 ms] MARK       pkt 101 ACKed, its timer stopped
+[  520.00 ms] WINDOW     sender base=6 (pkt 102)
+[  520.00 ms] SEND       DATA seq=1 (pkt 105)  window: base=6 nextseqnum=1
+[  520.00 ms] ACK RECV   ACK 6
+[  520.00 ms] MARK       pkt 102 ACKed, its timer stopped
+[  520.00 ms] WINDOW     sender base=7 (pkt 103)
+[  520.00 ms] SEND       DATA seq=2 (pkt 106)  window: base=7 nextseqnum=2
+[  520.00 ms] ACK RECV   ACK 7
+[  520.00 ms] MARK       pkt 103 ACKed, its timer stopped
+[  520.00 ms] WINDOW     sender base=0 (pkt 104)
+[  520.00 ms] SEND       DATA seq=3 (pkt 107)  window: base=0 nextseqnum=3
+[  530.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  530.00 ms] ACK SEND   ACK 0 (individual)
+[  530.00 ms] DELIVER    pkt-104
+[  530.00 ms] WINDOW     receiver rcv_base=1
+[  530.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  530.00 ms] ACK SEND   ACK 1 (individual)
+[  530.00 ms] DELIVER    pkt-105
+[  530.00 ms] WINDOW     receiver rcv_base=2
+[  530.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  530.00 ms] ACK SEND   ACK 2 (individual)
+[  530.00 ms] DELIVER    pkt-106
+[  530.00 ms] WINDOW     receiver rcv_base=3
+[  530.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  530.00 ms] ACK SEND   ACK 3 (individual)
+[  530.00 ms] DELIVER    pkt-107
+[  530.00 ms] WINDOW     receiver rcv_base=4
+[  540.00 ms] ACK RECV   ACK 0
+[  540.00 ms] MARK       pkt 104 ACKed, its timer stopped
+[  540.00 ms] WINDOW     sender base=1 (pkt 105)
+[  540.00 ms] SEND       DATA seq=4 (pkt 108)  window: base=1 nextseqnum=4
+[  540.00 ms] ACK RECV   ACK 1
+[  540.00 ms] MARK       pkt 105 ACKed, its timer stopped
+[  540.00 ms] WINDOW     sender base=2 (pkt 106)
+[  540.00 ms] SEND       DATA seq=5 (pkt 109)  window: base=2 nextseqnum=5
+[  540.00 ms] ACK RECV   ACK 2
+[  540.00 ms] MARK       pkt 106 ACKed, its timer stopped
+[  540.00 ms] WINDOW     sender base=3 (pkt 107)
+[  540.00 ms] SEND       DATA seq=6 (pkt 110)  window: base=3 nextseqnum=6
+[  540.00 ms] ACK RECV   ACK 3
+[  540.00 ms] MARK       pkt 107 ACKed, its timer stopped
+[  540.00 ms] WINDOW     sender base=4 (pkt 108)
+[  540.00 ms] SEND       DATA seq=7 (pkt 111)  window: base=4 nextseqnum=7
+[  550.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  550.00 ms] ACK SEND   ACK 4 (individual)
+[  550.00 ms] DELIVER    pkt-108
+[  550.00 ms] WINDOW     receiver rcv_base=5
+[  550.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  550.00 ms] ACK SEND   ACK 5 (individual)
+[  550.00 ms] DELIVER    pkt-109
+[  550.00 ms] WINDOW     receiver rcv_base=6
+[  550.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  550.00 ms] ACK SEND   ACK 6 (individual)
+[  550.00 ms] DELIVER    pkt-110
+[  550.00 ms] WINDOW     receiver rcv_base=7
+[  550.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  550.00 ms] ACK SEND   ACK 7 (individual)
+[  550.00 ms] DELIVER    pkt-111
+[  550.00 ms] WINDOW     receiver rcv_base=0
+[  560.00 ms] ACK RECV   ACK 4
+[  560.00 ms] MARK       pkt 108 ACKed, its timer stopped
+[  560.00 ms] WINDOW     sender base=5 (pkt 109)
+[  560.00 ms] SEND       DATA seq=0 (pkt 112)  window: base=5 nextseqnum=0
+[  560.00 ms] ACK RECV   ACK 5
+[  560.00 ms] MARK       pkt 109 ACKed, its timer stopped
+[  560.00 ms] WINDOW     sender base=6 (pkt 110)
+[  560.00 ms] SEND       DATA seq=1 (pkt 113)  window: base=6 nextseqnum=1
+[  560.00 ms] ACK RECV   ACK 6
+[  560.00 ms] MARK       pkt 110 ACKed, its timer stopped
+[  560.00 ms] WINDOW     sender base=7 (pkt 111)
+[  560.00 ms] SEND       DATA seq=2 (pkt 114)  window: base=7 nextseqnum=2
+[  560.00 ms] ACK RECV   ACK 7
+[  560.00 ms] MARK       pkt 111 ACKed, its timer stopped
+[  560.00 ms] WINDOW     sender base=0 (pkt 112)
+[  560.00 ms] SEND       DATA seq=3 (pkt 115)  window: base=0 nextseqnum=3
+[  570.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  570.00 ms] ACK SEND   ACK 0 (individual)
+[  570.00 ms] DELIVER    pkt-112
+[  570.00 ms] WINDOW     receiver rcv_base=1
+[  570.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  570.00 ms] ACK SEND   ACK 1 (individual)
+[  570.00 ms] DELIVER    pkt-113
+[  570.00 ms] WINDOW     receiver rcv_base=2
+[  570.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  570.00 ms] ACK SEND   ACK 2 (individual)
+[  570.00 ms] DELIVER    pkt-114
+[  570.00 ms] WINDOW     receiver rcv_base=3
+[  570.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  570.00 ms] ACK SEND   ACK 3 (individual)
+[  570.00 ms] DELIVER    pkt-115
+[  570.00 ms] WINDOW     receiver rcv_base=4
+[  580.00 ms] ACK RECV   ACK 0
+[  580.00 ms] MARK       pkt 112 ACKed, its timer stopped
+[  580.00 ms] WINDOW     sender base=1 (pkt 113)
+[  580.00 ms] SEND       DATA seq=4 (pkt 116)  window: base=1 nextseqnum=4
+[  580.00 ms] ACK RECV   ACK 1
+[  580.00 ms] MARK       pkt 113 ACKed, its timer stopped
+[  580.00 ms] WINDOW     sender base=2 (pkt 114)
+[  580.00 ms] SEND       DATA seq=5 (pkt 117)  window: base=2 nextseqnum=5
+[  580.00 ms] ACK RECV   ACK 2
+[  580.00 ms] MARK       pkt 114 ACKed, its timer stopped
+[  580.00 ms] WINDOW     sender base=3 (pkt 115)
+[  580.00 ms] SEND       DATA seq=6 (pkt 118)  window: base=3 nextseqnum=6
+[  580.00 ms] ACK RECV   ACK 3
+[  580.00 ms] MARK       pkt 115 ACKed, its timer stopped
+[  580.00 ms] WINDOW     sender base=4 (pkt 116)
+[  580.00 ms] SEND       DATA seq=7 (pkt 119)  window: base=4 nextseqnum=7
+[  590.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  590.00 ms] ACK SEND   ACK 4 (individual)
+[  590.00 ms] DELIVER    pkt-116
+[  590.00 ms] WINDOW     receiver rcv_base=5
+[  590.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  590.00 ms] ACK SEND   ACK 5 (individual)
+[  590.00 ms] DELIVER    pkt-117
+[  590.00 ms] WINDOW     receiver rcv_base=6
+[  590.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  590.00 ms] ACK SEND   ACK 6 (individual)
+[  590.00 ms] DELIVER    pkt-118
+[  590.00 ms] WINDOW     receiver rcv_base=7
+[  590.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  590.00 ms] ACK SEND   ACK 7 (individual)
+[  590.00 ms] DELIVER    pkt-119
+[  590.00 ms] WINDOW     receiver rcv_base=0
+[  600.00 ms] ACK RECV   ACK 4
+[  600.00 ms] MARK       pkt 116 ACKed, its timer stopped
+[  600.00 ms] WINDOW     sender base=5 (pkt 117)
+[  600.00 ms] SEND       DATA seq=0 (pkt 120)  window: base=5 nextseqnum=0
+[  600.00 ms] ACK RECV   ACK 5
+[  600.00 ms] MARK       pkt 117 ACKed, its timer stopped
+[  600.00 ms] WINDOW     sender base=6 (pkt 118)
+[  600.00 ms] SEND       DATA seq=1 (pkt 121)  window: base=6 nextseqnum=1
+[  600.00 ms] ACK RECV   ACK 6
+[  600.00 ms] MARK       pkt 118 ACKed, its timer stopped
+[  600.00 ms] WINDOW     sender base=7 (pkt 119)
+[  600.00 ms] SEND       DATA seq=2 (pkt 122)  window: base=7 nextseqnum=2
+[  600.00 ms] ACK RECV   ACK 7
+[  600.00 ms] MARK       pkt 119 ACKed, its timer stopped
+[  600.00 ms] WINDOW     sender base=0 (pkt 120)
+[  600.00 ms] SEND       DATA seq=3 (pkt 123)  window: base=0 nextseqnum=3
+[  610.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  610.00 ms] ACK SEND   ACK 0 (individual)
+[  610.00 ms] DELIVER    pkt-120
+[  610.00 ms] WINDOW     receiver rcv_base=1
+[  610.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  610.00 ms] ACK SEND   ACK 1 (individual)
+[  610.00 ms] DELIVER    pkt-121
+[  610.00 ms] WINDOW     receiver rcv_base=2
+[  610.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  610.00 ms] ACK SEND   ACK 2 (individual)
+[  610.00 ms] DELIVER    pkt-122
+[  610.00 ms] WINDOW     receiver rcv_base=3
+[  610.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  610.00 ms] ACK SEND   ACK 3 (individual)
+[  610.00 ms] DELIVER    pkt-123
+[  610.00 ms] WINDOW     receiver rcv_base=4
+[  620.00 ms] ACK RECV   ACK 0
+[  620.00 ms] MARK       pkt 120 ACKed, its timer stopped
+[  620.00 ms] WINDOW     sender base=1 (pkt 121)
+[  620.00 ms] SEND       DATA seq=4 (pkt 124)  window: base=1 nextseqnum=4
+[  620.00 ms] ACK RECV   ACK 1
+[  620.00 ms] MARK       pkt 121 ACKed, its timer stopped
+[  620.00 ms] WINDOW     sender base=2 (pkt 122)
+[  620.00 ms] SEND       DATA seq=5 (pkt 125)  window: base=2 nextseqnum=5
+[  620.00 ms] ACK RECV   ACK 2
+[  620.00 ms] MARK       pkt 122 ACKed, its timer stopped
+[  620.00 ms] WINDOW     sender base=3 (pkt 123)
+[  620.00 ms] SEND       DATA seq=6 (pkt 126)  window: base=3 nextseqnum=6
+[  620.00 ms] ACK RECV   ACK 3
+[  620.00 ms] MARK       pkt 123 ACKed, its timer stopped
+[  620.00 ms] WINDOW     sender base=4 (pkt 124)
+[  620.00 ms] SEND       DATA seq=7 (pkt 127)  window: base=4 nextseqnum=7
+[  630.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  630.00 ms] ACK SEND   ACK 4 (individual)
+[  630.00 ms] DELIVER    pkt-124
+[  630.00 ms] WINDOW     receiver rcv_base=5
+[  630.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  630.00 ms] ACK SEND   ACK 5 (individual)
+[  630.00 ms] DELIVER    pkt-125
+[  630.00 ms] WINDOW     receiver rcv_base=6
+[  630.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  630.00 ms] ACK SEND   ACK 6 (individual)
+[  630.00 ms] DELIVER    pkt-126
+[  630.00 ms] WINDOW     receiver rcv_base=7
+[  630.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  630.00 ms] ACK SEND   ACK 7 (individual)
+[  630.00 ms] DELIVER    pkt-127
+[  630.00 ms] WINDOW     receiver rcv_base=0
+[  640.00 ms] ACK RECV   ACK 4
+[  640.00 ms] MARK       pkt 124 ACKed, its timer stopped
+[  640.00 ms] WINDOW     sender base=5 (pkt 125)
+[  640.00 ms] SEND       DATA seq=0 (pkt 128)  window: base=5 nextseqnum=0
+[  640.00 ms] ACK RECV   ACK 5
+[  640.00 ms] MARK       pkt 125 ACKed, its timer stopped
+[  640.00 ms] WINDOW     sender base=6 (pkt 126)
+[  640.00 ms] SEND       DATA seq=1 (pkt 129)  window: base=6 nextseqnum=1
+[  640.00 ms] ACK RECV   ACK 6
+[  640.00 ms] MARK       pkt 126 ACKed, its timer stopped
+[  640.00 ms] WINDOW     sender base=7 (pkt 127)
+[  640.00 ms] SEND       DATA seq=2 (pkt 130)  window: base=7 nextseqnum=2
+[  640.00 ms] ACK RECV   ACK 7
+[  640.00 ms] MARK       pkt 127 ACKed, its timer stopped
+[  640.00 ms] WINDOW     sender base=0 (pkt 128)
+[  640.00 ms] SEND       DATA seq=3 (pkt 131)  window: base=0 nextseqnum=3
+[  650.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  650.00 ms] ACK SEND   ACK 0 (individual)
+[  650.00 ms] DELIVER    pkt-128
+[  650.00 ms] WINDOW     receiver rcv_base=1
+[  650.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  650.00 ms] ACK SEND   ACK 1 (individual)
+[  650.00 ms] DELIVER    pkt-129
+[  650.00 ms] WINDOW     receiver rcv_base=2
+[  650.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  650.00 ms] ACK SEND   ACK 2 (individual)
+[  650.00 ms] DELIVER    pkt-130
+[  650.00 ms] WINDOW     receiver rcv_base=3
+[  650.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  650.00 ms] ACK SEND   ACK 3 (individual)
+[  650.00 ms] DELIVER    pkt-131
+[  650.00 ms] WINDOW     receiver rcv_base=4
+[  660.00 ms] ACK RECV   ACK 0
+[  660.00 ms] MARK       pkt 128 ACKed, its timer stopped
+[  660.00 ms] WINDOW     sender base=1 (pkt 129)
+[  660.00 ms] SEND       DATA seq=4 (pkt 132)  window: base=1 nextseqnum=4
+[  660.00 ms] ACK RECV   ACK 1
+[  660.00 ms] MARK       pkt 129 ACKed, its timer stopped
+[  660.00 ms] WINDOW     sender base=2 (pkt 130)
+[  660.00 ms] SEND       DATA seq=5 (pkt 133)  window: base=2 nextseqnum=5
+[  660.00 ms] ACK RECV   ACK 2
+[  660.00 ms] MARK       pkt 130 ACKed, its timer stopped
+[  660.00 ms] WINDOW     sender base=3 (pkt 131)
+[  660.00 ms] SEND       DATA seq=6 (pkt 134)  window: base=3 nextseqnum=6
+[  660.00 ms] ACK RECV   ACK 3
+[  660.00 ms] MARK       pkt 131 ACKed, its timer stopped
+[  660.00 ms] WINDOW     sender base=4 (pkt 132)
+[  660.00 ms] SEND       DATA seq=7 (pkt 135)  window: base=4 nextseqnum=7
+[  670.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  670.00 ms] ACK SEND   ACK 4 (individual)
+[  670.00 ms] DELIVER    pkt-132
+[  670.00 ms] WINDOW     receiver rcv_base=5
+[  670.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  670.00 ms] ACK SEND   ACK 5 (individual)
+[  670.00 ms] DELIVER    pkt-133
+[  670.00 ms] WINDOW     receiver rcv_base=6
+[  670.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  670.00 ms] ACK SEND   ACK 6 (individual)
+[  670.00 ms] DELIVER    pkt-134
+[  670.00 ms] WINDOW     receiver rcv_base=7
+[  670.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  670.00 ms] ACK SEND   ACK 7 (individual)
+[  670.00 ms] DELIVER    pkt-135
+[  670.00 ms] WINDOW     receiver rcv_base=0
+[  680.00 ms] ACK RECV   ACK 4
+[  680.00 ms] MARK       pkt 132 ACKed, its timer stopped
+[  680.00 ms] WINDOW     sender base=5 (pkt 133)
+[  680.00 ms] SEND       DATA seq=0 (pkt 136)  window: base=5 nextseqnum=0
+[  680.00 ms] ACK RECV   ACK 5
+[  680.00 ms] MARK       pkt 133 ACKed, its timer stopped
+[  680.00 ms] WINDOW     sender base=6 (pkt 134)
+[  680.00 ms] SEND       DATA seq=1 (pkt 137)  window: base=6 nextseqnum=1
+[  680.00 ms] ACK RECV   ACK 6
+[  680.00 ms] MARK       pkt 134 ACKed, its timer stopped
+[  680.00 ms] WINDOW     sender base=7 (pkt 135)
+[  680.00 ms] SEND       DATA seq=2 (pkt 138)  window: base=7 nextseqnum=2
+[  680.00 ms] ACK RECV   ACK 7
+[  680.00 ms] MARK       pkt 135 ACKed, its timer stopped
+[  680.00 ms] WINDOW     sender base=0 (pkt 136)
+[  680.00 ms] SEND       DATA seq=3 (pkt 139)  window: base=0 nextseqnum=3
+[  690.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  690.00 ms] ACK SEND   ACK 0 (individual)
+[  690.00 ms] DELIVER    pkt-136
+[  690.00 ms] WINDOW     receiver rcv_base=1
+[  690.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  690.00 ms] ACK SEND   ACK 1 (individual)
+[  690.00 ms] DELIVER    pkt-137
+[  690.00 ms] WINDOW     receiver rcv_base=2
+[  690.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  690.00 ms] ACK SEND   ACK 2 (individual)
+[  690.00 ms] DELIVER    pkt-138
+[  690.00 ms] WINDOW     receiver rcv_base=3
+[  690.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  690.00 ms] ACK SEND   ACK 3 (individual)
+[  690.00 ms] DELIVER    pkt-139
+[  690.00 ms] WINDOW     receiver rcv_base=4
+[  700.00 ms] ACK RECV   ACK 0
+[  700.00 ms] MARK       pkt 136 ACKed, its timer stopped
+[  700.00 ms] WINDOW     sender base=1 (pkt 137)
+[  700.00 ms] SEND       DATA seq=4 (pkt 140)  window: base=1 nextseqnum=4
+[  700.00 ms] ACK RECV   ACK 1
+[  700.00 ms] MARK       pkt 137 ACKed, its timer stopped
+[  700.00 ms] WINDOW     sender base=2 (pkt 138)
+[  700.00 ms] SEND       DATA seq=5 (pkt 141)  window: base=2 nextseqnum=5
+[  700.00 ms] ACK RECV   ACK 2
+[  700.00 ms] MARK       pkt 138 ACKed, its timer stopped
+[  700.00 ms] WINDOW     sender base=3 (pkt 139)
+[  700.00 ms] SEND       DATA seq=6 (pkt 142)  window: base=3 nextseqnum=6
+[  700.00 ms] ACK RECV   ACK 3
+[  700.00 ms] MARK       pkt 139 ACKed, its timer stopped
+[  700.00 ms] WINDOW     sender base=4 (pkt 140)
+[  700.00 ms] SEND       DATA seq=7 (pkt 143)  window: base=4 nextseqnum=7
+[  710.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  710.00 ms] ACK SEND   ACK 4 (individual)
+[  710.00 ms] DELIVER    pkt-140
+[  710.00 ms] WINDOW     receiver rcv_base=5
+[  710.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  710.00 ms] ACK SEND   ACK 5 (individual)
+[  710.00 ms] DELIVER    pkt-141
+[  710.00 ms] WINDOW     receiver rcv_base=6
+[  710.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  710.00 ms] ACK SEND   ACK 6 (individual)
+[  710.00 ms] DELIVER    pkt-142
+[  710.00 ms] WINDOW     receiver rcv_base=7
+[  710.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  710.00 ms] ACK SEND   ACK 7 (individual)
+[  710.00 ms] DELIVER    pkt-143
+[  710.00 ms] WINDOW     receiver rcv_base=0
+[  720.00 ms] ACK RECV   ACK 4
+[  720.00 ms] MARK       pkt 140 ACKed, its timer stopped
+[  720.00 ms] WINDOW     sender base=5 (pkt 141)
+[  720.00 ms] SEND       DATA seq=0 (pkt 144)  window: base=5 nextseqnum=0
+[  720.00 ms] ACK RECV   ACK 5
+[  720.00 ms] MARK       pkt 141 ACKed, its timer stopped
+[  720.00 ms] WINDOW     sender base=6 (pkt 142)
+[  720.00 ms] SEND       DATA seq=1 (pkt 145)  window: base=6 nextseqnum=1
+[  720.00 ms] ACK RECV   ACK 6
+[  720.00 ms] MARK       pkt 142 ACKed, its timer stopped
+[  720.00 ms] WINDOW     sender base=7 (pkt 143)
+[  720.00 ms] SEND       DATA seq=2 (pkt 146)  window: base=7 nextseqnum=2
+[  720.00 ms] ACK RECV   ACK 7
+[  720.00 ms] MARK       pkt 143 ACKed, its timer stopped
+[  720.00 ms] WINDOW     sender base=0 (pkt 144)
+[  720.00 ms] SEND       DATA seq=3 (pkt 147)  window: base=0 nextseqnum=3
+[  730.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  730.00 ms] ACK SEND   ACK 0 (individual)
+[  730.00 ms] DELIVER    pkt-144
+[  730.00 ms] WINDOW     receiver rcv_base=1
+[  730.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  730.00 ms] ACK SEND   ACK 1 (individual)
+[  730.00 ms] DELIVER    pkt-145
+[  730.00 ms] WINDOW     receiver rcv_base=2
+[  730.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  730.00 ms] ACK SEND   ACK 2 (individual)
+[  730.00 ms] DELIVER    pkt-146
+[  730.00 ms] WINDOW     receiver rcv_base=3
+[  730.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  730.00 ms] ACK SEND   ACK 3 (individual)
+[  730.00 ms] DELIVER    pkt-147
+[  730.00 ms] WINDOW     receiver rcv_base=4
+[  740.00 ms] ACK RECV   ACK 0
+[  740.00 ms] MARK       pkt 144 ACKed, its timer stopped
+[  740.00 ms] WINDOW     sender base=1 (pkt 145)
+[  740.00 ms] SEND       DATA seq=4 (pkt 148)  window: base=1 nextseqnum=4
+[  740.00 ms] ACK RECV   ACK 1
+[  740.00 ms] MARK       pkt 145 ACKed, its timer stopped
+[  740.00 ms] WINDOW     sender base=2 (pkt 146)
+[  740.00 ms] SEND       DATA seq=5 (pkt 149)  window: base=2 nextseqnum=5
+[  740.00 ms] ACK RECV   ACK 2
+[  740.00 ms] MARK       pkt 146 ACKed, its timer stopped
+[  740.00 ms] WINDOW     sender base=3 (pkt 147)
+[  740.00 ms] SEND       DATA seq=6 (pkt 150)  window: base=3 nextseqnum=6
+[  740.00 ms] ACK RECV   ACK 3
+[  740.00 ms] MARK       pkt 147 ACKed, its timer stopped
+[  740.00 ms] WINDOW     sender base=4 (pkt 148)
+[  740.00 ms] SEND       DATA seq=7 (pkt 151)  window: base=4 nextseqnum=7
+[  750.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  750.00 ms] ACK SEND   ACK 4 (individual)
+[  750.00 ms] DELIVER    pkt-148
+[  750.00 ms] WINDOW     receiver rcv_base=5
+[  750.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  750.00 ms] ACK SEND   ACK 5 (individual)
+[  750.00 ms] DELIVER    pkt-149
+[  750.00 ms] WINDOW     receiver rcv_base=6
+[  750.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  750.00 ms] ACK SEND   ACK 6 (individual)
+[  750.00 ms] DELIVER    pkt-150
+[  750.00 ms] WINDOW     receiver rcv_base=7
+[  750.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  750.00 ms] ACK SEND   ACK 7 (individual)
+[  750.00 ms] DELIVER    pkt-151
+[  750.00 ms] WINDOW     receiver rcv_base=0
+[  760.00 ms] ACK RECV   ACK 4
+[  760.00 ms] MARK       pkt 148 ACKed, its timer stopped
+[  760.00 ms] WINDOW     sender base=5 (pkt 149)
+[  760.00 ms] SEND       DATA seq=0 (pkt 152)  window: base=5 nextseqnum=0
+[  760.00 ms] ACK RECV   ACK 5
+[  760.00 ms] MARK       pkt 149 ACKed, its timer stopped
+[  760.00 ms] WINDOW     sender base=6 (pkt 150)
+[  760.00 ms] SEND       DATA seq=1 (pkt 153)  window: base=6 nextseqnum=1
+[  760.00 ms] ACK RECV   ACK 6
+[  760.00 ms] MARK       pkt 150 ACKed, its timer stopped
+[  760.00 ms] WINDOW     sender base=7 (pkt 151)
+[  760.00 ms] SEND       DATA seq=2 (pkt 154)  window: base=7 nextseqnum=2
+[  760.00 ms] ACK RECV   ACK 7
+[  760.00 ms] MARK       pkt 151 ACKed, its timer stopped
+[  760.00 ms] WINDOW     sender base=0 (pkt 152)
+[  760.00 ms] SEND       DATA seq=3 (pkt 155)  window: base=0 nextseqnum=3
+[  770.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  770.00 ms] ACK SEND   ACK 0 (individual)
+[  770.00 ms] DELIVER    pkt-152
+[  770.00 ms] WINDOW     receiver rcv_base=1
+[  770.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  770.00 ms] ACK SEND   ACK 1 (individual)
+[  770.00 ms] DELIVER    pkt-153
+[  770.00 ms] WINDOW     receiver rcv_base=2
+[  770.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  770.00 ms] ACK SEND   ACK 2 (individual)
+[  770.00 ms] DELIVER    pkt-154
+[  770.00 ms] WINDOW     receiver rcv_base=3
+[  770.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  770.00 ms] ACK SEND   ACK 3 (individual)
+[  770.00 ms] DELIVER    pkt-155
+[  770.00 ms] WINDOW     receiver rcv_base=4
+[  780.00 ms] ACK RECV   ACK 0
+[  780.00 ms] MARK       pkt 152 ACKed, its timer stopped
+[  780.00 ms] WINDOW     sender base=1 (pkt 153)
+[  780.00 ms] SEND       DATA seq=4 (pkt 156)  window: base=1 nextseqnum=4
+[  780.00 ms] ACK RECV   ACK 1
+[  780.00 ms] MARK       pkt 153 ACKed, its timer stopped
+[  780.00 ms] WINDOW     sender base=2 (pkt 154)
+[  780.00 ms] SEND       DATA seq=5 (pkt 157)  window: base=2 nextseqnum=5
+[  780.00 ms] ACK RECV   ACK 2
+[  780.00 ms] MARK       pkt 154 ACKed, its timer stopped
+[  780.00 ms] WINDOW     sender base=3 (pkt 155)
+[  780.00 ms] SEND       DATA seq=6 (pkt 158)  window: base=3 nextseqnum=6
+[  780.00 ms] ACK RECV   ACK 3
+[  780.00 ms] MARK       pkt 155 ACKed, its timer stopped
+[  780.00 ms] WINDOW     sender base=4 (pkt 156)
+[  780.00 ms] SEND       DATA seq=7 (pkt 159)  window: base=4 nextseqnum=7
+[  790.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  790.00 ms] ACK SEND   ACK 4 (individual)
+[  790.00 ms] DELIVER    pkt-156
+[  790.00 ms] WINDOW     receiver rcv_base=5
+[  790.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  790.00 ms] ACK SEND   ACK 5 (individual)
+[  790.00 ms] DELIVER    pkt-157
+[  790.00 ms] WINDOW     receiver rcv_base=6
+[  790.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  790.00 ms] ACK SEND   ACK 6 (individual)
+[  790.00 ms] DELIVER    pkt-158
+[  790.00 ms] WINDOW     receiver rcv_base=7
+[  790.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  790.00 ms] ACK SEND   ACK 7 (individual)
+[  790.00 ms] DELIVER    pkt-159
+[  790.00 ms] WINDOW     receiver rcv_base=0
+[  800.00 ms] ACK RECV   ACK 4
+[  800.00 ms] MARK       pkt 156 ACKed, its timer stopped
+[  800.00 ms] WINDOW     sender base=5 (pkt 157)
+[  800.00 ms] SEND       DATA seq=0 (pkt 160)  window: base=5 nextseqnum=0
+[  800.00 ms] ACK RECV   ACK 5
+[  800.00 ms] MARK       pkt 157 ACKed, its timer stopped
+[  800.00 ms] WINDOW     sender base=6 (pkt 158)
+[  800.00 ms] SEND       DATA seq=1 (pkt 161)  window: base=6 nextseqnum=1
+[  800.00 ms] ACK RECV   ACK 6
+[  800.00 ms] MARK       pkt 158 ACKed, its timer stopped
+[  800.00 ms] WINDOW     sender base=7 (pkt 159)
+[  800.00 ms] SEND       DATA seq=2 (pkt 162)  window: base=7 nextseqnum=2
+[  800.00 ms] ACK RECV   ACK 7
+[  800.00 ms] MARK       pkt 159 ACKed, its timer stopped
+[  800.00 ms] WINDOW     sender base=0 (pkt 160)
+[  800.00 ms] SEND       DATA seq=3 (pkt 163)  window: base=0 nextseqnum=3
+[  810.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  810.00 ms] ACK SEND   ACK 0 (individual)
+[  810.00 ms] DELIVER    pkt-160
+[  810.00 ms] WINDOW     receiver rcv_base=1
+[  810.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  810.00 ms] ACK SEND   ACK 1 (individual)
+[  810.00 ms] DELIVER    pkt-161
+[  810.00 ms] WINDOW     receiver rcv_base=2
+[  810.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  810.00 ms] ACK SEND   ACK 2 (individual)
+[  810.00 ms] DELIVER    pkt-162
+[  810.00 ms] WINDOW     receiver rcv_base=3
+[  810.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  810.00 ms] ACK SEND   ACK 3 (individual)
+[  810.00 ms] DELIVER    pkt-163
+[  810.00 ms] WINDOW     receiver rcv_base=4
+[  820.00 ms] ACK RECV   ACK 0
+[  820.00 ms] MARK       pkt 160 ACKed, its timer stopped
+[  820.00 ms] WINDOW     sender base=1 (pkt 161)
+[  820.00 ms] SEND       DATA seq=4 (pkt 164)  window: base=1 nextseqnum=4
+[  820.00 ms] ACK RECV   ACK 1
+[  820.00 ms] MARK       pkt 161 ACKed, its timer stopped
+[  820.00 ms] WINDOW     sender base=2 (pkt 162)
+[  820.00 ms] SEND       DATA seq=5 (pkt 165)  window: base=2 nextseqnum=5
+[  820.00 ms] ACK RECV   ACK 2
+[  820.00 ms] MARK       pkt 162 ACKed, its timer stopped
+[  820.00 ms] WINDOW     sender base=3 (pkt 163)
+[  820.00 ms] SEND       DATA seq=6 (pkt 166)  window: base=3 nextseqnum=6
+[  820.00 ms] ACK RECV   ACK 3
+[  820.00 ms] MARK       pkt 163 ACKed, its timer stopped
+[  820.00 ms] WINDOW     sender base=4 (pkt 164)
+[  820.00 ms] SEND       DATA seq=7 (pkt 167)  window: base=4 nextseqnum=7
+[  830.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  830.00 ms] ACK SEND   ACK 4 (individual)
+[  830.00 ms] DELIVER    pkt-164
+[  830.00 ms] WINDOW     receiver rcv_base=5
+[  830.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  830.00 ms] ACK SEND   ACK 5 (individual)
+[  830.00 ms] DELIVER    pkt-165
+[  830.00 ms] WINDOW     receiver rcv_base=6
+[  830.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  830.00 ms] ACK SEND   ACK 6 (individual)
+[  830.00 ms] DELIVER    pkt-166
+[  830.00 ms] WINDOW     receiver rcv_base=7
+[  830.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  830.00 ms] ACK SEND   ACK 7 (individual)
+[  830.00 ms] DELIVER    pkt-167
+[  830.00 ms] WINDOW     receiver rcv_base=0
+[  840.00 ms] ACK RECV   ACK 4
+[  840.00 ms] MARK       pkt 164 ACKed, its timer stopped
+[  840.00 ms] WINDOW     sender base=5 (pkt 165)
+[  840.00 ms] SEND       DATA seq=0 (pkt 168)  window: base=5 nextseqnum=0
+[  840.00 ms] ACK RECV   ACK 5
+[  840.00 ms] MARK       pkt 165 ACKed, its timer stopped
+[  840.00 ms] WINDOW     sender base=6 (pkt 166)
+[  840.00 ms] SEND       DATA seq=1 (pkt 169)  window: base=6 nextseqnum=1
+[  840.00 ms] ACK RECV   ACK 6
+[  840.00 ms] MARK       pkt 166 ACKed, its timer stopped
+[  840.00 ms] WINDOW     sender base=7 (pkt 167)
+[  840.00 ms] SEND       DATA seq=2 (pkt 170)  window: base=7 nextseqnum=2
+[  840.00 ms] ACK RECV   ACK 7
+[  840.00 ms] MARK       pkt 167 ACKed, its timer stopped
+[  840.00 ms] WINDOW     sender base=0 (pkt 168)
+[  840.00 ms] SEND       DATA seq=3 (pkt 171)  window: base=0 nextseqnum=3
+[  850.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  850.00 ms] ACK SEND   ACK 0 (individual)
+[  850.00 ms] DELIVER    pkt-168
+[  850.00 ms] WINDOW     receiver rcv_base=1
+[  850.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  850.00 ms] ACK SEND   ACK 1 (individual)
+[  850.00 ms] DELIVER    pkt-169
+[  850.00 ms] WINDOW     receiver rcv_base=2
+[  850.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  850.00 ms] ACK SEND   ACK 2 (individual)
+[  850.00 ms] DELIVER    pkt-170
+[  850.00 ms] WINDOW     receiver rcv_base=3
+[  850.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  850.00 ms] ACK SEND   ACK 3 (individual)
+[  850.00 ms] DELIVER    pkt-171
+[  850.00 ms] WINDOW     receiver rcv_base=4
+[  860.00 ms] ACK RECV   ACK 0
+[  860.00 ms] MARK       pkt 168 ACKed, its timer stopped
+[  860.00 ms] WINDOW     sender base=1 (pkt 169)
+[  860.00 ms] SEND       DATA seq=4 (pkt 172)  window: base=1 nextseqnum=4
+[  860.00 ms] ACK RECV   ACK 1
+[  860.00 ms] MARK       pkt 169 ACKed, its timer stopped
+[  860.00 ms] WINDOW     sender base=2 (pkt 170)
+[  860.00 ms] SEND       DATA seq=5 (pkt 173)  window: base=2 nextseqnum=5
+[  860.00 ms] ACK RECV   ACK 2
+[  860.00 ms] MARK       pkt 170 ACKed, its timer stopped
+[  860.00 ms] WINDOW     sender base=3 (pkt 171)
+[  860.00 ms] SEND       DATA seq=6 (pkt 174)  window: base=3 nextseqnum=6
+[  860.00 ms] ACK RECV   ACK 3
+[  860.00 ms] MARK       pkt 171 ACKed, its timer stopped
+[  860.00 ms] WINDOW     sender base=4 (pkt 172)
+[  860.00 ms] SEND       DATA seq=7 (pkt 175)  window: base=4 nextseqnum=7
+[  870.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  870.00 ms] ACK SEND   ACK 4 (individual)
+[  870.00 ms] DELIVER    pkt-172
+[  870.00 ms] WINDOW     receiver rcv_base=5
+[  870.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  870.00 ms] ACK SEND   ACK 5 (individual)
+[  870.00 ms] DELIVER    pkt-173
+[  870.00 ms] WINDOW     receiver rcv_base=6
+[  870.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  870.00 ms] ACK SEND   ACK 6 (individual)
+[  870.00 ms] DELIVER    pkt-174
+[  870.00 ms] WINDOW     receiver rcv_base=7
+[  870.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  870.00 ms] ACK SEND   ACK 7 (individual)
+[  870.00 ms] DELIVER    pkt-175
+[  870.00 ms] WINDOW     receiver rcv_base=0
+[  880.00 ms] ACK RECV   ACK 4
+[  880.00 ms] MARK       pkt 172 ACKed, its timer stopped
+[  880.00 ms] WINDOW     sender base=5 (pkt 173)
+[  880.00 ms] SEND       DATA seq=0 (pkt 176)  window: base=5 nextseqnum=0
+[  880.00 ms] ACK RECV   ACK 5
+[  880.00 ms] MARK       pkt 173 ACKed, its timer stopped
+[  880.00 ms] WINDOW     sender base=6 (pkt 174)
+[  880.00 ms] SEND       DATA seq=1 (pkt 177)  window: base=6 nextseqnum=1
+[  880.00 ms] ACK RECV   ACK 6
+[  880.00 ms] MARK       pkt 174 ACKed, its timer stopped
+[  880.00 ms] WINDOW     sender base=7 (pkt 175)
+[  880.00 ms] SEND       DATA seq=2 (pkt 178)  window: base=7 nextseqnum=2
+[  880.00 ms] ACK RECV   ACK 7
+[  880.00 ms] MARK       pkt 175 ACKed, its timer stopped
+[  880.00 ms] WINDOW     sender base=0 (pkt 176)
+[  880.00 ms] SEND       DATA seq=3 (pkt 179)  window: base=0 nextseqnum=3
+[  890.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  890.00 ms] ACK SEND   ACK 0 (individual)
+[  890.00 ms] DELIVER    pkt-176
+[  890.00 ms] WINDOW     receiver rcv_base=1
+[  890.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  890.00 ms] ACK SEND   ACK 1 (individual)
+[  890.00 ms] DELIVER    pkt-177
+[  890.00 ms] WINDOW     receiver rcv_base=2
+[  890.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  890.00 ms] ACK SEND   ACK 2 (individual)
+[  890.00 ms] DELIVER    pkt-178
+[  890.00 ms] WINDOW     receiver rcv_base=3
+[  890.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  890.00 ms] ACK SEND   ACK 3 (individual)
+[  890.00 ms] DELIVER    pkt-179
+[  890.00 ms] WINDOW     receiver rcv_base=4
+[  900.00 ms] ACK RECV   ACK 0
+[  900.00 ms] MARK       pkt 176 ACKed, its timer stopped
+[  900.00 ms] WINDOW     sender base=1 (pkt 177)
+[  900.00 ms] SEND       DATA seq=4 (pkt 180)  window: base=1 nextseqnum=4
+[  900.00 ms] ACK RECV   ACK 1
+[  900.00 ms] MARK       pkt 177 ACKed, its timer stopped
+[  900.00 ms] WINDOW     sender base=2 (pkt 178)
+[  900.00 ms] SEND       DATA seq=5 (pkt 181)  window: base=2 nextseqnum=5
+[  900.00 ms] ACK RECV   ACK 2
+[  900.00 ms] MARK       pkt 178 ACKed, its timer stopped
+[  900.00 ms] WINDOW     sender base=3 (pkt 179)
+[  900.00 ms] SEND       DATA seq=6 (pkt 182)  window: base=3 nextseqnum=6
+[  900.00 ms] ACK RECV   ACK 3
+[  900.00 ms] MARK       pkt 179 ACKed, its timer stopped
+[  900.00 ms] WINDOW     sender base=4 (pkt 180)
+[  900.00 ms] SEND       DATA seq=7 (pkt 183)  window: base=4 nextseqnum=7
+[  910.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  910.00 ms] ACK SEND   ACK 4 (individual)
+[  910.00 ms] DELIVER    pkt-180
+[  910.00 ms] WINDOW     receiver rcv_base=5
+[  910.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  910.00 ms] ACK SEND   ACK 5 (individual)
+[  910.00 ms] DELIVER    pkt-181
+[  910.00 ms] WINDOW     receiver rcv_base=6
+[  910.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  910.00 ms] ACK SEND   ACK 6 (individual)
+[  910.00 ms] DELIVER    pkt-182
+[  910.00 ms] WINDOW     receiver rcv_base=7
+[  910.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  910.00 ms] ACK SEND   ACK 7 (individual)
+[  910.00 ms] DELIVER    pkt-183
+[  910.00 ms] WINDOW     receiver rcv_base=0
+[  920.00 ms] ACK RECV   ACK 4
+[  920.00 ms] MARK       pkt 180 ACKed, its timer stopped
+[  920.00 ms] WINDOW     sender base=5 (pkt 181)
+[  920.00 ms] SEND       DATA seq=0 (pkt 184)  window: base=5 nextseqnum=0
+[  920.00 ms] ACK RECV   ACK 5
+[  920.00 ms] MARK       pkt 181 ACKed, its timer stopped
+[  920.00 ms] WINDOW     sender base=6 (pkt 182)
+[  920.00 ms] SEND       DATA seq=1 (pkt 185)  window: base=6 nextseqnum=1
+[  920.00 ms] ACK RECV   ACK 6
+[  920.00 ms] MARK       pkt 182 ACKed, its timer stopped
+[  920.00 ms] WINDOW     sender base=7 (pkt 183)
+[  920.00 ms] SEND       DATA seq=2 (pkt 186)  window: base=7 nextseqnum=2
+[  920.00 ms] ACK RECV   ACK 7
+[  920.00 ms] MARK       pkt 183 ACKed, its timer stopped
+[  920.00 ms] WINDOW     sender base=0 (pkt 184)
+[  920.00 ms] SEND       DATA seq=3 (pkt 187)  window: base=0 nextseqnum=3
+[  930.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  930.00 ms] ACK SEND   ACK 0 (individual)
+[  930.00 ms] DELIVER    pkt-184
+[  930.00 ms] WINDOW     receiver rcv_base=1
+[  930.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  930.00 ms] ACK SEND   ACK 1 (individual)
+[  930.00 ms] DELIVER    pkt-185
+[  930.00 ms] WINDOW     receiver rcv_base=2
+[  930.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  930.00 ms] ACK SEND   ACK 2 (individual)
+[  930.00 ms] DELIVER    pkt-186
+[  930.00 ms] WINDOW     receiver rcv_base=3
+[  930.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  930.00 ms] ACK SEND   ACK 3 (individual)
+[  930.00 ms] DELIVER    pkt-187
+[  930.00 ms] WINDOW     receiver rcv_base=4
+[  940.00 ms] ACK RECV   ACK 0
+[  940.00 ms] MARK       pkt 184 ACKed, its timer stopped
+[  940.00 ms] WINDOW     sender base=1 (pkt 185)
+[  940.00 ms] SEND       DATA seq=4 (pkt 188)  window: base=1 nextseqnum=4
+[  940.00 ms] ACK RECV   ACK 1
+[  940.00 ms] MARK       pkt 185 ACKed, its timer stopped
+[  940.00 ms] WINDOW     sender base=2 (pkt 186)
+[  940.00 ms] SEND       DATA seq=5 (pkt 189)  window: base=2 nextseqnum=5
+[  940.00 ms] ACK RECV   ACK 2
+[  940.00 ms] MARK       pkt 186 ACKed, its timer stopped
+[  940.00 ms] WINDOW     sender base=3 (pkt 187)
+[  940.00 ms] SEND       DATA seq=6 (pkt 190)  window: base=3 nextseqnum=6
+[  940.00 ms] ACK RECV   ACK 3
+[  940.00 ms] MARK       pkt 187 ACKed, its timer stopped
+[  940.00 ms] WINDOW     sender base=4 (pkt 188)
+[  940.00 ms] SEND       DATA seq=7 (pkt 191)  window: base=4 nextseqnum=7
+[  950.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  950.00 ms] ACK SEND   ACK 4 (individual)
+[  950.00 ms] DELIVER    pkt-188
+[  950.00 ms] WINDOW     receiver rcv_base=5
+[  950.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  950.00 ms] ACK SEND   ACK 5 (individual)
+[  950.00 ms] DELIVER    pkt-189
+[  950.00 ms] WINDOW     receiver rcv_base=6
+[  950.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  950.00 ms] ACK SEND   ACK 6 (individual)
+[  950.00 ms] DELIVER    pkt-190
+[  950.00 ms] WINDOW     receiver rcv_base=7
+[  950.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  950.00 ms] ACK SEND   ACK 7 (individual)
+[  950.00 ms] DELIVER    pkt-191
+[  950.00 ms] WINDOW     receiver rcv_base=0
+[  960.00 ms] ACK RECV   ACK 4
+[  960.00 ms] MARK       pkt 188 ACKed, its timer stopped
+[  960.00 ms] WINDOW     sender base=5 (pkt 189)
+[  960.00 ms] SEND       DATA seq=0 (pkt 192)  window: base=5 nextseqnum=0
+[  960.00 ms] ACK RECV   ACK 5
+[  960.00 ms] MARK       pkt 189 ACKed, its timer stopped
+[  960.00 ms] WINDOW     sender base=6 (pkt 190)
+[  960.00 ms] SEND       DATA seq=1 (pkt 193)  window: base=6 nextseqnum=1
+[  960.00 ms] ACK RECV   ACK 6
+[  960.00 ms] MARK       pkt 190 ACKed, its timer stopped
+[  960.00 ms] WINDOW     sender base=7 (pkt 191)
+[  960.00 ms] SEND       DATA seq=2 (pkt 194)  window: base=7 nextseqnum=2
+[  960.00 ms] ACK RECV   ACK 7
+[  960.00 ms] MARK       pkt 191 ACKed, its timer stopped
+[  960.00 ms] WINDOW     sender base=0 (pkt 192)
+[  960.00 ms] SEND       DATA seq=3 (pkt 195)  window: base=0 nextseqnum=3
+[  970.00 ms] RECV       DATA seq=0 (rcv_base=0)
+[  970.00 ms] ACK SEND   ACK 0 (individual)
+[  970.00 ms] DELIVER    pkt-192
+[  970.00 ms] WINDOW     receiver rcv_base=1
+[  970.00 ms] RECV       DATA seq=1 (rcv_base=1)
+[  970.00 ms] ACK SEND   ACK 1 (individual)
+[  970.00 ms] DELIVER    pkt-193
+[  970.00 ms] WINDOW     receiver rcv_base=2
+[  970.00 ms] RECV       DATA seq=2 (rcv_base=2)
+[  970.00 ms] ACK SEND   ACK 2 (individual)
+[  970.00 ms] DELIVER    pkt-194
+[  970.00 ms] WINDOW     receiver rcv_base=3
+[  970.00 ms] RECV       DATA seq=3 (rcv_base=3)
+[  970.00 ms] ACK SEND   ACK 3 (individual)
+[  970.00 ms] DELIVER    pkt-195
+[  970.00 ms] WINDOW     receiver rcv_base=4
+[  980.00 ms] ACK RECV   ACK 0
+[  980.00 ms] MARK       pkt 192 ACKed, its timer stopped
+[  980.00 ms] WINDOW     sender base=1 (pkt 193)
+[  980.00 ms] SEND       DATA seq=4 (pkt 196)  window: base=1 nextseqnum=4
+[  980.00 ms] ACK RECV   ACK 1
+[  980.00 ms] MARK       pkt 193 ACKed, its timer stopped
+[  980.00 ms] WINDOW     sender base=2 (pkt 194)
+[  980.00 ms] SEND       DATA seq=5 (pkt 197)  window: base=2 nextseqnum=5
+[  980.00 ms] ACK RECV   ACK 2
+[  980.00 ms] MARK       pkt 194 ACKed, its timer stopped
+[  980.00 ms] WINDOW     sender base=3 (pkt 195)
+[  980.00 ms] SEND       DATA seq=6 (pkt 198)  window: base=3 nextseqnum=6
+[  980.00 ms] ACK RECV   ACK 3
+[  980.00 ms] MARK       pkt 195 ACKed, its timer stopped
+[  980.00 ms] WINDOW     sender base=4 (pkt 196)
+[  980.00 ms] SEND       DATA seq=7 (pkt 199)  window: base=4 nextseqnum=7
+[  990.00 ms] RECV       DATA seq=4 (rcv_base=4)
+[  990.00 ms] ACK SEND   ACK 4 (individual)
+[  990.00 ms] DELIVER    pkt-196
+[  990.00 ms] WINDOW     receiver rcv_base=5
+[  990.00 ms] RECV       DATA seq=5 (rcv_base=5)
+[  990.00 ms] ACK SEND   ACK 5 (individual)
+[  990.00 ms] DELIVER    pkt-197
+[  990.00 ms] WINDOW     receiver rcv_base=6
+[  990.00 ms] RECV       DATA seq=6 (rcv_base=6)
+[  990.00 ms] ACK SEND   ACK 6 (individual)
+[  990.00 ms] DELIVER    pkt-198
+[  990.00 ms] WINDOW     receiver rcv_base=7
+[  990.00 ms] RECV       DATA seq=7 (rcv_base=7)
+[  990.00 ms] ACK SEND   ACK 7 (individual)
+[  990.00 ms] DELIVER    pkt-199
+[  990.00 ms] WINDOW     receiver rcv_base=0
+[ 1000.00 ms] ACK RECV   ACK 4
+[ 1000.00 ms] MARK       pkt 196 ACKed, its timer stopped
+[ 1000.00 ms] WINDOW     sender base=5 (pkt 197)
+[ 1000.00 ms] ACK RECV   ACK 5
+[ 1000.00 ms] MARK       pkt 197 ACKed, its timer stopped
+[ 1000.00 ms] WINDOW     sender base=6 (pkt 198)
+[ 1000.00 ms] ACK RECV   ACK 6
+[ 1000.00 ms] MARK       pkt 198 ACKed, its timer stopped
+[ 1000.00 ms] WINDOW     sender base=7 (pkt 199)
+[ 1000.00 ms] ACK RECV   ACK 7
+[ 1000.00 ms] MARK       pkt 199 ACKed, its timer stopped
+[ 1000.00 ms] WINDOW     sender base=0 (pkt 200)
+[ 1000.00 ms] DONE       all 200 packets ACKed
+
+--- SR summary ---
+packets transmitted : 200
+retransmissions     : 0
+timeouts            : 0
+delivered           : 200/200 (order errors: 0)
+ACKs sent           : 200
+lost/corrupt/delayed: 0/0/0
+execution time      : 1000.0 ms (simulated)
+throughput          : 200.0 packets/s
